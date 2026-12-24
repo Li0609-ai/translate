@@ -1,0 +1,657 @@
+{
+  "schema_version": "rgt.result/v1",
+  "case_id": "SYNTHETIC-EXAMPLE-ONLY",
+  "status": "success",
+  "status_reason": null,
+  "source_document": {
+    "document_id": "doc-ed1c1e45a1d2",
+    "title": "Illustrative micro-paper: a fictional light-driven ion gate (SYNTHETIC TEACHING EXAMPLE — NOT A REAL STUDY)",
+    "path": "examples/minimal/input_en.md",
+    "format": "markdown",
+    "source_language": "en",
+    "target_language": "zh-CN",
+    "extraction": {
+      "tool": "rt.py 1.2.0 prepare",
+      "method": "built-in markdown block parser",
+      "page_count": 1,
+      "warnings": [],
+      "note": "文本与结构只来自实际输入；本工具不翻译、不补写。"
+    },
+    "document_scope": "all units in source_map.json; no outside content introduced"
+  },
+  "main_result": {
+    "type": "unit_aligned_bilingual_translation",
+    "direction": "en -> zh-CN",
+    "unit_count": 7,
+    "units": [
+      {
+        "unit_id": "U0001",
+        "kind": "title",
+        "source_text": "Illustrative micro-paper: a fictional light-driven ion gate (SYNTHETIC TEACHING EXAMPLE — NOT A REAL STUDY)",
+        "target_text": "说明性微型论文：一个虚构的光驱动离子门（合成教学示例——并非真实研究）",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 1,
+          "section": null,
+          "line_start": 1,
+          "line_end": 1,
+          "heading_level": 1
+        },
+        "locked_terms_hit": [
+          "T001"
+        ],
+        "revision": 1
+      },
+      {
+        "unit_id": "U0002",
+        "kind": "heading",
+        "source_text": "Abstract",
+        "target_text": "摘要",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 2,
+          "section": "Abstract",
+          "line_start": 3,
+          "line_end": 3,
+          "heading_level": 2
+        },
+        "locked_terms_hit": [],
+        "revision": 1
+      },
+      {
+        "unit_id": "U0003",
+        "kind": "body",
+        "source_text": "We describe a fictional light-driven ion gate to illustrate paragraph-level translation. The synthetic gate nominally opens under blue light and is described as “closed” in the dark. In our illustrative dataset (n = 24; fabricated for this example), the mean open probability was 0.72 ± 0.04 under blue light and 0.08 ± 0.02 in the dark. We did not observe opening in the absence of the cofactor. These numbers are invented for the example and must not be cited as evidence.",
+        "target_text": "我们描述一个虚构的光驱动离子门，用以说明段落级翻译。该合成离子门名义上在蓝光下开放，在黑暗中被描述为“关闭”。在我们用于说明的数据集（n = 24；为本次示例虚构）中，蓝光下的平均开放概率为 0.72 ± 0.04，在黑暗中为 0.08 ± 0.02。在辅因子不存在时，我们未观察到开放。这些数字是为本示例虚构的，不得被引用为证据。",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 3,
+          "section": "Abstract",
+          "line_start": 5,
+          "line_end": 5
+        },
+        "locked_terms_hit": [
+          "T001",
+          "T002",
+          "T003",
+          "T004"
+        ],
+        "revision": 1
+      },
+      {
+        "unit_id": "U0004",
+        "kind": "heading",
+        "source_text": "Model and predictions",
+        "target_text": "模型与预测",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 4,
+          "section": "Model and predictions",
+          "line_start": 7,
+          "line_end": 7,
+          "heading_level": 2
+        },
+        "locked_terms_hit": [],
+        "revision": 1
+      },
+      {
+        "unit_id": "U0005",
+        "kind": "body",
+        "source_text": "In this toy model, the gate current is defined by $I = g_0 p_{\\mathrm{open}} (V - E_{\\mathrm{rev}})$, where $p_{\\mathrm{open}}$ is the open probability and $E_{\\mathrm{rev}}$ is the reversal potential. The light-driven ion gate may respond to repeated pulses, but this toy dataset does not establish causality. Increasing the cofactor concentration from 1 mM to 2 mM is predicted to raise the open probability; we did not test a concentration above 2 mM.",
+        "target_text": "在这个玩具模型中，门电流由 $I = g_0 p_{\\mathrm{open}} (V - E_{\\mathrm{rev}})$ 定义，其中 $p_{\\mathrm{open}}$ 是开放概率，$E_{\\mathrm{rev}}$ 是反转电位。光驱动离子门可能对重复脉冲作出响应，但这个玩具数据集并不能确立因果关系。据预测，将辅因子浓度从 1 mM 提高到 2 mM 会提高开放概率；我们没有测试高于 2 mM 的浓度。",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 5,
+          "section": "Model and predictions",
+          "line_start": 9,
+          "line_end": 9
+        },
+        "locked_terms_hit": [
+          "T001",
+          "T002",
+          "T003"
+        ],
+        "revision": 1
+      },
+      {
+        "unit_id": "U0006",
+        "kind": "body",
+        "source_text": "**Table 1. Invented parameter values.** The illustrative light-driven ion gate uses a nominal capacitance of 5 pF and a pulse duration of 10 ms [1]. Figure 1 is only a placeholder reference in this synthetic text.",
+        "target_text": "**表 1. 虚构的参数值。** 该说明性光驱动离子门采用 5 pF 的标称电容和 10 ms 的脉冲持续时间 [1]。图 1 只是本合成文本中的一个占位引用。",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 6,
+          "section": "Model and predictions",
+          "line_start": 11,
+          "line_end": 11
+        },
+        "locked_terms_hit": [
+          "T001"
+        ],
+        "revision": 1
+      },
+      {
+        "unit_id": "U0007",
+        "kind": "body",
+        "source_text": "Note: Every name, value, citation, and result in this file is invented for a minimal software example, not a report of a real experiment. [1] is a fictional reference marker, not a real paper.",
+        "target_text": "说明：本文件中的每个名称、数值、引用和结果都是为一个最小软件示例而虚构的，并非真实实验的报告。[1] 只是一个虚构的文献引用标记，并非真实论文。",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 7,
+          "section": "Model and predictions",
+          "line_start": 13,
+          "line_end": 13
+        },
+        "locked_terms_hit": [],
+        "revision": 1
+      }
+    ],
+    "glossary": [
+      {
+        "term_id": "T001",
+        "source_term": "light-driven ion gate",
+        "source_variants": [
+          "light driven ion gate"
+        ],
+        "target_term": "光驱动离子门",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "光驱动离子通道",
+          "光控离子门"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0001",
+            "anchor": {
+              "page": 1,
+              "paragraph": 1,
+              "section": null
+            }
+          },
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "section": "Abstract"
+            }
+          },
+          {
+            "unit_id": "U0005",
+            "anchor": {
+              "page": 1,
+              "paragraph": 5,
+              "section": "Model and predictions"
+            }
+          },
+          {
+            "unit_id": "U0006",
+            "anchor": {
+              "page": 1,
+              "paragraph": 6,
+              "section": "Model and predictions"
+            }
+          }
+        ],
+        "note": "Invented device in this synthetic example; 'gate' is rendered as 门, not 通道."
+      },
+      {
+        "term_id": "T002",
+        "source_term": "open probability",
+        "source_variants": [
+          "open probabilities"
+        ],
+        "target_term": "开放概率",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "开启概率",
+          "打开概率"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "section": "Abstract"
+            }
+          },
+          {
+            "unit_id": "U0005",
+            "anchor": {
+              "page": 1,
+              "paragraph": 5,
+              "section": "Model and predictions"
+            }
+          }
+        ],
+        "note": "Biophysical state-probability term; the same Chinese form is kept in the abstract, model definition and prediction."
+      },
+      {
+        "term_id": "T003",
+        "source_term": "cofactor",
+        "source_variants": [
+          "cofactors"
+        ],
+        "target_term": "辅因子",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "辅酶",
+          "辅助因子"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "section": "Abstract"
+            }
+          },
+          {
+            "unit_id": "U0005",
+            "anchor": {
+              "page": 1,
+              "paragraph": 5,
+              "section": "Model and predictions"
+            }
+          }
+        ],
+        "note": "Generic biochemical cofactor; do not narrow it to coenzyme."
+      },
+      {
+        "term_id": "T004",
+        "source_term": "blue light",
+        "source_variants": [],
+        "target_term": "蓝光",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "蓝色光"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "section": "Abstract"
+            }
+          }
+        ],
+        "note": "Two occurrences in the abstract, both rendered 蓝光."
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "E-U0001",
+      "unit_id": "U0001",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "Illustrative micro-paper: a fictional light-driven ion gate (SYNTHETIC TEACHING EXAMPLE — NOT A REAL STUDY)",
+      "anchor": {
+        "page": 1,
+        "paragraph": 1,
+        "section": null,
+        "line_start": 1,
+        "line_end": 1,
+        "heading_level": 1
+      }
+    },
+    {
+      "evidence_id": "E-U0002",
+      "unit_id": "U0002",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "Abstract",
+      "anchor": {
+        "page": 1,
+        "paragraph": 2,
+        "section": "Abstract",
+        "line_start": 3,
+        "line_end": 3,
+        "heading_level": 2
+      }
+    },
+    {
+      "evidence_id": "E-U0003",
+      "unit_id": "U0003",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "We describe a fictional light-driven ion gate to illustrate paragraph-level translation. The synthetic gate nominally opens under blue light and is described as “closed” in the dark. In our illustrative dataset (n = 24; fabricated for this example), the mean open probability was 0.72 ± 0.04 under blue light and 0.08 ± 0.02 in the dark. We did not observe opening in the absence of the cofactor. These numbers are invented for the example and must not be cited as evidence.",
+      "anchor": {
+        "page": 1,
+        "paragraph": 3,
+        "section": "Abstract",
+        "line_start": 5,
+        "line_end": 5
+      }
+    },
+    {
+      "evidence_id": "E-U0004",
+      "unit_id": "U0004",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "Model and predictions",
+      "anchor": {
+        "page": 1,
+        "paragraph": 4,
+        "section": "Model and predictions",
+        "line_start": 7,
+        "line_end": 7,
+        "heading_level": 2
+      }
+    },
+    {
+      "evidence_id": "E-U0005",
+      "unit_id": "U0005",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "In this toy model, the gate current is defined by $I = g_0 p_{\\mathrm{open}} (V - E_{\\mathrm{rev}})$, where $p_{\\mathrm{open}}$ is the open probability and $E_{\\mathrm{rev}}$ is the reversal potential. The light-driven ion gate may respond to repeated pulses, but this toy dataset does not establish causality. Increasing the cofactor concentration from 1 mM to 2 mM is predicted to raise the open probability; we did not test a concentration above 2 mM.",
+      "anchor": {
+        "page": 1,
+        "paragraph": 5,
+        "section": "Model and predictions",
+        "line_start": 9,
+        "line_end": 9
+      }
+    },
+    {
+      "evidence_id": "E-U0006",
+      "unit_id": "U0006",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "**Table 1. Invented parameter values.** The illustrative light-driven ion gate uses a nominal capacitance of 5 pF and a pulse duration of 10 ms [1]. Figure 1 is only a placeholder reference in this synthetic text.",
+      "anchor": {
+        "page": 1,
+        "paragraph": 6,
+        "section": "Model and predictions",
+        "line_start": 11,
+        "line_end": 11
+      }
+    },
+    {
+      "evidence_id": "E-U0007",
+      "unit_id": "U0007",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "Note: Every name, value, citation, and result in this file is invented for a minimal software example, not a report of a real experiment. [1] is a fictional reference marker, not a real paper.",
+      "anchor": {
+        "page": 1,
+        "paragraph": 7,
+        "section": "Model and predictions",
+        "line_start": 13,
+        "line_end": 13
+      }
+    }
+  ],
+  "uncertainties": [],
+  "qa": {
+    "overall": "pass",
+    "counts": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    },
+    "coverage": {
+      "source_units": 7,
+      "translated_nonempty": 7,
+      "missing_ids": [],
+      "untranslated_ids": []
+    },
+    "terminology": {
+      "locked_terms": 4,
+      "source_unit_term_hits": 9,
+      "hits_using_canonical_or_allowed": 9,
+      "hits_using_canonical": 9,
+      "hit_coverage_rate": 1.0
+    },
+    "report_file": "qa_report.json",
+    "note": "确定性检查仅提供下界；语义与关系仍需逐句复核。"
+  },
+  "run_status": {
+    "status": "success",
+    "reason": null,
+    "completed_at": "2026-12-24T05:15:18Z",
+    "tool": "rt.py 1.2.0 publish",
+    "artifact_state": "final",
+    "translation_revisions": 0,
+    "official_score": null
+  },
+  "change_log": [
+    {
+      "time": "2026-12-23T13:27:46Z",
+      "actor": "lead agent",
+      "action": "curated term candidates into 4 locked glossary entries and rejected generic repeated words"
+    },
+    {
+      "time": "2026-12-23T13:27:46Z",
+      "actor": "lead agent",
+      "action": "recorded U0001-U0006 from authored marked answer work/example/answers/batch_0001.md"
+    },
+    {
+      "time": "2026-12-23T13:27:46Z",
+      "actor": "lead agent",
+      "action": "recorded U0007 from authored marked answer work/example/answers/batch_0002.md"
+    },
+    {
+      "time": "2026-12-23T13:27:46Z",
+      "actor": "lead agent",
+      "action": "ran deterministic QA on clean draft: pass, 0 errors, 0 warnings; no translation change was needed after record"
+    },
+    {
+      "time": "2026-12-24T05:15:18Z",
+      "actor": "rt.py 1.2.0 publish",
+      "action": "assembled checked translation state into final artifacts",
+      "qa_overall": "pass",
+      "declared_status": "success"
+    }
+  ],
+  "artifacts": {
+    "result": "result.json",
+    "bilingual_translation": "translated_bilingual.md",
+    "glossary": "glossary.json",
+    "qa_report": "qa_report.json",
+    "source_map": "source_map.json",
+    "translations_editable": "translations.jsonl.txt"
+  },
+  "input_output_contract_reference": {
+    "required_top_level_fields": [
+      "case_id",
+      "status",
+      "main_result",
+      "glossary",
+      "evidence",
+      "uncertainties",
+      "run_status",
+      "change_log",
+      "example_only"
+    ],
+    "example_only": true,
+    "note": "This contract exists only to demonstrate --extra-results. Actual evaluation cases supply their own task.md/case.json contract and must be read first."
+  },
+  "glossary": [
+    {
+      "term_id": "T001",
+      "source_term": "light-driven ion gate",
+      "source_variants": [
+        "light driven ion gate"
+      ],
+      "target_term": "光驱动离子门",
+      "allowed_targets": [],
+      "forbidden_targets": [
+        "光驱动离子通道",
+        "光控离子门"
+      ],
+      "match_case": false,
+      "enforcement": "strict",
+      "status": "locked",
+      "evidence": [
+        {
+          "unit_id": "U0001",
+          "anchor": {
+            "page": 1,
+            "paragraph": 1,
+            "section": null
+          }
+        },
+        {
+          "unit_id": "U0003",
+          "anchor": {
+            "page": 1,
+            "paragraph": 3,
+            "section": "Abstract"
+          }
+        },
+        {
+          "unit_id": "U0005",
+          "anchor": {
+            "page": 1,
+            "paragraph": 5,
+            "section": "Model and predictions"
+          }
+        },
+        {
+          "unit_id": "U0006",
+          "anchor": {
+            "page": 1,
+            "paragraph": 6,
+            "section": "Model and predictions"
+          }
+        }
+      ],
+      "note": "Invented device in this synthetic example; 'gate' is rendered as 门, not 通道."
+    },
+    {
+      "term_id": "T002",
+      "source_term": "open probability",
+      "source_variants": [
+        "open probabilities"
+      ],
+      "target_term": "开放概率",
+      "allowed_targets": [],
+      "forbidden_targets": [
+        "开启概率",
+        "打开概率"
+      ],
+      "match_case": false,
+      "enforcement": "strict",
+      "status": "locked",
+      "evidence": [
+        {
+          "unit_id": "U0003",
+          "anchor": {
+            "page": 1,
+            "paragraph": 3,
+            "section": "Abstract"
+          }
+        },
+        {
+          "unit_id": "U0005",
+          "anchor": {
+            "page": 1,
+            "paragraph": 5,
+            "section": "Model and predictions"
+          }
+        }
+      ],
+      "note": "Biophysical state-probability term; the same Chinese form is kept in the abstract, model definition and prediction."
+    },
+    {
+      "term_id": "T003",
+      "source_term": "cofactor",
+      "source_variants": [
+        "cofactors"
+      ],
+      "target_term": "辅因子",
+      "allowed_targets": [],
+      "forbidden_targets": [
+        "辅酶",
+        "辅助因子"
+      ],
+      "match_case": false,
+      "enforcement": "strict",
+      "status": "locked",
+      "evidence": [
+        {
+          "unit_id": "U0003",
+          "anchor": {
+            "page": 1,
+            "paragraph": 3,
+            "section": "Abstract"
+          }
+        },
+        {
+          "unit_id": "U0005",
+          "anchor": {
+            "page": 1,
+            "paragraph": 5,
+            "section": "Model and predictions"
+          }
+        }
+      ],
+      "note": "Generic biochemical cofactor; do not narrow it to coenzyme."
+    },
+    {
+      "term_id": "T004",
+      "source_term": "blue light",
+      "source_variants": [],
+      "target_term": "蓝光",
+      "allowed_targets": [],
+      "forbidden_targets": [
+        "蓝色光"
+      ],
+      "match_case": false,
+      "enforcement": "strict",
+      "status": "locked",
+      "evidence": [
+        {
+          "unit_id": "U0003",
+          "anchor": {
+            "page": 1,
+            "paragraph": 3,
+            "section": "Abstract"
+          }
+        }
+      ],
+      "note": "Two occurrences in the abstract, both rendered 蓝光."
+    }
+  ],
+  "example_only": true,
+  "example_disclaimer": "SYNTHETIC EXAMPLE ONLY: not an official Playground case result, not a real study, and not evidence of official benchmark performance.",
+  "contract_audit": {
+    "recognized": true,
+    "declared_required_fields": [
+      "case_id",
+      "status",
+      "main_result",
+      "glossary",
+      "evidence",
+      "uncertainties",
+      "run_status",
+      "change_log",
+      "example_only"
+    ],
+    "missing_required_fields": [],
+    "required_files": [],
+    "missing_required_files": [],
+    "extra_results_supplied": [
+      "example_disclaimer",
+      "example_only",
+      "glossary"
+    ],
+    "satisfied": true
+  }
+}

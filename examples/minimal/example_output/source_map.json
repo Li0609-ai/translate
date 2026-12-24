@@ -1,0 +1,119 @@
+{
+  "schema_version": "rgt.source_map/v1",
+  "document_id": "doc-ed1c1e45a1d2",
+  "title": "Illustrative micro-paper: a fictional light-driven ion gate (SYNTHETIC TEACHING EXAMPLE — NOT A REAL STUDY)",
+  "source_path": "examples/minimal/input_en.md",
+  "source_format": "markdown",
+  "source_language": "en",
+  "target_language": "zh-CN",
+  "created_at": "2026-12-24T05:15:18Z",
+  "extraction": {
+    "tool": "rt.py 1.2.0 prepare",
+    "method": "built-in markdown block parser",
+    "page_count": 1,
+    "warnings": [],
+    "note": "文本与结构只来自实际输入；本工具不翻译、不补写。"
+  },
+  "stats": {
+    "units": 7,
+    "words": 248,
+    "characters": 1475,
+    "pages": 1
+  },
+  "units": [
+    {
+      "unit_id": "U0001",
+      "order": 1,
+      "kind": "title",
+      "text": "Illustrative micro-paper: a fictional light-driven ion gate (SYNTHETIC TEACHING EXAMPLE — NOT A REAL STUDY)",
+      "anchor": {
+        "page": 1,
+        "paragraph": 1,
+        "section": null,
+        "line_start": 1,
+        "line_end": 1,
+        "heading_level": 1
+      }
+    },
+    {
+      "unit_id": "U0002",
+      "order": 2,
+      "kind": "heading",
+      "text": "Abstract",
+      "anchor": {
+        "page": 1,
+        "paragraph": 2,
+        "section": "Abstract",
+        "line_start": 3,
+        "line_end": 3,
+        "heading_level": 2
+      }
+    },
+    {
+      "unit_id": "U0003",
+      "order": 3,
+      "kind": "body",
+      "text": "We describe a fictional light-driven ion gate to illustrate paragraph-level translation. The synthetic gate nominally opens under blue light and is described as “closed” in the dark. In our illustrative dataset (n = 24; fabricated for this example), the mean open probability was 0.72 ± 0.04 under blue light and 0.08 ± 0.02 in the dark. We did not observe opening in the absence of the cofactor. These numbers are invented for the example and must not be cited as evidence.",
+      "anchor": {
+        "page": 1,
+        "paragraph": 3,
+        "section": "Abstract",
+        "line_start": 5,
+        "line_end": 5
+      }
+    },
+    {
+      "unit_id": "U0004",
+      "order": 4,
+      "kind": "heading",
+      "text": "Model and predictions",
+      "anchor": {
+        "page": 1,
+        "paragraph": 4,
+        "section": "Model and predictions",
+        "line_start": 7,
+        "line_end": 7,
+        "heading_level": 2
+      }
+    },
+    {
+      "unit_id": "U0005",
+      "order": 5,
+      "kind": "body",
+      "text": "In this toy model, the gate current is defined by $I = g_0 p_{\\mathrm{open}} (V - E_{\\mathrm{rev}})$, where $p_{\\mathrm{open}}$ is the open probability and $E_{\\mathrm{rev}}$ is the reversal potential. The light-driven ion gate may respond to repeated pulses, but this toy dataset does not establish causality. Increasing the cofactor concentration from 1 mM to 2 mM is predicted to raise the open probability; we did not test a concentration above 2 mM.",
+      "anchor": {
+        "page": 1,
+        "paragraph": 5,
+        "section": "Model and predictions",
+        "line_start": 9,
+        "line_end": 9
+      }
+    },
+    {
+      "unit_id": "U0006",
+      "order": 6,
+      "kind": "body",
+      "text": "**Table 1. Invented parameter values.** The illustrative light-driven ion gate uses a nominal capacitance of 5 pF and a pulse duration of 10 ms [1]. Figure 1 is only a placeholder reference in this synthetic text.",
+      "anchor": {
+        "page": 1,
+        "paragraph": 6,
+        "section": "Model and predictions",
+        "line_start": 11,
+        "line_end": 11
+      }
+    },
+    {
+      "unit_id": "U0007",
+      "order": 7,
+      "kind": "body",
+      "text": "Note: Every name, value, citation, and result in this file is invented for a minimal software example, not a report of a real experiment. [1] is a fictional reference marker, not a real paper.",
+      "anchor": {
+        "page": 1,
+        "paragraph": 7,
+        "section": "Model and predictions",
+        "line_start": 13,
+        "line_end": 13
+      }
+    }
+  ]
+}

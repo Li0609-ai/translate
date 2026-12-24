@@ -1,0 +1,155 @@
+{
+  "schema_version": "rgt.glossary/v1",
+  "document_id": "example-only",
+  "source_language": "en",
+  "target_language": "zh-CN",
+  "status": "curated_for_synthetic_example_only",
+  "policy": "Full-document consistency: a locked source term maps to one preferred Chinese term. allowed_targets is intentionally empty. Terms with doubtful renderings would be proposed, not locked.",
+  "terms": [
+    {
+      "term_id": "T001",
+      "source_term": "light-driven ion gate",
+      "source_variants": [
+        "light driven ion gate"
+      ],
+      "target_term": "光驱动离子门",
+      "allowed_targets": [],
+      "forbidden_targets": [
+        "光驱动离子通道",
+        "光控离子门"
+      ],
+      "match_case": false,
+      "enforcement": "strict",
+      "status": "locked",
+      "evidence": [
+        {
+          "unit_id": "U0001",
+          "anchor": {
+            "page": 1,
+            "paragraph": 1,
+            "section": null
+          }
+        },
+        {
+          "unit_id": "U0003",
+          "anchor": {
+            "page": 1,
+            "paragraph": 3,
+            "section": "Abstract"
+          }
+        },
+        {
+          "unit_id": "U0005",
+          "anchor": {
+            "page": 1,
+            "paragraph": 5,
+            "section": "Model and predictions"
+          }
+        },
+        {
+          "unit_id": "U0006",
+          "anchor": {
+            "page": 1,
+            "paragraph": 6,
+            "section": "Model and predictions"
+          }
+        }
+      ],
+      "note": "Invented device in this synthetic example; 'gate' is rendered as 门, not 通道."
+    },
+    {
+      "term_id": "T002",
+      "source_term": "open probability",
+      "source_variants": [
+        "open probabilities"
+      ],
+      "target_term": "开放概率",
+      "allowed_targets": [],
+      "forbidden_targets": [
+        "开启概率",
+        "打开概率"
+      ],
+      "match_case": false,
+      "enforcement": "strict",
+      "status": "locked",
+      "evidence": [
+        {
+          "unit_id": "U0003",
+          "anchor": {
+            "page": 1,
+            "paragraph": 3,
+            "section": "Abstract"
+          }
+        },
+        {
+          "unit_id": "U0005",
+          "anchor": {
+            "page": 1,
+            "paragraph": 5,
+            "section": "Model and predictions"
+          }
+        }
+      ],
+      "note": "Biophysical state-probability term; the same Chinese form is kept in the abstract, model definition and prediction."
+    },
+    {
+      "term_id": "T003",
+      "source_term": "cofactor",
+      "source_variants": [
+        "cofactors"
+      ],
+      "target_term": "辅因子",
+      "allowed_targets": [],
+      "forbidden_targets": [
+        "辅酶",
+        "辅助因子"
+      ],
+      "match_case": false,
+      "enforcement": "strict",
+      "status": "locked",
+      "evidence": [
+        {
+          "unit_id": "U0003",
+          "anchor": {
+            "page": 1,
+            "paragraph": 3,
+            "section": "Abstract"
+          }
+        },
+        {
+          "unit_id": "U0005",
+          "anchor": {
+            "page": 1,
+            "paragraph": 5,
+            "section": "Model and predictions"
+          }
+        }
+      ],
+      "note": "Generic biochemical cofactor; do not narrow it to coenzyme."
+    },
+    {
+      "term_id": "T004",
+      "source_term": "blue light",
+      "source_variants": [],
+      "target_term": "蓝光",
+      "allowed_targets": [],
+      "forbidden_targets": [
+        "蓝色光"
+      ],
+      "match_case": false,
+      "enforcement": "strict",
+      "status": "locked",
+      "evidence": [
+        {
+          "unit_id": "U0003",
+          "anchor": {
+            "page": 1,
+            "paragraph": 3,
+            "section": "Abstract"
+          }
+        }
+      ],
+      "note": "Two occurrences in the abstract, both rendered 蓝光."
+    }
+  ]
+}

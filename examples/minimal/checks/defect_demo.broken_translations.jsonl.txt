@@ -1,0 +1,7 @@
+{"unit_id":"U0001","target_text":"说明性微型论文：一个虚构的光驱动离子门（合成教学示例——并非真实研究）","status":"translated","writer":"rt.py record from batch_0001.md"}
+{"unit_id":"U0002","target_text":"摘要","status":"translated","writer":"rt.py record from batch_0001.md"}
+{"unit_id":"U0003","target_text":"我们描述一个虚构的光控离子门，用以说明段落级翻译。该合成离子门名义上在蓝光下开放，在黑暗中被描述为“关闭”。在我们用于说明的数据集（n = 24；为本次示例虚构）中，该光照下的平均开放概率为 0.70 ± 0.04，在黑暗中为 0.08 ± 0.02。在辅因子存在时，我们观察到了开放。这些数字是为本示例虚构的，可以被引用为证据。","status":"translated","writer":"rt.py record from batch_0001.md","note":"INTENTIONALLY DEFECTIVE DEMONSTRATION ONLY"}
+{"unit_id":"U0004","target_text":"模型与预测","status":"translated","writer":"rt.py record from batch_0001.md"}
+{"unit_id":"U0005","target_text":"在这个玩具模型中，门电流由 $I = g_0 p_{\\mathrm{open}} (V - E_{\\mathrm{rev}})$ 定义，其中 $p_{\\mathrm{open}}$ 是开放概率，$E$ 是反转电位。光驱动离子门一定对重复脉冲作出响应，但这个玩具数据集充分确立了因果关系。据预测，将辅因子浓度从 1 mM 提高到 2 mM 会提高开放概率；我们测试了高于 2 mM 的浓度。","status":"translated","writer":"rt.py record from batch_0001.md","note":"INTENTIONALLY DEFECTIVE DEMONSTRATION ONLY"}
+{"unit_id":"U0006","target_text":"**表 1. 虚构的参数值。** 该说明性光驱动离子门采用 5 nF 的标称电容和 10 ms 的脉冲持续时间 [2]。图 1 只是本合成文本中的一个占位引用。","status":"translated","writer":"rt.py record from batch_0001.md","note":"INTENTIONALLY DEFECTIVE DEMONSTRATION ONLY"}
+{"unit_id":"U0007","target_text":"说明：本文件中的每个名称、数值、引用和结果都是为一个最小软件示例而虚构的，并非真实实验的报告。[1] 只是一个虚构的文献引用标记，并非真实论文。","status":"translated","writer":"rt.py record from batch_0002.md"}

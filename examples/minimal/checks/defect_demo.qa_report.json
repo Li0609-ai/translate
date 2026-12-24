@@ -1,0 +1,248 @@
+{
+  "schema_version": "rgt.qa/v1",
+  "checked_at": "2026-12-24T05:15:19Z",
+  "tool": "rt.py 1.2.0 check",
+  "overall": "fail",
+  "counts": {
+    "error": 7,
+    "warning": 9,
+    "info": 0
+  },
+  "coverage": {
+    "source_units": 7,
+    "translated_nonempty": 7,
+    "missing_ids": [],
+    "untranslated_ids": []
+  },
+  "terminology": {
+    "locked_terms": 4,
+    "source_unit_term_hits": 9,
+    "hits_using_canonical_or_allowed": 8,
+    "hits_using_canonical": 8,
+    "hit_coverage_rate": 0.8889,
+    "terms": [
+      {
+        "term_id": "T001",
+        "source_term": "light-driven ion gate",
+        "target_term": "光驱动离子门",
+        "source_occurrences": 4,
+        "locked": true
+      },
+      {
+        "term_id": "T002",
+        "source_term": "open probability",
+        "target_term": "开放概率",
+        "source_occurrences": 3,
+        "locked": true
+      },
+      {
+        "term_id": "T003",
+        "source_term": "cofactor",
+        "target_term": "辅因子",
+        "source_occurrences": 2,
+        "locked": true
+      },
+      {
+        "term_id": "T004",
+        "source_term": "blue light",
+        "target_term": "蓝光",
+        "source_occurrences": 2,
+        "locked": true
+      }
+    ]
+  },
+  "preservation": {
+    "numeric_tokens": {
+      "source_total": 14,
+      "missing_or_changed": 2,
+      "retained_total": 12,
+      "retention_rate": 0.8571
+    },
+    "unit_symbols": {
+      "source_total": 5,
+      "missing_or_changed": 1,
+      "retained_total": 4,
+      "retention_rate": 0.8
+    },
+    "formula_tokens": {
+      "source_total": 3,
+      "missing_or_changed": 1,
+      "retained_total": 2,
+      "retention_rate": 0.6667
+    },
+    "citation_markers": {
+      "source_total": 2,
+      "missing_or_changed": 1,
+      "retained_total": 1,
+      "retention_rate": 0.5
+    }
+  },
+  "method_limits": [
+    "自动检查是必要下界，不是语义正确性的充分证明。",
+    "数字检查只比较可见数字记号，不能替代单位、指代、比较对象、因果/让步、否定范围的人工核对。",
+    "术语检查只对 status=locked 且 target_term 非空的条目生效；其精确匹配要求译文在原文出现术语时显式使用锁定译名。",
+    "否定、模糊、增减方向、相关/因果与 only 均为词表启发式，可能误报/漏报；error 也须结合原文确认，warning 须逐条语义复核，不能当作已证明。"
+  ],
+  "issues": [
+    {
+      "severity": "error",
+      "code": "glossary_forbidden_target",
+      "message": "译文出现禁止译法「光控离子门」",
+      "unit_id": "U0003",
+      "details": {
+        "term_id": "T001"
+      }
+    },
+    {
+      "severity": "error",
+      "code": "glossary_term_missing",
+      "message": "原文出现锁定术语「light-driven ion gate」，译文未使用锁定译名「光驱动离子门」或其 allowed_targets",
+      "unit_id": "U0003",
+      "details": {
+        "term_id": "T001",
+        "source_term": "light-driven ion gate",
+        "expected": "光驱动离子门"
+      }
+    },
+    {
+      "severity": "error",
+      "code": "number_missing_or_changed",
+      "message": "原文数字/百分号未在译文中原样出现: 0.72",
+      "unit_id": "U0003",
+      "details": {
+        "tokens": [
+          "0.72"
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "glossary_term_occurrence_shortfall",
+      "message": "锁定术语「blue light」在本单元原文出现 2 次，但译文只出现 1 次锁定译名；请显式保持每次术语翻译，勿无依据地省并为代词/笼统说法",
+      "unit_id": "U0003",
+      "details": {
+        "term_id": "T004",
+        "source_occurrences": 2,
+        "target_occurrences": 1,
+        "expected": "蓝光"
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "negation_cue_missing",
+      "message": "原文有否定/缺失线索，译文未见否定标记；请人工核对否定范围，不能把它译成肯定（启发式，可能漏检自然合译）",
+      "unit_id": "U0003"
+    },
+    {
+      "severity": "warning",
+      "code": "number_added_or_changed",
+      "message": "译文出现原文没有的数字记号（可能来自格式或擅自扩写）: 0.7",
+      "unit_id": "U0003",
+      "details": {
+        "tokens": [
+          "0.7"
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "formula_or_latex_missing_or_changed",
+      "message": "公式/LaTeX 片段未原样保留: $E_{\\mathrm{rev}}$",
+      "unit_id": "U0005",
+      "details": {
+        "tokens": [
+          "$E_{\\mathrm{rev}}$"
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "formula_added",
+      "message": "译文含原文没有的公式/LaTeX 片段: $E$",
+      "unit_id": "U0005",
+      "details": {
+        "tokens": [
+          "$E$"
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "hedge_or_evidential_cue_missing",
+      "message": "原文有模糊/推测/证据强度表达，译文未见对应弱化语；请确认没有把 suggests/may 等升格为确定结论",
+      "unit_id": "U0005"
+    },
+    {
+      "severity": "warning",
+      "code": "negation_cue_missing",
+      "message": "原文有否定/缺失线索，译文未见否定标记；请人工核对否定范围，不能把它译成肯定（启发式，可能漏检自然合译）",
+      "unit_id": "U0005"
+    },
+    {
+      "severity": "error",
+      "code": "citation_marker_missing_or_changed",
+      "message": "原文方括号数字引用标记未原样保留: bracket:[1]",
+      "unit_id": "U0006",
+      "details": {
+        "markers": [
+          "bracket:[1]"
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "number_missing_or_changed",
+      "message": "原文数字/百分号未在译文中原样出现: 1",
+      "unit_id": "U0006",
+      "details": {
+        "tokens": [
+          "1"
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "unit_symbol_missing_or_changed",
+      "message": "原文数字后的单位符号未在译文中原样保留: pF；请核对量纲、前缀和大小写（如 mM 与 M、pF 与 nF 不同）",
+      "unit_id": "U0006",
+      "details": {
+        "units": [
+          "pF"
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "citation_marker_added",
+      "message": "译文出现原文没有的括号引用式标记: bracket:[2]",
+      "unit_id": "U0006",
+      "details": {
+        "markers": [
+          "bracket:[2]"
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "number_added_or_changed",
+      "message": "译文出现原文没有的数字记号（可能来自格式或擅自扩写）: 2",
+      "unit_id": "U0006",
+      "details": {
+        "tokens": [
+          "2"
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "unit_symbol_added_or_changed",
+      "message": "译文出现原文数字后没有的单位符号: nF；请确认不是单位被替换或误读",
+      "unit_id": "U0006",
+      "details": {
+        "units": [
+          "nF"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1157 @@
+{
+  "schema_version": "rgt.result/v1",
+  "case_id": "PILOT-PLOSONE-0329599-EXCERPT",
+  "status": "success",
+  "status_reason": null,
+  "source_document": {
+    "document_id": "doc-e1a814487f1e",
+    "title": "Marine outfall discharges contribute to coastal microplastic pollution and the spread of antimicrobial resistance",
+    "path": "evaluation/pilot_source_en.md",
+    "format": "markdown",
+    "source_language": "en",
+    "target_language": "zh-CN",
+    "extraction": {
+      "tool": "rt.py 1.2.0 prepare",
+      "method": "built-in markdown block parser",
+      "page_count": 1,
+      "warnings": [],
+      "note": "文本与结构只来自实际输入；本工具不翻译、不补写。"
+    },
+    "document_scope": "all units in source_map.json; no outside content introduced"
+  },
+  "main_result": {
+    "type": "unit_aligned_bilingual_translation",
+    "direction": "en -> zh-CN",
+    "unit_count": 8,
+    "units": [
+      {
+        "unit_id": "U0001",
+        "kind": "title",
+        "source_text": "Marine outfall discharges contribute to coastal microplastic pollution and the spread of antimicrobial resistance",
+        "target_text": "海洋排污口的排放是沿海微塑料污染和抗微生物药物耐药性传播的促成因素",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 1,
+          "section": null,
+          "line_start": 1,
+          "line_end": 1,
+          "heading_level": 1
+        },
+        "locked_terms_hit": [
+          "T001",
+          "T002",
+          "T004"
+        ],
+        "notes": "QA 因果线索缺失为词表未覆盖：译文以“促成因素”明确保留 contributes to 的贡献性因果，不升格为唯一原因或已证明关系。",
+        "revision": 2
+      },
+      {
+        "unit_id": "U0002",
+        "kind": "heading",
+        "source_text": "Abstract",
+        "target_text": "摘要",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 2,
+          "section": "Abstract",
+          "line_start": 3,
+          "line_end": 3,
+          "heading_level": 2
+        },
+        "locked_terms_hit": [],
+        "revision": 1
+      },
+      {
+        "unit_id": "U0003",
+        "kind": "body",
+        "source_text": "Microplastics are widespread in marine environments, with significant contributions from land-based wastewater treatment plants (WWTPs). A desktop study was conducted on regulatory framework for marine outfalls in South African coastal cities. The South African regional policy permits proper disposal of wastewater in a marine outfall provided raw wastewater is treated and will not have an adverse effect on the receiving body. The experimental study investigated the capacity of microplastics to serve as reservoirs for multidrug-resistant (MDR) bacteria originating from WWTP effluent. Experiments challenging the regulations were based on microbiology of the effluent that is discharged through an outfall. Microcosms were set up by spiking seawater with WWTP effluent and adding the collected plastic pieces. Scanning electron microscopy (SEM) was used to determine colonization on the microplastics. After 30 days of microcosm exposure, selective media and incubation conditions were used to isolate Enterobacteriaceae. Pure isolates were tested against 16 antibiotics normally used in human clinical settings. In the initial biofilms directly from microplastics from the WWTPs, several genera generally associated with wastewater treatment were isolated. Dominant species isolated and identified were Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp.. Several isolates were resistant to the last resort of antibiotics, (doripenem and imipenem; 9% to 27%) and some of these isolates were resistant to up to ten of the antibiotics. These findings highlight that clinically relevant Enterobacteriaceae colonize microplastics and survive in biofilms on these microplastics surfaces. Bacterial infections caused by Carbapenem-resistant Enterobacteriaceae have become a global concern in the fight against bacterial infections. Our findings highlight the need for more data to challenge existing marine outfall policies and the outdated notion stating that dilution alone can solve pollution problems.",
+        "target_text": "微塑料广泛分布于海洋环境中，其中陆基污水处理厂（WWTPs）的贡献显著。对南非沿海城市海洋排污口的监管框架开展了一项案头研究。南非地区政策允许通过海洋排污口妥善处置废水，前提是原废水经过处理，且处理后不会对受纳水体产生不利影响。该实验研究考察了微塑料作为源自污水处理厂（WWTP）出水的多重耐药（MDR）细菌的储库的能力。这些对法规提出质疑的实验，以经排污口排放的出水的微生物学特征为依据。通过向海水中掺入污水处理厂（WWTP）出水并加入收集到的塑料碎片，构建了微宇宙体系。采用扫描电子显微镜（SEM）确定微塑料上的定殖情况。经过30天的微宇宙暴露后，使用选择性培养基和培养条件分离肠杆菌科。采用通常用于人类临床实践的16种抗生素，对纯分离株进行了检测。在直接取自污水处理厂（WWTPs）的微塑料的初始生物膜中，分离出了若干通常与废水处理相关的菌属。分离并鉴定出的优势种为柠檬酸杆菌属（Citrobacter sp.）、埃希氏菌属（Escherichia sp.）、肠杆菌属（Enterobacter sp.）、沙雷菌属（Serratia sp.）、克雷伯菌属（Klebsiella sp.）和假单胞菌属（Pseudomonas sp.）。若干分离株对作为最后手段的抗生素（多利培南和亚胺培南；9%至27%）耐药，其中一些分离株对多达十种抗生素耐药。这些发现凸显出，具有临床意义的肠杆菌科在微塑料上定殖，并在这些微塑料表面的生物膜中存活。由耐碳青霉烯类肠杆菌科引起的细菌感染，已成为全球抗击细菌感染工作中一个令人关切的问题。我们的发现凸显出，有必要获得更多数据，以质疑现行海洋排污口政策以及“仅靠稀释即可解决污染问题”这一过时观念。",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 3,
+          "section": "Abstract",
+          "line_start": 5,
+          "line_end": 5
+        },
+        "locked_terms_hit": [
+          "T001",
+          "T002",
+          "T003",
+          "T005",
+          "T006",
+          "T007",
+          "T009",
+          "T011"
+        ],
+        "notes": "T003 的 occurrence_shortfall 来自字面计数：源文首句的全称与括号缩写分别计数，加上后文 WWTP、WWTP、WWTPs 共 5 个命中；译文完整保留“污水处理厂”4 处，并保留对应的 WWTPs、WWTP、WWTP、WWTPs 共 4 个缩写位置，未省略指称。已补回后文缩写。",
+        "revision": 2
+      },
+      {
+        "unit_id": "U0004",
+        "kind": "heading",
+        "source_text": "Results",
+        "target_text": "结果",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 4,
+          "section": "Results",
+          "line_start": 7,
+          "line_end": 7,
+          "heading_level": 2
+        },
+        "locked_terms_hit": [],
+        "revision": 1
+      },
+      {
+        "unit_id": "U0005",
+        "kind": "heading",
+        "source_text": "Antibiotic susceptibility tests",
+        "target_text": "抗生素药敏试验",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 5,
+          "section": "Antibiotic susceptibility tests",
+          "line_start": 9,
+          "line_end": 9,
+          "heading_level": 3
+        },
+        "locked_terms_hit": [
+          "T007",
+          "T008"
+        ],
+        "revision": 1
+      },
+      {
+        "unit_id": "U0006",
+        "kind": "body",
+        "source_text": "The forty-eight (48) identified potential pathogenic species were subjected to antibiotic susceptibility tests by using the Kirby-Bauer disk diffusion method diluted to the 0.5 McFarland standard. The isolates were tested against 16 different antibiotics belonging to the ten different classes of antibiotics normally tested against Enterobacteriaceae. Fig 9 shows a heatmap with the different isolates showing either resistance (red), intermediate resistance (yellow), or susceptibility (green) with a view to the 16 antibiotics tested. Trends showed a 50% and more isolates were resistant to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid, and Fosfomycin. Isolates were found to be most susceptible to gentamycin and ciprofloxacin. Isolates were intermediate resistance to Ertapenem and imipenem. This is demonstrating emerging resistance to the carbapenem antibiotics.",
+        "target_text": "采用稀释至0.5麦氏标准的Kirby-Bauer纸片扩散法，对48种已鉴定出的潜在致病菌种进行了抗生素药敏试验。这些分离株接受了16种不同抗生素的检测；这些抗生素分属通常用于肠杆菌科检测的十个不同抗生素类别。图 9 显示了一幅热图，其中不同分离株对16种受试抗生素表现为耐药（红色）、中介耐药（黄色）或敏感（绿色）。趋势显示，有50%及以上的分离株对氨苄西林、阿莫西林-克拉维酸、甲氧苄啶-磺胺甲噁唑、土霉素、萘啶酸和磷霉素耐药。发现分离株对庆大霉素和环丙沙星最为敏感。分离株对厄他培南和亚胺培南表现为中介耐药。这表明对碳青霉烯类抗生素的耐药性正在出现。",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 6,
+          "section": "Antibiotic susceptibility tests",
+          "line_start": 11,
+          "line_end": 11
+        },
+        "locked_terms_hit": [
+          "T005",
+          "T007",
+          "T008",
+          "T009",
+          "T010"
+        ],
+        "notes": "QA 的 negation_cue_added 为词表误报：本单元仅以“不同”对译 different，并无擅加否定。原文 a 50% and more isolates 语法不完整，译文按“50%及以上”理解，未擅定更精确的数值或分母。",
+        "revision": 1
+      },
+      {
+        "unit_id": "U0007",
+        "kind": "heading",
+        "source_text": "Distribution of different bacterial species on the different plastic types",
+        "target_text": "不同细菌物种在不同塑料类型上的分布",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 7,
+          "section": "Distribution of different bacterial species on the different plastic types",
+          "line_start": 13,
+          "line_end": 13,
+          "heading_level": 3
+        },
+        "locked_terms_hit": [],
+        "notes": "QA 的 negation_cue_added 为词表误报：“不同”仅在两个 different 处出现，是原文的比较用语，不是新增否定。",
+        "revision": 1
+      },
+      {
+        "unit_id": "U0008",
+        "kind": "body",
+        "source_text": "An RDA ordination plot was used to directly relate environmental and species data. Fig 10 below illustrates an RDA triplot representing the association between the different plastic types sampled in the environment, the Enterobacteriaceae species identified, and their enzyme activities. The statistical association of these parameters was determined by using basic correlation matrices, and marked correlations were significant at P < 0.05. One species with specific extracellular enzymes showed a significant positive correlation to one of the three plastics sampled from the environment, as depicted in Fig 10. The correlation and p-value were as follows: (i) Hem_α and PS (p = 0.042). There were no statistically significant positive correlations observed for Hem_β, Hem_γ, proteinase, PE, and PP.",
+        "target_text": "采用 RDA 排序图直接关联环境数据与物种数据。下面的图 10 展示了一幅 RDA 三序图，呈现了从环境中采样的不同塑料类型、已鉴定的肠杆菌科物种及其酶活性之间的关联。这些参数的统计学关联通过基本相关矩阵确定，所标记的相关性在 P < 0.05 时具有统计学意义。如图 10 所示，一种具有特定胞外酶的物种与从环境中采样的三种塑料中的一种呈显著正相关。相关性和 p 值如下：（i）Hem_α 与 PS（p = 0.042）。对于 Hem_β、Hem_γ、蛋白酶、PE 和 PP，未观察到具有统计学显著性的正相关。",
+        "translation_status": "translated",
+        "anchor": {
+          "page": 1,
+          "paragraph": 8,
+          "section": "Distribution of different bacterial species on the different plastic types",
+          "line_start": 15,
+          "line_end": 15
+        },
+        "locked_terms_hit": [
+          "T005"
+        ],
+        "notes": "RDA、PS、PE、PP 在节选中未给全称；译文保留原缩写。Hem_α、Hem_β、Hem_γ、P < 0.05、p = 0.042 均按原文保留，未从图外信息补值。",
+        "revision": 1
+      }
+    ],
+    "glossary": [
+      {
+        "term_id": "T001",
+        "source_term": "marine outfall",
+        "source_variants": [
+          "marine outfalls"
+        ],
+        "target_term": "海洋排污口",
+        "allowed_targets": [],
+        "forbidden_targets": [],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0001",
+            "anchor": {
+              "page": 1,
+              "paragraph": 1,
+              "line": 1
+            }
+          },
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          }
+        ],
+        "note": "指废水排入海洋的排放口；全节选统一译为“海洋排污口”。"
+      },
+      {
+        "term_id": "T002",
+        "source_term": "microplastic",
+        "source_variants": [
+          "microplastics"
+        ],
+        "target_term": "微塑料",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "塑料微粒"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0001",
+            "anchor": {
+              "page": 1,
+              "paragraph": 1,
+              "line": 1
+            }
+          },
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          }
+        ],
+        "note": "环境科学通用术语；原文单复数同译。"
+      },
+      {
+        "term_id": "T003",
+        "source_term": "wastewater treatment plant",
+        "source_variants": [
+          "wastewater treatment plants",
+          "WWTP",
+          "WWTPs"
+        ],
+        "target_term": "污水处理厂",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "废水处理厂"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          }
+        ],
+        "note": "首现保留原文缩写 WWTPs；后文 WWTP/WWTPs 同义时均用锁定中文全称。"
+      },
+      {
+        "term_id": "T004",
+        "source_term": "antimicrobial resistance",
+        "source_variants": [],
+        "target_term": "抗微生物药物耐药性",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "抗菌药物耐药性",
+          "抗生素耐药性"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0001",
+            "anchor": {
+              "page": 1,
+              "paragraph": 1,
+              "line": 1
+            }
+          }
+        ],
+        "note": "采用抗微生物药物耐药性的规范中文表述，不缩窄为仅指抗生素耐药。"
+      },
+      {
+        "term_id": "T005",
+        "source_term": "Enterobacteriaceae",
+        "source_variants": [],
+        "target_term": "肠杆菌科",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "肠道杆菌科"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          },
+          {
+            "unit_id": "U0006",
+            "anchor": {
+              "page": 1,
+              "paragraph": 6,
+              "line": 11
+            }
+          },
+          {
+            "unit_id": "U0008",
+            "anchor": {
+              "page": 1,
+              "paragraph": 8,
+              "line": 15
+            }
+          }
+        ],
+        "note": "细菌科名；注意与 Enterobacter（肠杆菌属）区分。"
+      },
+      {
+        "term_id": "T006",
+        "source_term": "multidrug-resistant (MDR) bacteria",
+        "source_variants": [],
+        "target_term": "多重耐药（MDR）细菌",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "多重抗药菌"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          }
+        ],
+        "note": "保留原文缩略词 MDR，中文使用全角括号。"
+      },
+      {
+        "term_id": "T007",
+        "source_term": "antibiotic",
+        "source_variants": [
+          "antibiotics"
+        ],
+        "target_term": "抗生素",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "抗菌素"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          },
+          {
+            "unit_id": "U0005",
+            "anchor": {
+              "page": 1,
+              "paragraph": 5,
+              "line": 9
+            }
+          },
+          {
+            "unit_id": "U0006",
+            "anchor": {
+              "page": 1,
+              "paragraph": 6,
+              "line": 11
+            }
+          }
+        ],
+        "note": "antibiotics 是药物类别，不是 antibiotic resistance；全节选用“抗生素”。"
+      },
+      {
+        "term_id": "T008",
+        "source_term": "antibiotic susceptibility test",
+        "source_variants": [
+          "antibiotic susceptibility tests"
+        ],
+        "target_term": "抗生素药敏试验",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "抗生素敏感性试验"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0005",
+            "anchor": {
+              "page": 1,
+              "paragraph": 5,
+              "line": 9
+            }
+          },
+          {
+            "unit_id": "U0006",
+            "anchor": {
+              "page": 1,
+              "paragraph": 6,
+              "line": 11
+            }
+          }
+        ],
+        "note": "微生物学标准名称，标题与正文保持同一译名。"
+      },
+      {
+        "term_id": "T009",
+        "source_term": "carbapenem",
+        "source_variants": [],
+        "target_term": "碳青霉烯类",
+        "allowed_targets": [],
+        "forbidden_targets": [],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          },
+          {
+            "unit_id": "U0006",
+            "anchor": {
+              "page": 1,
+              "paragraph": 6,
+              "line": 11
+            }
+          }
+        ],
+        "note": "药物类别词干；在耐药表型与 antibiotic 连用时分别构成“耐碳青霉烯类”和“碳青霉烯类抗生素”。"
+      },
+      {
+        "term_id": "T010",
+        "source_term": "Kirby-Bauer disk diffusion method",
+        "source_variants": [],
+        "target_term": "Kirby-Bauer纸片扩散法",
+        "allowed_targets": [],
+        "forbidden_targets": [],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0006",
+            "anchor": {
+              "page": 1,
+              "paragraph": 6,
+              "line": 11
+            }
+          }
+        ],
+        "note": "专有方法名。保留 Kirby-Bauer，将 disk diffusion method 译为纸片扩散法。"
+      },
+      {
+        "term_id": "T011",
+        "source_term": "scanning electron microscopy",
+        "source_variants": [],
+        "target_term": "扫描电子显微镜",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "扫描电镜"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          }
+        ],
+        "note": "首现译文保留原文缩写 SEM。"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "E-U0001",
+      "unit_id": "U0001",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "Marine outfall discharges contribute to coastal microplastic pollution and the spread of antimicrobial resistance",
+      "anchor": {
+        "page": 1,
+        "paragraph": 1,
+        "section": null,
+        "line_start": 1,
+        "line_end": 1,
+        "heading_level": 1
+      }
+    },
+    {
+      "evidence_id": "E-U0002",
+      "unit_id": "U0002",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "Abstract",
+      "anchor": {
+        "page": 1,
+        "paragraph": 2,
+        "section": "Abstract",
+        "line_start": 3,
+        "line_end": 3,
+        "heading_level": 2
+      }
+    },
+    {
+      "evidence_id": "E-U0003",
+      "unit_id": "U0003",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "Microplastics are widespread in marine environments, with significant contributions from land-based wastewater treatment plants (WWTPs). A desktop study was conducted on regulatory framework for marine outfalls in South African coastal cities. The South African regional policy permits proper disposal of wastewater in a marine outfall provided raw wastewater is treated and will not have an adverse effect on the receiving body. The experimental study investigated the capacity of microplastics to serve as reservoirs for multidrug-resistant (MDR) bacteria originating from WWTP effluent. Experiments challenging the regulations were based on microbiology of the effluent that is discharged through an outfall. Microcosms were set up by spiking seawater with WWTP effluent and adding the collected plastic pieces. Scanning electron microscopy (SEM) was used to determine colonization on the microplastics. After 30 days of microcosm exposure, selective media and incubation conditions were used to isolate Enterobacteriaceae. Pure isolates were tested against 16 antibiotics normally used in human clinical settings. In the initial biofilms directly from microplastics from the WWTPs, several genera generally associated with wastewater treatment were isolated. Dominant species isolated and identified were Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp.. Several isolates were resistant to the last resort of antibiotics, (doripenem and imipenem; 9% to 27%) and some of these isolates were resistant to up to ten of the antibiotics. These findings highlight that clinically relevant Enterobacteriaceae colonize microplastics and survive in biofilms on these microplastics surfaces. Bacterial infections caused by Carbapenem-resistant Enterobacteriaceae have become a global concern in the fight against bacterial infections. Our findings highlight the need for more data to challenge existing marine outfall policies and the outdated notion stating that dilution alone can solve pollution problems.",
+      "anchor": {
+        "page": 1,
+        "paragraph": 3,
+        "section": "Abstract",
+        "line_start": 5,
+        "line_end": 5
+      }
+    },
+    {
+      "evidence_id": "E-U0004",
+      "unit_id": "U0004",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "Results",
+      "anchor": {
+        "page": 1,
+        "paragraph": 4,
+        "section": "Results",
+        "line_start": 7,
+        "line_end": 7,
+        "heading_level": 2
+      }
+    },
+    {
+      "evidence_id": "E-U0005",
+      "unit_id": "U0005",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "Antibiotic susceptibility tests",
+      "anchor": {
+        "page": 1,
+        "paragraph": 5,
+        "section": "Antibiotic susceptibility tests",
+        "line_start": 9,
+        "line_end": 9,
+        "heading_level": 3
+      }
+    },
+    {
+      "evidence_id": "E-U0006",
+      "unit_id": "U0006",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "The forty-eight (48) identified potential pathogenic species were subjected to antibiotic susceptibility tests by using the Kirby-Bauer disk diffusion method diluted to the 0.5 McFarland standard. The isolates were tested against 16 different antibiotics belonging to the ten different classes of antibiotics normally tested against Enterobacteriaceae. Fig 9 shows a heatmap with the different isolates showing either resistance (red), intermediate resistance (yellow), or susceptibility (green) with a view to the 16 antibiotics tested. Trends showed a 50% and more isolates were resistant to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid, and Fosfomycin. Isolates were found to be most susceptible to gentamycin and ciprofloxacin. Isolates were intermediate resistance to Ertapenem and imipenem. This is demonstrating emerging resistance to the carbapenem antibiotics.",
+      "anchor": {
+        "page": 1,
+        "paragraph": 6,
+        "section": "Antibiotic susceptibility tests",
+        "line_start": 11,
+        "line_end": 11
+      }
+    },
+    {
+      "evidence_id": "E-U0007",
+      "unit_id": "U0007",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "Distribution of different bacterial species on the different plastic types",
+      "anchor": {
+        "page": 1,
+        "paragraph": 7,
+        "section": "Distribution of different bacterial species on the different plastic types",
+        "line_start": 13,
+        "line_end": 13,
+        "heading_level": 3
+      }
+    },
+    {
+      "evidence_id": "E-U0008",
+      "unit_id": "U0008",
+      "relation": "source segment supporting the aligned target translation",
+      "source_quote": "An RDA ordination plot was used to directly relate environmental and species data. Fig 10 below illustrates an RDA triplot representing the association between the different plastic types sampled in the environment, the Enterobacteriaceae species identified, and their enzyme activities. The statistical association of these parameters was determined by using basic correlation matrices, and marked correlations were significant at P < 0.05. One species with specific extracellular enzymes showed a significant positive correlation to one of the three plastics sampled from the environment, as depicted in Fig 10. The correlation and p-value were as follows: (i) Hem_α and PS (p = 0.042). There were no statistically significant positive correlations observed for Hem_β, Hem_γ, proteinase, PE, and PP.",
+      "anchor": {
+        "page": 1,
+        "paragraph": 8,
+        "section": "Distribution of different bacterial species on the different plastic types",
+        "line_start": 15,
+        "line_end": 15
+      }
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit_id": "U0003",
+      "type": "translator_noted_uncertainty",
+      "detail": "源文 'diluted to the 0.5 McFarland standard' 在句法上修饰方法名，未明说被稀释的对象；译文按原文句法处理，没有补入‘菌液’等原文未写的对象。"
+    },
+    {
+      "unit_id": "U0006",
+      "type": "translator_noted_uncertainty",
+      "detail": "原文 'a 50% and more isolates' 语法不完整；译文按‘50%及以上’理解，未补造精确比例或分母。"
+    },
+    {
+      "unit_id": "U0006",
+      "type": "translator_noted_uncertainty",
+      "detail": "原文 '(doripenem and imipenem; 9% to 27%)' 未在本段说明区间内各百分比与具体药物或分离株的对应关系；译文保留数值与括号关系，不作推断。"
+    },
+    {
+      "unit_id": "U0008",
+      "type": "translator_noted_uncertainty",
+      "detail": "RDA、PS、PE、PP 在本节选中未给出全称，译文仅保留原缩写，未凭外部领域知识展开。"
+    },
+    {
+      "unit_id": "U0008",
+      "type": "translator_noted_uncertainty",
+      "detail": "原文未在本节选中给出 Hem_α、Hem_β、Hem_γ 的具体含义或全部相关系数值；译文仅按原文报告 p = 0.042 与未观察到统计学显著正相关的结果，未补图或补值。"
+    }
+  ],
+  "qa": {
+    "overall": "pass",
+    "counts": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    },
+    "coverage": {
+      "source_units": 8,
+      "translated_nonempty": 8,
+      "missing_ids": [],
+      "untranslated_ids": []
+    },
+    "terminology": {
+      "locked_terms": 11,
+      "source_unit_term_hits": 19,
+      "hits_using_canonical_or_allowed": 19,
+      "hits_using_canonical": 19,
+      "hit_coverage_rate": 1.0
+    },
+    "report_file": "qa_report.json",
+    "note": "确定性检查仅提供下界；语义与关系仍需逐句复核。"
+  },
+  "run_status": {
+    "status": "success",
+    "reason": null,
+    "completed_at": "2026-12-24T05:13:22Z",
+    "tool": "rt.py 1.2.0 publish",
+    "artifact_state": "final",
+    "translation_revisions": 2,
+    "official_score": null
+  },
+  "change_log": [
+    {
+      "time": "2026-12-24T05:08:52Z",
+      "actor": "pilot-skilled",
+      "action": "revised translation to preserve source strength",
+      "unit_id": "U0001",
+      "revision_from": 1,
+      "revision_to": 2,
+      "detail": "将“会加剧……并助长……”改为“是……的促成因素”，保留 contribute to 的贡献性因果，避免强化为加剧或唯一原因。"
+    },
+    {
+      "time": "2026-12-24T05:08:52Z",
+      "actor": "pilot-skilled",
+      "action": "revised translation to restore source abbreviations and condition clarity",
+      "unit_id": "U0003",
+      "revision_from": 1,
+      "revision_to": 2,
+      "detail": "补回源文后文 WWTP（2处）和 WWTPs（1处）缩写；将处理条件明确为“处理后不会对受纳水体产生不利影响”；未增加数据或结论。"
+    },
+    {
+      "time": "2026-12-24T05:08:52Z",
+      "actor": "pilot-skilled",
+      "action": "semantic QA disposition for causality_cue_missing",
+      "unit_id": "U0001",
+      "detail": "词表未检出“促成因素”的因果线索；人工逐句核对确认 contributes to 未被弱化或升格，因此保留自然译法。"
+    },
+    {
+      "time": "2026-12-24T05:08:52Z",
+      "actor": "pilot-skilled",
+      "action": "semantic QA disposition for glossary_term_occurrence_shortfall",
+      "unit_id": "U0003",
+      "detail": "源文首句全称及括号内 WWTPs 被脚本分别计数，共5个字面命中；译文保留4处“污水处理厂”和对应的4处 WWTPs/WWTP/WWTP/WWTPs 缩写位置，无概念漏译。"
+    },
+    {
+      "time": "2026-12-24T05:08:52Z",
+      "actor": "pilot-skilled",
+      "action": "semantic QA disposition for negation_cue_added",
+      "unit_id": "U0006",
+      "detail": "词表命中来自“不同”中的字素“不”；原文 different 多处对译为“不同”，译文未新增否定命题。"
+    },
+    {
+      "time": "2026-12-24T05:08:52Z",
+      "actor": "pilot-skilled",
+      "action": "semantic QA disposition for negation_cue_added",
+      "unit_id": "U0007",
+      "detail": "词表命中来自两个“不同”；它们分别对应原文两个 different，不是新增否定。"
+    },
+    {
+      "time": "2026-12-24T05:08:31Z",
+      "actor": "rt.py record",
+      "action": "revised unit translation",
+      "unit_id": "U0001",
+      "revision": 2,
+      "writer": "rt.py record from batch_0001.md"
+    },
+    {
+      "time": "2026-12-24T05:08:31Z",
+      "actor": "rt.py record",
+      "action": "revised unit translation",
+      "unit_id": "U0003",
+      "revision": 2,
+      "writer": "rt.py record from batch_0001.md"
+    },
+    {
+      "time": "2026-12-24T05:13:22Z",
+      "actor": "rt.py 1.2.0 publish",
+      "action": "assembled checked translation state into final artifacts",
+      "qa_overall": "pass",
+      "declared_status": "success"
+    }
+  ],
+  "artifacts": {
+    "result": "result.json",
+    "bilingual_translation": "translated_bilingual.md",
+    "glossary": "glossary.json",
+    "qa_report": "qa_report.json",
+    "source_map": "source_map.json",
+    "translations_editable": "translations.jsonl.txt"
+  },
+  "input_output_contract_reference": {
+    "required_top_level_fields": [
+      "case_id",
+      "status",
+      "main_result",
+      "glossary",
+      "evidence",
+      "uncertainties",
+      "run_status",
+      "change_log",
+      "pilot_only"
+    ],
+    "pilot_only": true,
+    "note": "Local pilot contract only; not a Playground official case format."
+  },
+  "glossary": {
+    "schema_version": "rgt.glossary/v1",
+    "source_language": "en",
+    "target_language": "zh-CN",
+    "terms": [
+      {
+        "term_id": "T001",
+        "source_term": "marine outfall",
+        "source_variants": [
+          "marine outfalls"
+        ],
+        "target_term": "海洋排污口",
+        "allowed_targets": [],
+        "forbidden_targets": [],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0001",
+            "anchor": {
+              "page": 1,
+              "paragraph": 1,
+              "line": 1
+            }
+          },
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          }
+        ],
+        "note": "指废水排入海洋的排放口；全节选统一译为“海洋排污口”。"
+      },
+      {
+        "term_id": "T002",
+        "source_term": "microplastic",
+        "source_variants": [
+          "microplastics"
+        ],
+        "target_term": "微塑料",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "塑料微粒"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0001",
+            "anchor": {
+              "page": 1,
+              "paragraph": 1,
+              "line": 1
+            }
+          },
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          }
+        ],
+        "note": "环境科学通用术语；原文单复数同译。"
+      },
+      {
+        "term_id": "T003",
+        "source_term": "wastewater treatment plant",
+        "source_variants": [
+          "wastewater treatment plants",
+          "WWTP",
+          "WWTPs"
+        ],
+        "target_term": "污水处理厂",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "废水处理厂"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          }
+        ],
+        "note": "首现保留原文缩写 WWTPs；后文 WWTP/WWTPs 同义时均用锁定中文全称。"
+      },
+      {
+        "term_id": "T004",
+        "source_term": "antimicrobial resistance",
+        "source_variants": [],
+        "target_term": "抗微生物药物耐药性",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "抗菌药物耐药性",
+          "抗生素耐药性"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0001",
+            "anchor": {
+              "page": 1,
+              "paragraph": 1,
+              "line": 1
+            }
+          }
+        ],
+        "note": "采用抗微生物药物耐药性的规范中文表述，不缩窄为仅指抗生素耐药。"
+      },
+      {
+        "term_id": "T005",
+        "source_term": "Enterobacteriaceae",
+        "source_variants": [],
+        "target_term": "肠杆菌科",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "肠道杆菌科"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          },
+          {
+            "unit_id": "U0006",
+            "anchor": {
+              "page": 1,
+              "paragraph": 6,
+              "line": 11
+            }
+          },
+          {
+            "unit_id": "U0008",
+            "anchor": {
+              "page": 1,
+              "paragraph": 8,
+              "line": 15
+            }
+          }
+        ],
+        "note": "细菌科名；注意与 Enterobacter（肠杆菌属）区分。"
+      },
+      {
+        "term_id": "T006",
+        "source_term": "multidrug-resistant (MDR) bacteria",
+        "source_variants": [],
+        "target_term": "多重耐药（MDR）细菌",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "多重抗药菌"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          }
+        ],
+        "note": "保留原文缩略词 MDR，中文使用全角括号。"
+      },
+      {
+        "term_id": "T007",
+        "source_term": "antibiotic",
+        "source_variants": [
+          "antibiotics"
+        ],
+        "target_term": "抗生素",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "抗菌素"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          },
+          {
+            "unit_id": "U0005",
+            "anchor": {
+              "page": 1,
+              "paragraph": 5,
+              "line": 9
+            }
+          },
+          {
+            "unit_id": "U0006",
+            "anchor": {
+              "page": 1,
+              "paragraph": 6,
+              "line": 11
+            }
+          }
+        ],
+        "note": "antibiotics 是药物类别，不是 antibiotic resistance；全节选用“抗生素”。"
+      },
+      {
+        "term_id": "T008",
+        "source_term": "antibiotic susceptibility test",
+        "source_variants": [
+          "antibiotic susceptibility tests"
+        ],
+        "target_term": "抗生素药敏试验",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "抗生素敏感性试验"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0005",
+            "anchor": {
+              "page": 1,
+              "paragraph": 5,
+              "line": 9
+            }
+          },
+          {
+            "unit_id": "U0006",
+            "anchor": {
+              "page": 1,
+              "paragraph": 6,
+              "line": 11
+            }
+          }
+        ],
+        "note": "微生物学标准名称，标题与正文保持同一译名。"
+      },
+      {
+        "term_id": "T009",
+        "source_term": "carbapenem",
+        "source_variants": [],
+        "target_term": "碳青霉烯类",
+        "allowed_targets": [],
+        "forbidden_targets": [],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          },
+          {
+            "unit_id": "U0006",
+            "anchor": {
+              "page": 1,
+              "paragraph": 6,
+              "line": 11
+            }
+          }
+        ],
+        "note": "药物类别词干；在耐药表型与 antibiotic 连用时分别构成“耐碳青霉烯类”和“碳青霉烯类抗生素”。"
+      },
+      {
+        "term_id": "T010",
+        "source_term": "Kirby-Bauer disk diffusion method",
+        "source_variants": [],
+        "target_term": "Kirby-Bauer纸片扩散法",
+        "allowed_targets": [],
+        "forbidden_targets": [],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0006",
+            "anchor": {
+              "page": 1,
+              "paragraph": 6,
+              "line": 11
+            }
+          }
+        ],
+        "note": "专有方法名。保留 Kirby-Bauer，将 disk diffusion method 译为纸片扩散法。"
+      },
+      {
+        "term_id": "T011",
+        "source_term": "scanning electron microscopy",
+        "source_variants": [],
+        "target_term": "扫描电子显微镜",
+        "allowed_targets": [],
+        "forbidden_targets": [
+          "扫描电镜"
+        ],
+        "match_case": false,
+        "enforcement": "strict",
+        "status": "locked",
+        "evidence": [
+          {
+            "unit_id": "U0003",
+            "anchor": {
+              "page": 1,
+              "paragraph": 3,
+              "line": 5
+            }
+          }
+        ],
+        "note": "首现译文保留原文缩写 SEM。"
+      }
+    ]
+  },
+  "pilot_only": true,
+  "contract_audit": {
+    "recognized": true,
+    "declared_required_fields": [
+      "case_id",
+      "status",
+      "main_result",
+      "glossary",
+      "evidence",
+      "uncertainties",
+      "run_status",
+      "change_log",
+      "pilot_only"
+    ],
+    "missing_required_fields": [],
+    "required_files": [],
+    "missing_required_files": [],
+    "extra_results_supplied": [
+      "glossary",
+      "pilot_only"
+    ],
+    "satisfied": true
+  }
+}

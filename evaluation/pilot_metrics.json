@@ -1,0 +1,174 @@
+{
+  "pilot_only": true,
+  "official_playground_score": null,
+  "warning": "Small out-of-sample diagnostic pilot on an easy, short CC BY excerpt. Not one of the three fixed official cases; not a basis for claiming a statistically or generally measured improvement rate.",
+  "source": {
+    "title": "Marine outfall discharges contribute to coastal microplastic pollution and the spread of antimicrobial resistance",
+    "doi": "10.1371/journal.pone.0329599",
+    "license": "CC BY 4.0",
+    "year": 2025,
+    "pmcid": "PMC12364349",
+    "excerpt_units": 8,
+    "excerpt_words": 549,
+    "excerpt_characters": 4019,
+    "scope": "title + full abstract + Results heading + two complete Results subsections"
+  },
+  "same_provider_model_for_both_independent_subagents": "deepseek-account/deepseek-flash (DeepSeek-V4.1-Flash)",
+  "baseline": {
+    "method": "One independent general-purpose translator subagent received only task + actual source excerpt; no Skill, glossary, scripts or rubric. Plain Chinese Markdown output; no structured result envelope.",
+    "output_file": "pilot_baseline_zh.md",
+    "sha256": "c8ed4421a5e222b99abb69926167619de418288dca7e5011f1f8d47a6cebd182",
+    "chars_including_markdown": 1303,
+    "blocks": 8,
+    "generic_qa_without_glossary": {
+      "error": 0,
+      "warning": 1,
+      "info": 0
+    },
+    "generic_overall": "pass_with_warnings",
+    "qa_issue_codes": [
+      "number_added_or_changed"
+    ],
+    "preservation": {
+      "numeric_tokens": {
+        "source_total": 14,
+        "missing_or_changed": 0,
+        "retained_total": 14,
+        "retention_rate": 1.0
+      },
+      "unit_symbols": {
+        "source_total": 3,
+        "missing_or_changed": 0,
+        "retained_total": 3,
+        "retention_rate": 1.0
+      },
+      "formula_tokens": {
+        "source_total": 3,
+        "missing_or_changed": 0,
+        "retained_total": 3,
+        "retention_rate": 1.0
+      },
+      "citation_markers": {
+        "source_total": 0,
+        "missing_or_changed": 0,
+        "retained_total": 0,
+        "retention_rate": null
+      }
+    },
+    "structured_uncertainty_notes": null
+  },
+  "skill": {
+    "tool": "rt.py 1.2.0",
+    "method": "A separate independent subagent read submission/SKILL.md and executed the evidence-grounded workflow using its script; final translation unchanged during v1.2 heuristic refinement.",
+    "output_file": "pilot_skill_zh.md",
+    "text_file": "pilot_skill_zh.md",
+    "sha256": "30678ee8cd63b883d0548d684be70da6c5dc86781521ea248f4d296cb3ba883b",
+    "status": "success",
+    "contract_satisfied": true,
+    "units": 8,
+    "evidence_items": 8,
+    "locked_terms": 11,
+    "term_hits": 19,
+    "term_hits_canonical_or_allowed": 19,
+    "hit_coverage_rate": 1.0,
+    "qa_final": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    },
+    "preservation": {
+      "numeric_tokens": {
+        "source_total": 14,
+        "missing_or_changed": 0,
+        "retained_total": 14,
+        "retention_rate": 1.0
+      },
+      "unit_symbols": {
+        "source_total": 3,
+        "missing_or_changed": 0,
+        "retained_total": 3,
+        "retention_rate": 1.0
+      },
+      "formula_tokens": {
+        "source_total": 3,
+        "missing_or_changed": 0,
+        "retained_total": 3,
+        "retention_rate": 1.0
+      },
+      "citation_markers": {
+        "source_total": 0,
+        "missing_or_changed": 0,
+        "retained_total": 0,
+        "retention_rate": null
+      }
+    },
+    "explicit_uncertainties": 5,
+    "actual_revised_units": 2,
+    "initial_qa_warnings_before_v12_refinement": {
+      "error": 0,
+      "warning": 4,
+      "info": 0
+    },
+    "after_v12_refinement_without_changing_translation": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    },
+    "qa_file": "pilot_skill_qa.json",
+    "result_envelope_file": "pilot_skill_result.json"
+  },
+  "blinded_editorial_review": {
+    "mapping_disclosure": "Judge reports call plain baseline A and Skill B. They did not know mapping or provenance while scoring.",
+    "judge_1": {
+      "source_file": "pilot_judge_1.md",
+      "A_baseline": {
+        "accuracy": 9.5,
+        "completeness": 10,
+        "terminology_consistency": 9.5,
+        "readability": 9.5,
+        "overall": 9.5
+      },
+      "B_skill": {
+        "accuracy": 9.5,
+        "completeness": 10,
+        "terminology_consistency": 9.0,
+        "readability": 9.0,
+        "overall": 9.4
+      },
+      "verdict": "A marginally ahead by about 0.1-0.2/10; practically tied; neither had substantive accuracy error or omission."
+    },
+    "judge_2": {
+      "source_file": "pilot_judge_2.md",
+      "A_baseline": {
+        "accuracy": 10,
+        "completeness": 10,
+        "terminology_consistency": 9.5,
+        "readability": 9.5,
+        "total_40": 39.0
+      },
+      "B_skill": {
+        "accuracy": 10,
+        "completeness": 10,
+        "terminology_consistency": 9.5,
+        "readability": 9.0,
+        "total_40": 38.5
+      },
+      "verdict": "A marginally ahead on readability; both excellent; neither had substantive accuracy error or omission."
+    }
+  },
+  "interpretation": {
+    "observed_accuracy_gain": false,
+    "summary": "Both translators were near the easy-excerpt ceiling; two blinded judges found no substantive accuracy or omission error in either and both marginally preferred baseline prose. Therefore this pilot does NOT claim raw accuracy improvement.",
+    "demonstrated_deltas": [
+      "Skill produced explicit 8/8 anchors/evidence, 11 locked terms with 19/19 coverage, numeric/unit/formula retention rates 1.0, 5 explicit uncertainties, and a 2-unit revision history.",
+      "Generic QA flagged 1 non-blocking numeric-notation warning on baseline (ten rendered as 10) and 2 initially; Skill after v1.2 refinement passed generic QA with 0 warnings. The pilot-driven heuristic refinements removed 4 false-positive warnings on the Skill output without changing its translation.",
+      "No timing or token-efficiency benefit was measured; structured workflow used more calls than direct translation."
+    ],
+    "limitations": [
+      "One short, easy excerpt from one paper; ceiling effect likely.",
+      "Blinded judges are same-provider model instances, not human peer reviewers; scores are ordinal editorial judgement.",
+      "Skill-authored glossary preferences were not used as gold standard for baseline in generic QA.",
+      "No official fixed cases, hidden answers, or official scores were accessed for this pilot."
+    ]
+  }
+}

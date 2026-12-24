@@ -1,0 +1,87 @@
+{
+  "schema_version": "rgt.qa/v1",
+  "checked_at": "2026-12-24T05:15:18Z",
+  "tool": "rt.py 1.2.0 check",
+  "overall": "pass",
+  "counts": {
+    "error": 0,
+    "warning": 0,
+    "info": 0
+  },
+  "coverage": {
+    "source_units": 7,
+    "translated_nonempty": 7,
+    "missing_ids": [],
+    "untranslated_ids": []
+  },
+  "terminology": {
+    "locked_terms": 4,
+    "source_unit_term_hits": 9,
+    "hits_using_canonical_or_allowed": 9,
+    "hits_using_canonical": 9,
+    "hit_coverage_rate": 1.0,
+    "terms": [
+      {
+        "term_id": "T001",
+        "source_term": "light-driven ion gate",
+        "target_term": "光驱动离子门",
+        "source_occurrences": 4,
+        "locked": true
+      },
+      {
+        "term_id": "T002",
+        "source_term": "open probability",
+        "target_term": "开放概率",
+        "source_occurrences": 3,
+        "locked": true
+      },
+      {
+        "term_id": "T003",
+        "source_term": "cofactor",
+        "target_term": "辅因子",
+        "source_occurrences": 2,
+        "locked": true
+      },
+      {
+        "term_id": "T004",
+        "source_term": "blue light",
+        "target_term": "蓝光",
+        "source_occurrences": 2,
+        "locked": true
+      }
+    ]
+  },
+  "preservation": {
+    "numeric_tokens": {
+      "source_total": 14,
+      "missing_or_changed": 0,
+      "retained_total": 14,
+      "retention_rate": 1.0
+    },
+    "unit_symbols": {
+      "source_total": 5,
+      "missing_or_changed": 0,
+      "retained_total": 5,
+      "retention_rate": 1.0
+    },
+    "formula_tokens": {
+      "source_total": 3,
+      "missing_or_changed": 0,
+      "retained_total": 3,
+      "retention_rate": 1.0
+    },
+    "citation_markers": {
+      "source_total": 2,
+      "missing_or_changed": 0,
+      "retained_total": 2,
+      "retention_rate": 1.0
+    }
+  },
+  "method_limits": [
+    "自动检查是必要下界，不是语义正确性的充分证明。",
+    "数字检查只比较可见数字记号，不能替代单位、指代、比较对象、因果/让步、否定范围的人工核对。",
+    "术语检查只对 status=locked 且 target_term 非空的条目生效；其精确匹配要求译文在原文出现术语时显式使用锁定译名。",
+    "否定、模糊、增减方向、相关/因果与 only 均为词表启发式，可能误报/漏报；error 也须结合原文确认，warning 须逐条语义复核，不能当作已证明。"
+  ],
+  "issues": []
+}

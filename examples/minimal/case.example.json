@@ -1,0 +1,29 @@
+{
+  "case_id": "SYNTHETIC-EXAMPLE-ONLY",
+  "example_only": true,
+  "disclaimer": "Synthetic software demonstration, not an official Playground case and not a real publication.",
+  "task": "Translate the entire actual input_en.md into Simplified Chinese with stable bilingual alignment, a locked glossary, and source evidence.",
+  "materials": [
+    {
+      "path": "input_en.md",
+      "media_type": "text/markdown"
+    }
+  ],
+  "source_language": "en",
+  "target_language": "zh-CN",
+  "output_contract": {
+    "required_top_level_fields": [
+      "case_id",
+      "status",
+      "main_result",
+      "glossary",
+      "evidence",
+      "uncertainties",
+      "run_status",
+      "change_log",
+      "example_only"
+    ],
+    "example_only": true,
+    "note": "This contract exists only to demonstrate --extra-results. Actual evaluation cases supply their own task.md/case.json contract and must be read first."
+  }
+}
