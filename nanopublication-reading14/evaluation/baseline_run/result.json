@@ -1,0 +1,692 @@
+{
+  "case_id": "pilot-v11-microplastics-2025",
+  "pilot_only": true,
+  "official": false,
+  "provenance": {
+    "role": "no-Skill baseline subject",
+    "attempt_type": "Actual independent reading attempt over the three assigned input files; not commentary about how the task would be done.",
+    "status": "Local diagnostic pilot only; this is not an official platform case and must not be presented as an official result.",
+    "input_directory": "C:/Users/Li/Documents/deepseek-harness/default-workspace/product-arena-09-0e8befd4/work/pilot_v11/input",
+    "inputs_read": ["task.md", "case.json", "paper_excerpt.md"],
+    "other_files_listed_or_read": false,
+    "skills_loaded": false,
+    "internet_used": false,
+    "inputs_modified": false,
+    "process_note": "The read tool displayed the long Abstract line truncated at 2,000 characters. The rest of that same line was read directly from paper_excerpt.md with a read-only local PowerShell read. No other workspace file was listed or read.",
+    "json_encoding": "UTF-8",
+    "evidence_status_vocabulary": {
+      "direct_study_result": "An empirical result or descriptive observation that the authors report from the study (as stated in the excerpt; not independently re-analysed here).",
+      "method_or_study_design": "What the authors say they did, aimed to do, or used to analyse data; not an empirical result.",
+      "authors_interpretation": "The authors' interpretive, evaluative, or recommendation language; not a directly demonstrated measurement.",
+      "background_context": "Framing or policy statements that are not findings of the reported experiment."
+    },
+    "confidence_semantics": "Each extraction_confidence.rating concerns only how faithfully the claim reflects the supplied excerpt. High means the wording or number is explicit or directly recoverable from a stated sentence; it is not a rating of study quality, scientific truth, or generalizability. Those boundaries are stated in each limitations field and in uncertainties."
+  },
+  "main_result": {
+    "direct_answer": "The excerpt reports that Enterobacteriaceae were isolated after 30 days from seawater microcosms spiked with wastewater treatment plant (WWTP) effluent and collected plastic pieces, and that pure isolates were tested against 16 antibiotics normally used in human clinical settings. Among the forty-eight (48) identified potential pathogenic 'species', the authors report that 50% or more of isolates were resistant to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid and Fosfomycin; isolates were most susceptible to gentamycin and ciprofloxacin, showed intermediate resistance to Ertapenem and imipenem, and several were resistant to doripenem and imipenem (9% to 27%), with some of these isolates resistant to up to ten antibiotics. The authors interpret these findings as showing that clinically relevant Enterobacteriaceae colonize microplastics and survive in biofilms, and as demonstrating emerging carbapenem resistance. Initial WWTP-microplastic biofilms yielded dominant species including Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp., and RDA showed one significant positive correlation between a species with specific extracellular enzymes and one of three sampled plastics (Hem_α and PS, p = 0.042). The authors call for more data to challenge marine outfall policies. The excerpt is limited to the Abstract and two Results subsections; it contains no figure data, full methods, or field evidence of AMR spread.",
+    "key_assertion_ids": ["A11", "A12", "A13", "A14", "A15", "A16", "A17", "A18", "A19", "A20", "A21", "A22", "A24", "A30", "A31", "A32", "A33", "A34", "A35", "A36", "A37", "A38", "A42", "A43"]
+  },
+  "assertions": [
+    {
+      "id": "A01",
+      "claim": "Microplastics are described as widespread in marine environments.",
+      "quote": "Microplastics are widespread in marine environments, with significant contributions from land-based wastewater treatment plants (WWTPs).",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 1, "sentence_end": 1, "excerpt_line": 5},
+      "attribution": "Authors' background framing (Abstract); no supporting citation or data are given in the excerpt.",
+      "evidence_status": "background_context",
+      "extraction_confidence": {"rating": "high", "basis": "The predicate 'are widespread in marine environments' is stated directly in Abstract sentence 1, with no hedge or numeric qualifier."},
+      "limitations": "Background claim, not a result of the reported study; the excerpt gives no evidence or citation supporting it."
+    },
+    {
+      "id": "A02",
+      "claim": "Land-based wastewater treatment plants (WWTPs) are described as making significant contributions to microplastics in marine environments.",
+      "quote": "Microplastics are widespread in marine environments, with significant contributions from land-based wastewater treatment plants (WWTPs).",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 1, "sentence_end": 1, "excerpt_line": 5},
+      "attribution": "Authors' background framing (Abstract); no supporting citation or data are given in the excerpt.",
+      "evidence_status": "background_context",
+      "extraction_confidence": {"rating": "high", "basis": "The phrase 'with significant contributions from land-based wastewater treatment plants (WWTPs)' directly grounds the contribution claim; its magnitude is not quantified."},
+      "limitations": "Background claim without a citation or estimate in the excerpt; 'significant' is not defined quantitatively."
+    },
+    {
+      "id": "A03",
+      "claim": "A desktop study was conducted on regulatory framework for marine outfalls in South African coastal cities.",
+      "quote": "A desktop study was conducted on regulatory framework for marine outfalls in South African coastal cities.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 2, "sentence_end": 2, "excerpt_line": 5},
+      "attribution": "Authors' description of one component of the study.",
+      "evidence_status": "method_or_study_design",
+      "extraction_confidence": {"rating": "high", "basis": "Explicit statement of a completed activity ('A desktop study was conducted') naming the regulatory focus and the South African coastal-city setting."},
+      "limitations": "The excerpt gives no details, sources, or findings of the desktop study beyond the policy summary in the next sentence."
+    },
+    {
+      "id": "A04",
+      "claim": "The South African regional policy permits proper disposal of wastewater in a marine outfall provided raw wastewater is treated and will not have an adverse effect on the receiving body.",
+      "quote": "The South African regional policy permits proper disposal of wastewater in a marine outfall provided raw wastewater is treated and will not have an adverse effect on the receiving body.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 3, "sentence_end": 3, "excerpt_line": 5},
+      "attribution": "Authors' summary of South African regional policy; the policy text itself is not reproduced in the excerpt.",
+      "evidence_status": "background_context",
+      "extraction_confidence": {"rating": "high", "basis": "Sentence 3 explicitly states the permission and both conditions ('provided raw wastewater is treated and will not have an adverse effect')."},
+      "limitations": "A secondary description only; no instrument name, citation, or legal test is given, and 'proper', 'treated', and 'adverse effect' are not defined."
+    },
+    {
+      "id": "A05",
+      "claim": "The experimental study investigated the capacity of microplastics to serve as reservoirs for multidrug-resistant (MDR) bacteria originating from WWTP effluent.",
+      "quote": "The experimental study investigated the capacity of microplastics to serve as reservoirs for multidrug-resistant (MDR) bacteria originating from WWTP effluent.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 4, "sentence_end": 4, "excerpt_line": 5},
+      "attribution": "Authors' stated experimental aim.",
+      "evidence_status": "method_or_study_design",
+      "extraction_confidence": {"rating": "high", "basis": "The sentence explicitly states what 'the experimental study investigated'; this is an aim, not a finding that the capacity was demonstrated."},
+      "limitations": "Reservoir capacity is framed as the question investigated; the excerpt does not show transfer or a reservoir mechanism."
+    },
+    {
+      "id": "A06",
+      "claim": "Experiments challenging the regulations were based on microbiology of the effluent that is discharged through an outfall.",
+      "quote": "Experiments challenging the regulations were based on microbiology of the effluent that is discharged through an outfall.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 5, "sentence_end": 5, "excerpt_line": 5},
+      "attribution": "Authors' rationale/description of their experiments.",
+      "evidence_status": "method_or_study_design",
+      "extraction_confidence": {"rating": "high", "basis": "Explicit 'were based on' rationale sentence; its object is 'microbiology of the effluent that is discharged through an outfall'."},
+      "limitations": "No detail of the regulatory challenge, effluent microbiology, or any comparison with the regulations appears in the excerpt."
+    },
+    {
+      "id": "A07",
+      "claim": "Microcosms were set up by spiking seawater with WWTP effluent and adding the collected plastic pieces.",
+      "quote": "Microcosms were set up by spiking seawater with WWTP effluent and adding the collected plastic pieces.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 6, "sentence_end": 6, "excerpt_line": 5},
+      "attribution": "Authors' method description (Abstract).",
+      "evidence_status": "method_or_study_design",
+      "extraction_confidence": {"rating": "high", "basis": "The two setup actions are stated directly: spiking seawater with WWTP effluent and adding collected plastic pieces to make microcosms."},
+      "limitations": "Replicate numbers, controls, plastic identity and amounts, and effluent concentration are not given; the origin of the 'collected plastic pieces' is not specified here."
+    },
+    {
+      "id": "A08",
+      "claim": "Scanning electron microscopy (SEM) was used to determine colonization on the microplastics.",
+      "quote": "Scanning electron microscopy (SEM) was used to determine colonization on the microplastics.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 7, "sentence_end": 7, "excerpt_line": 5},
+      "attribution": "Authors' method description (Abstract).",
+      "evidence_status": "method_or_study_design",
+      "extraction_confidence": {"rating": "high", "basis": "The method and its stated purpose are explicit: SEM 'was used to determine colonization on the microplastics'."},
+      "limitations": "Only the use of SEM is stated; no micrographs, colonization observations, or quantification are reported in the supplied text."
+    },
+    {
+      "id": "A09",
+      "claim": "After 30 days of microcosm exposure, selective media and incubation conditions were used to isolate Enterobacteriaceae.",
+      "quote": "After 30 days of microcosm exposure, selective media and incubation conditions were used to isolate Enterobacteriaceae.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 8, "sentence_end": 8, "excerpt_line": 5},
+      "attribution": "Authors' method description (Abstract).",
+      "evidence_status": "method_or_study_design",
+      "extraction_confidence": {"rating": "high", "basis": "The 30-day exposure and the isolation of Enterobacteriaceae with selective media and incubation conditions are stated in one sentence."},
+      "limitations": "A single 30-day observation is described in the excerpt; no baseline, time series, or recovery counts are given."
+    },
+    {
+      "id": "A10",
+      "claim": "Pure isolates were tested against 16 antibiotics normally used in human clinical settings.",
+      "quote": "Pure isolates were tested against 16 antibiotics normally used in human clinical settings.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 9, "sentence_end": 9, "excerpt_line": 5},
+      "attribution": "Authors' method description (Abstract).",
+      "evidence_status": "method_or_study_design",
+      "extraction_confidence": {"rating": "high", "basis": "The sentence explicitly states that 'Pure isolates were tested against 16 antibiotics normally used in human clinical settings.'"},
+      "limitations": "The excerpt does not list all 16 antibiotics here or report clinical outcomes; 'normally used in human clinical settings' is the authors' description of the panel."
+    },
+    {
+      "id": "A11",
+      "claim": "In the initial biofilms directly from microplastics from the WWTPs, several genera generally associated with wastewater treatment were isolated.",
+      "quote": "In the initial biofilms directly from microplastics from the WWTPs, several genera generally associated with wastewater treatment were isolated.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 10, "sentence_end": 10, "excerpt_line": 5},
+      "attribution": "Authors' reported observation (Abstract).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Both the source ('initial biofilms directly from microplastics from the WWTPs') and the outcome ('several genera ... were isolated') are explicit."},
+      "limitations": "The genera are not named in this sentence, 'several' is not quantified, and the excerpt does not say these are the same isolates used in the antibiotic tests."
+    },
+    {
+      "id": "A12",
+      "claim": "The authors list Citrobacter sp. among the dominant species isolated and identified.",
+      "quote": "Dominant species isolated and identified were Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp..",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 11, "sentence_end": 11, "excerpt_line": 5},
+      "attribution": "Authors' reported observation (Abstract).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Citrobacter sp. is the first taxon explicitly named in the sentence 'Dominant species isolated and identified were ...'."},
+      "limitations": "Dominance is not quantified (no counts, relative abundances, or order of abundance); the list's relationship to the later tested isolates is not specified."
+    },
+    {
+      "id": "A13",
+      "claim": "The authors list Escherichia sp. among the dominant species isolated and identified.",
+      "quote": "Dominant species isolated and identified were Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp..",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 11, "sentence_end": 11, "excerpt_line": 5},
+      "attribution": "Authors' reported observation (Abstract).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Escherichia sp. is explicitly the second taxon named in the dominance sentence, with the spelling as printed."},
+      "limitations": "Dominance is not quantified (no counts, relative abundances, or order of abundance); the list's relationship to the later tested isolates is not specified."
+    },
+    {
+      "id": "A14",
+      "claim": "The authors list Enterobacter sp. among the dominant species isolated and identified.",
+      "quote": "Dominant species isolated and identified were Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp..",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 11, "sentence_end": 11, "excerpt_line": 5},
+      "attribution": "Authors' reported observation (Abstract).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Enterobacter sp. is explicitly the third taxon named in the dominance sentence, with the spelling as printed."},
+      "limitations": "Dominance is not quantified (no counts, relative abundances, or order of abundance); the list's relationship to the later tested isolates is not specified."
+    },
+    {
+      "id": "A15",
+      "claim": "The authors list Serratia sp. among the dominant species isolated and identified.",
+      "quote": "Dominant species isolated and identified were Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp..",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 11, "sentence_end": 11, "excerpt_line": 5},
+      "attribution": "Authors' reported observation (Abstract).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Serratia sp. is explicitly the fourth taxon named in the dominance sentence, with the spelling as printed."},
+      "limitations": "Dominance is not quantified (no counts, relative abundances, or order of abundance); the list's relationship to the later tested isolates is not specified."
+    },
+    {
+      "id": "A16",
+      "claim": "The authors list Klebsiella sp. among the dominant species isolated and identified.",
+      "quote": "Dominant species isolated and identified were Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp..",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 11, "sentence_end": 11, "excerpt_line": 5},
+      "attribution": "Authors' reported observation (Abstract).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Klebsiella sp. is explicitly the fifth taxon named in the dominance sentence, with the spelling as printed."},
+      "limitations": "Dominance is not quantified (no counts, relative abundances, or order of abundance); the list's relationship to the later tested isolates is not specified."
+    },
+    {
+      "id": "A17",
+      "claim": "The authors list Pseudomonas sp. among the dominant species isolated and identified.",
+      "quote": "Dominant species isolated and identified were Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp..",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 11, "sentence_end": 11, "excerpt_line": 5},
+      "attribution": "Authors' reported observation (Abstract).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Pseudomonas sp. is explicitly the final taxon named in the dominance sentence, with no qualification in that sentence."},
+      "limitations": "The excerpt lists Pseudomonas sp. in the same dominance sentence although the surrounding work is framed around Enterobacteriaceae; it does not say whether Pseudomonas sp. was among the 48 organisms tested. Dominance is unquantified."
+    },
+    {
+      "id": "A18",
+      "claim": "Several isolates were resistant to the antibiotics doripenem and imipenem, which the abstract calls the last resort of antibiotics.",
+      "quote": "Several isolates were resistant to the last resort of antibiotics, (doripenem and imipenem; 9% to 27%) and some of these isolates were resistant to up to ten of the antibiotics.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 12, "sentence_end": 12, "excerpt_line": 5},
+      "attribution": "Authors' report of experimental results (Abstract); 'last resort' is their label.",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "The abstract sentence 12 explicitly says 'Several isolates were resistant to ... (doripenem and imipenem; 9% to 27%)'."},
+      "limitations": "No isolate identities, denominators, breakpoints, or drug-specific percentages are given here; resistance is as reported by the authors, not independently verified."
+    },
+    {
+      "id": "A19",
+      "claim": "The abstract reports a range of 9% to 27% in the parenthetical about resistance to doripenem and imipenem.",
+      "quote": "Several isolates were resistant to the last resort of antibiotics, (doripenem and imipenem; 9% to 27%) and some of these isolates were resistant to up to ten of the antibiotics.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 12, "sentence_end": 12, "excerpt_line": 5},
+      "attribution": "Authors' report of experimental results (Abstract).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "The numerals '9% to 27%' are explicitly printed immediately after naming doripenem and imipenem; presence of the range is certain."},
+      "limitations": "The excerpt does not state the denominator, whether the range is per-drug or combined, or what population the percentages describe, so the range's precise referent is uncertain."
+    },
+    {
+      "id": "A20",
+      "claim": "Some of these isolates were resistant to up to ten of the antibiotics.",
+      "quote": "Several isolates were resistant to the last resort of antibiotics, (doripenem and imipenem; 9% to 27%) and some of these isolates were resistant to up to ten of the antibiotics.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 12, "sentence_end": 12, "excerpt_line": 5},
+      "attribution": "Authors' report (Abstract); 'these isolates' refers to the isolates just described as resistant to doripenem/imipenem in the same sentence.",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "The phrase 'and some of these isolates were resistant to up to ten of the antibiotics' directly states an upper bound of ten among a subset."},
+      "limitations": "The number and proportion of such isolates, their identities, and which ten antibiotics are not reported in the excerpt; 'up to ten' does not mean exactly ten or all 16."
+    },
+    {
+      "id": "A21",
+      "claim": "The authors interpret the findings as showing that clinically relevant Enterobacteriaceae colonize microplastics.",
+      "quote": "These findings highlight that clinically relevant Enterobacteriaceae colonize microplastics and survive in biofilms on these microplastics surfaces.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 13, "sentence_end": 13, "excerpt_line": 5},
+      "attribution": "Authors' explicit interpretation introduced by 'These findings highlight that'.",
+      "evidence_status": "authors_interpretation",
+      "extraction_confidence": {"rating": "high", "basis": "The clause 'clinically relevant Enterobacteriaceae colonize microplastics' follows 'These findings highlight that', an explicit interpretive frame rather than a methods sentence."},
+      "limitations": "No clinical isolates, infection outcomes, or direct clinical-relevance measurements are reported in the excerpt; the label 'clinically relevant' is the authors'."
+    },
+    {
+      "id": "A22",
+      "claim": "The authors interpret the findings as showing that clinically relevant Enterobacteriaceae survive in biofilms on these microplastics surfaces.",
+      "quote": "These findings highlight that clinically relevant Enterobacteriaceae colonize microplastics and survive in biofilms on these microplastics surfaces.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 13, "sentence_end": 13, "excerpt_line": 5},
+      "attribution": "Authors' explicit interpretation introduced by 'These findings highlight that'.",
+      "evidence_status": "authors_interpretation",
+      "extraction_confidence": {"rating": "high", "basis": "The coordinated verb 'survive in biofilms on these microplastics surfaces' is part of the same explicitly framed interpretation sentence."},
+      "limitations": "No biofilm biomass, viability, CFU, or time-course data appear in the excerpt; survival is the authors' interpretation of findings presented elsewhere."
+    },
+    {
+      "id": "A23",
+      "claim": "The authors state that bacterial infections caused by Carbapenem-resistant Enterobacteriaceae have become a global concern in the fight against bacterial infections.",
+      "quote": "Bacterial infections caused by Carbapenem-resistant Enterobacteriaceae have become a global concern in the fight against bacterial infections.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 14, "sentence_end": 14, "excerpt_line": 5},
+      "attribution": "Authors' background assertion (Abstract); no citation is given in the excerpt.",
+      "evidence_status": "background_context",
+      "extraction_confidence": {"rating": "high", "basis": "The sentence explicitly states that such infections 'have become a global concern in the fight against bacterial infections'."},
+      "limitations": "Not a result of this study and unsupported by any citation or data within the excerpt."
+    },
+    {
+      "id": "A24",
+      "claim": "The authors state that their findings highlight the need for more data to challenge existing marine outfall policies.",
+      "quote": "Our findings highlight the need for more data to challenge existing marine outfall policies and the outdated notion stating that dilution alone can solve pollution problems.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 15, "sentence_end": 15, "excerpt_line": 5},
+      "attribution": "Authors' conclusion/recommendation ('Our findings highlight...').",
+      "evidence_status": "authors_interpretation",
+      "extraction_confidence": {"rating": "high", "basis": "The sentence explicitly says 'Our findings highlight the need for more data to challenge existing marine outfall policies'."},
+      "limitations": "A normative call for data, not a measured result; the excerpt does not identify which policies or what data are lacking."
+    },
+    {
+      "id": "A25",
+      "claim": "The authors describe as outdated the notion stating that dilution alone can solve pollution problems.",
+      "quote": "Our findings highlight the need for more data to challenge existing marine outfall policies and the outdated notion stating that dilution alone can solve pollution problems.",
+      "locator": {"section": "Abstract", "paragraph": 1, "sentence_start": 15, "sentence_end": 15, "excerpt_line": 5},
+      "attribution": "Authors' conclusion/framing (Abstract).",
+      "evidence_status": "authors_interpretation",
+      "extraction_confidence": {"rating": "high", "basis": "The words 'the outdated notion stating that dilution alone can solve pollution problems' directly support the characterization."},
+      "limitations": "Rhetorical/normative statement; the excerpt reports no test of dilution or of its effect on pollution."
+    },
+    {
+      "id": "A26",
+      "claim": "The forty-eight (48) identified potential pathogenic species were subjected to antibiotic susceptibility tests.",
+      "quote": "The forty-eight (48) identified potential pathogenic species were subjected to antibiotic susceptibility tests by using the Kirby-Bauer disk diffusion method diluted to the 0.5 McFarland standard.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 1, "sentence_end": 1, "excerpt_line": 11},
+      "attribution": "Authors' reported method and study population (Results).",
+      "evidence_status": "method_or_study_design",
+      "extraction_confidence": {"rating": "high", "basis": "The count 'forty-eight (48)' and the phrase 'were subjected to antibiotic susceptibility tests' appear explicitly in the first Results sentence."},
+      "limitations": "The excerpt calls them 'species'; whether 48 counts isolates or distinct species is unclear, and their source population is not specified. 'Potential pathogenic' is the authors' label, with no pathogenicity data in the excerpt."
+    },
+    {
+      "id": "A27",
+      "claim": "Antibiotic susceptibility testing used the Kirby-Bauer disk diffusion method, with dilution to the 0.5 McFarland standard.",
+      "quote": "The forty-eight (48) identified potential pathogenic species were subjected to antibiotic susceptibility tests by using the Kirby-Bauer disk diffusion method diluted to the 0.5 McFarland standard.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 1, "sentence_end": 1, "excerpt_line": 11},
+      "attribution": "Authors' method description (Results).",
+      "evidence_status": "method_or_study_design",
+      "extraction_confidence": {"rating": "high", "basis": "The exact method and dilution are named in the same Results sentence: 'Kirby-Bauer disk diffusion method diluted to the 0.5 McFarland standard'."},
+      "limitations": "No interpretive breakpoints, standard version, disk contents, or quality-control details are stated in the excerpt."
+    },
+    {
+      "id": "A28",
+      "claim": "The isolates were tested against 16 different antibiotics belonging to ten different classes normally tested against Enterobacteriaceae.",
+      "quote": "The isolates were tested against 16 different antibiotics belonging to the ten different classes of antibiotics normally tested against Enterobacteriaceae.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 2, "sentence_end": 2, "excerpt_line": 11},
+      "attribution": "Authors' method description (Results).",
+      "evidence_status": "method_or_study_design",
+      "extraction_confidence": {"rating": "high", "basis": "The numbers 16 and ten, and the 'normally tested against Enterobacteriaceae' qualifier, are stated in the same sentence."},
+      "limitations": "The ten classes and the full antibiotic panel are not enumerated in the excerpt; only six antibiotics are named in the later 'Trends' sentence."
+    },
+    {
+      "id": "A29",
+      "claim": "Fig 9 is described as a heatmap showing different isolates as resistant (red), intermediate resistance (yellow), or susceptible (green) with a view to the 16 antibiotics tested.",
+      "quote": "Fig 9 shows a heatmap with the different isolates showing either resistance (red), intermediate resistance (yellow), or susceptibility (green) with a view to the 16 antibiotics tested.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 3, "sentence_end": 3, "excerpt_line": 11, "figure": "Fig 9 (referenced; figure image not included in the excerpt)"},
+      "attribution": "Authors' textual description of Fig 9.",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "The classifications, their colour key, and the 16-antibiotic reference are explicitly given in the figure-description sentence."},
+      "limitations": "Fig 9 is not included in the excerpt; per-isolate classifications and the proportions behind them cannot be checked."
+    },
+    {
+      "id": "A30",
+      "claim": "The excerpt reports a trend that 50% or more of isolates were resistant to ampicillin.",
+      "quote": "Trends showed a 50% and more isolates were resistant to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid, and Fosfomycin.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 4, "sentence_end": 4, "excerpt_line": 11},
+      "attribution": "Authors' reported trend (Results text; Fig 9 not shown).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Ampicillin is the first of six drugs explicitly named in the sentence beginning 'Trends showed a 50% and more isolates were resistant to'."},
+      "limitations": "The exact percentage for ampicillin is not given in the excerpt text; 'a 50% and more isolates' is the source's nonstandard wording, and Fig 9 is unavailable."
+    },
+    {
+      "id": "A31",
+      "claim": "The excerpt reports a trend that 50% or more of isolates were resistant to amoxicillin-clavulanate.",
+      "quote": "Trends showed a 50% and more isolates were resistant to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid, and Fosfomycin.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 4, "sentence_end": 4, "excerpt_line": 11},
+      "attribution": "Authors' reported trend (Results text; Fig 9 not shown).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Amoxicillin-clavulanate is the second of six drugs explicitly named in the sentence beginning 'Trends showed a 50% and more isolates were resistant to'."},
+      "limitations": "The exact percentage for amoxicillin-clavulanate is not given in the excerpt text; 'a 50% and more isolates' is the source's nonstandard wording, and Fig 9 is unavailable."
+    },
+    {
+      "id": "A32",
+      "claim": "The excerpt reports a trend that 50% or more of isolates were resistant to trimethoprim-sulfamethoxazole.",
+      "quote": "Trends showed a 50% and more isolates were resistant to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid, and Fosfomycin.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 4, "sentence_end": 4, "excerpt_line": 11},
+      "attribution": "Authors' reported trend (Results text; Fig 9 not shown).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Trimethoprim-sulfamethoxazole is the third of six drugs explicitly named in the sentence beginning 'Trends showed a 50% and more isolates were resistant to'."},
+      "limitations": "The exact percentage for trimethoprim-sulfamethoxazole is not given in the excerpt text; 'a 50% and more isolates' is the source's nonstandard wording, and Fig 9 is unavailable."
+    },
+    {
+      "id": "A33",
+      "claim": "The excerpt reports a trend that 50% or more of isolates were resistant to oxytetracycline.",
+      "quote": "Trends showed a 50% and more isolates were resistant to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid, and Fosfomycin.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 4, "sentence_end": 4, "excerpt_line": 11},
+      "attribution": "Authors' reported trend (Results text; Fig 9 not shown).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Oxytetracycline is the fourth of six drugs explicitly named in the sentence beginning 'Trends showed a 50% and more isolates were resistant to'."},
+      "limitations": "The exact percentage for oxytetracycline is not given in the excerpt text; 'a 50% and more isolates' is the source's nonstandard wording, and Fig 9 is unavailable."
+    },
+    {
+      "id": "A34",
+      "claim": "The excerpt reports a trend that 50% or more of isolates were resistant to nalidixic acid.",
+      "quote": "Trends showed a 50% and more isolates were resistant to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid, and Fosfomycin.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 4, "sentence_end": 4, "excerpt_line": 11},
+      "attribution": "Authors' reported trend (Results text; Fig 9 not shown).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Nalidixic acid is the fifth of six drugs explicitly named in the sentence beginning 'Trends showed a 50% and more isolates were resistant to'."},
+      "limitations": "The exact percentage for nalidixic acid is not given in the excerpt text; 'a 50% and more isolates' is the source's nonstandard wording, and Fig 9 is unavailable."
+    },
+    {
+      "id": "A35",
+      "claim": "The excerpt reports a trend that 50% or more of isolates were resistant to Fosfomycin.",
+      "quote": "Trends showed a 50% and more isolates were resistant to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid, and Fosfomycin.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 4, "sentence_end": 4, "excerpt_line": 11},
+      "attribution": "Authors' reported trend (Results text; Fig 9 not shown).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Fosfomycin is the sixth and final drug explicitly named in the sentence beginning 'Trends showed a 50% and more isolates were resistant to'."},
+      "limitations": "The exact percentage for Fosfomycin is not given in the excerpt text; 'a 50% and more isolates' is the source's nonstandard wording, and Fig 9 is unavailable."
+    },
+    {
+      "id": "A36",
+      "claim": "Isolates were found to be most susceptible to gentamycin and ciprofloxacin.",
+      "quote": "Isolates were found to be most susceptible to gentamycin and ciprofloxacin.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 5, "sentence_end": 5, "excerpt_line": 11},
+      "attribution": "Authors' reported comparison (Results text; Fig 9 not shown).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "Results sentence 5 states the superlative directly for both named drugs: 'most susceptible to gentamycin and ciprofloxacin'."},
+      "limitations": "Exact susceptibility percentages and the margin over other antibiotics are not given in the text, and Fig 9 is absent; this is a relative, not absolute, susceptibility statement."
+    },
+    {
+      "id": "A37",
+      "claim": "The excerpt states that isolates were 'intermediate resistance' to Ertapenem and imipenem.",
+      "quote": "Isolates were intermediate resistance to Ertapenem and imipenem.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 6, "sentence_end": 6, "excerpt_line": 11},
+      "attribution": "Authors' reported susceptibility classification (Results).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "The exact phrase 'Isolates were intermediate resistance to Ertapenem and imipenem' is explicit."},
+      "limitations": "The proportion of isolates and interpretive breakpoints are not reported; this statement appears to conflict with or qualify the Abstract's resistance framing for imipenem, which the excerpt does not resolve."
+    },
+    {
+      "id": "A38",
+      "claim": "The authors interpret the susceptibility results as demonstrating emerging resistance to the carbapenem antibiotics.",
+      "quote": "This is demonstrating emerging resistance to the carbapenem antibiotics.",
+      "locator": {"section": "Results", "subsection": "Antibiotic susceptibility tests", "paragraph": 1, "sentence_start": 7, "sentence_end": 7, "excerpt_line": 11},
+      "attribution": "Authors' interpretation immediately following the susceptibility statements (Results).",
+      "evidence_status": "authors_interpretation",
+      "extraction_confidence": {"rating": "high", "basis": "The sentence uses the interpretive phrase 'This is demonstrating emerging resistance...' immediately after the carbapenem susceptibility statements."},
+      "limitations": "No temporal comparison or baseline is reported to support 'emerging'; the observation is an inference from the authors' reading of the susceptibility results."
+    },
+    {
+      "id": "A39",
+      "claim": "An RDA ordination plot was used to directly relate environmental and species data.",
+      "quote": "An RDA ordination plot was used to directly relate environmental and species data.",
+      "locator": {"section": "Results", "subsection": "Distribution of different bacterial species on the different plastic types", "paragraph": 1, "sentence_start": 1, "sentence_end": 1, "excerpt_line": 15},
+      "attribution": "Authors' method description (Results).",
+      "evidence_status": "method_or_study_design",
+      "extraction_confidence": {"rating": "high", "basis": "Explicit statement of the use and purpose of an RDA ordination plot in the first sentence of this Results subsection."},
+      "limitations": "No ordination model specification, variance explained, or test statistics are given in the excerpt."
+    },
+    {
+      "id": "A40",
+      "claim": "Fig 10 is described as an RDA triplot representing the association between the different plastic types sampled in the environment, the Enterobacteriaceae species identified, and their enzyme activities.",
+      "quote": "Fig 10 below illustrates an RDA triplot representing the association between the different plastic types sampled in the environment, the Enterobacteriaceae species identified, and their enzyme activities.",
+      "locator": {"section": "Results", "subsection": "Distribution of different bacterial species on the different plastic types", "paragraph": 1, "sentence_start": 2, "sentence_end": 2, "excerpt_line": 15, "figure": "Fig 10 (referenced; figure image not included in the excerpt)"},
+      "attribution": "Authors' textual description of Fig 10.",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "The figure is explicitly described as an RDA triplot linking the three named variable sets."},
+      "limitations": "Fig 10 is not included, the numbers and identities of plastic types are not stated here, and the associations cannot be independently checked."
+    },
+    {
+      "id": "A41",
+      "claim": "The statistical association of these parameters was determined using basic correlation matrices, and marked correlations were significant at P < 0.05.",
+      "quote": "The statistical association of these parameters was determined by using basic correlation matrices, and marked correlations were significant at P < 0.05.",
+      "locator": {"section": "Results", "subsection": "Distribution of different bacterial species on the different plastic types", "paragraph": 1, "sentence_start": 3, "sentence_end": 3, "excerpt_line": 15},
+      "attribution": "Authors' method description (Results).",
+      "evidence_status": "method_or_study_design",
+      "extraction_confidence": {"rating": "high", "basis": "Both the correlation-matrix method and the P < 0.05 threshold are stated explicitly."},
+      "limitations": "'Basic correlation matrices' and 'marked correlations' are not defined, and multiple-testing control is not reported."
+    },
+    {
+      "id": "A42",
+      "claim": "One species with specific extracellular enzymes showed a significant positive correlation to one of the three plastics sampled from the environment; the reported correlation is Hem_α and PS (p = 0.042).",
+      "quote": "One species with specific extracellular enzymes showed a significant positive correlation to one of the three plastics sampled from the environment, as depicted in Fig 10. The correlation and p-value were as follows: (i) Hem_α and PS (p = 0.042).",
+      "locator": {"section": "Results", "subsection": "Distribution of different bacterial species on the different plastic types", "paragraph": 1, "sentence_start": 4, "sentence_end": 5, "excerpt_line": 15, "figure": "Fig 10 (cited as the depiction; figure image not included in the excerpt)"},
+      "attribution": "Authors' reported statistical result (Results).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "The correlation and its p-value are explicitly printed as 'Hem_α and PS (p = 0.042)', after the sentence about one species and one of three plastics."},
+      "limitations": "The species is not named; correlation coefficient, effect size, sample size, and multiplicity correction are absent; p = 0.042 is close to 0.05. The abbreviations Hem_α and PS are not expanded in the excerpt. Correlation is not evidence of causation."
+    },
+    {
+      "id": "A43",
+      "claim": "There were no statistically significant positive correlations observed for Hem_β, Hem_γ, proteinase, PE, and PP.",
+      "quote": "There were no statistically significant positive correlations observed for Hem_β, Hem_γ, proteinase, PE, and PP.",
+      "locator": {"section": "Results", "subsection": "Distribution of different bacterial species on the different plastic types", "paragraph": 1, "sentence_start": 6, "sentence_end": 6, "excerpt_line": 15},
+      "attribution": "Authors' reported negative result (Results).",
+      "evidence_status": "direct_study_result",
+      "extraction_confidence": {"rating": "high", "basis": "The sentence explicitly reports the absence of 'statistically significant positive correlations' for the named set."},
+      "limitations": "This is a negative significance statement, not evidence of zero correlation; coefficients, p-values, power, and the exact set of tested pairings are not given in the excerpt."
+    }
+  ],
+  "uncertainties": [
+    {
+      "id": "U01",
+      "kind": "scope_limit",
+      "topic": "Only the Abstract and two Results subsections are supplied",
+      "detail": "The excerpt contains the title, Abstract (15 sentences), and two Results subsections: 'Antibiotic susceptibility tests' (7 sentences) and 'Distribution of different bacterial species on the different plastic types' (6 sentences). The full Introduction, Methods, remaining Results, Discussion, tables, figure images, figure legends, and supplementary material are absent. Statements about the rest of the article, study quality, or unreported analyses cannot be verified from this excerpt.",
+      "related_assertion_ids": []
+    },
+    {
+      "id": "U02",
+      "kind": "too_strong_to_assert",
+      "topic": "Outfall-attributable coastal spread or environmental causation",
+      "detail": "The described experiment is a laboratory microcosm setup (seawater spiked with WWTP effluent plus collected plastic pieces) and a desktop policy study. The excerpt reports no field measurement of coastal microplastic or antimicrobial-resistance (AMR) contamination, no outfall-attributable transmission, and no population-level spread. Assertions that marine outfall discharges caused, quantified, or contributed to AMR spread in coastal environments would exceed the excerpt, notwithstanding the article title's wording.",
+      "related_assertion_ids": ["A05", "A06", "A07", "A42"]
+    },
+    {
+      "id": "U03",
+      "kind": "too_strong_to_assert",
+      "topic": "Whether microplastics caused, enriched, or were necessary for resistance",
+      "detail": "No control or comparator results (for example, effluent or seawater without plastic, or plastic without effluent) are reported in the excerpt. It therefore cannot establish that microplastics increased resistance prevalence, selected resistant isolates, or were necessary for persistence. Causal statements such as 'microplastics drive antimicrobial resistance' are not supported by the supplied text.",
+      "related_assertion_ids": ["A05", "A07", "A09", "A21", "A22", "A42"]
+    },
+    {
+      "id": "U04",
+      "kind": "too_strong_to_assert",
+      "topic": "Reservoir capacity and transfer mechanism",
+      "detail": "Capacity to serve as reservoirs is stated as what the experimental study investigated, i.e. an aim. The excerpt contains no transfer experiment, resistance-gene or mobile-element data, plasmid analysis, or evidence of transmission from microplastics to water, animals, or people. Calling microplastics proven reservoirs or vectors of AMR spread is too strong for the excerpt.",
+      "related_assertion_ids": ["A05", "A21", "A22"]
+    },
+    {
+      "id": "U05",
+      "kind": "unreported",
+      "topic": "Microcosm and sampling design details",
+      "detail": "Numbers of microcosm replicates, controls, plastic types, amounts and preparation, effluent source and concentration, seawater source, temperature and lighting, and sampling beyond the 30-day endpoint are not given in the excerpt. The origin of the 'collected plastic pieces' and the identity of the three 'plastics sampled from the environment' are not fully specified. Replication and generalizability therefore cannot be assessed.",
+      "related_assertion_ids": ["A07", "A08", "A09", "A40", "A42"]
+    },
+    {
+      "id": "U06",
+      "kind": "uncertain_or_conflicting",
+      "topic": "What the number 48 counts, and which population it describes",
+      "detail": "The Results sentence says 'forty-eight (48) identified potential pathogenic species', while other sentences use 'isolates' and 'Pure isolates'. It is unclear whether 48 counts isolates, distinct species, or both; whether all 48 were Enterobacteriaceae; and whether they came from the initial WWTP microplastic biofilms, the 30-day microcosms, or both. The excerpt does not explicitly equate these populations, so '48 isolates' or '48 species from the microcosms' should not be asserted without qualification.",
+      "related_assertion_ids": ["A10", "A11", "A26"]
+    },
+    {
+      "id": "U07",
+      "kind": "unreported",
+      "topic": "Meaning of 'dominant' and the inclusion of Pseudomonas sp.",
+      "detail": "No counts, relative abundances, or ordering criterion are provided for the six dominant taxa. The sentence lists Pseudomonas sp. alongside five other genera although the surrounding work is framed around Enterobacteriaceae; the excerpt does not state whether Pseudomonas sp. was among the 48 tested organisms or how it was classified for the susceptibility analysis. It should neither be silently dropped from the reported list nor assumed to be an Enterobacteriaceae test result.",
+      "related_assertion_ids": ["A12", "A13", "A14", "A15", "A16", "A17"]
+    },
+    {
+      "id": "U08",
+      "kind": "unreported",
+      "topic": "Susceptibility-test interpretation criteria",
+      "detail": "The excerpt names Kirby-Bauer disk diffusion and dilution to the 0.5 McFarland standard, but gives no zone-diameter breakpoints, interpretive standard, disk antibiotic content, quality-control strains, or rule for assigning the 'intermediate resistance' category. The labels resistant, intermediate, and susceptible are therefore the authors' reported classifications and were not independently verified here.",
+      "related_assertion_ids": ["A27", "A29", "A30", "A31", "A32", "A33", "A34", "A35", "A36", "A37"]
+    },
+    {
+      "id": "U09",
+      "kind": "unreported",
+      "topic": "Exact percentages at the '50% and more' threshold",
+      "detail": "For the six named antibiotics the text gives only the threshold phrase 'a 50% and more isolates were resistant'. Exact per-antibiotic percentages, denominators, confidence intervals, and statistical tests are not given in the excerpt text. The wording therefore does not support exact prevalence estimates or ranking the six antibiotics by resistance.",
+      "related_assertion_ids": ["A30", "A31", "A32", "A33", "A34", "A35"]
+    },
+    {
+      "id": "U10",
+      "kind": "unreported",
+      "topic": "'Most susceptible' superlative is not quantified",
+      "detail": "The excerpt states that isolates were most susceptible to gentamycin and ciprofloxacin but gives no percentages, zone sizes, or margins of difference. It cannot be upgraded to claims that isolates were fully or universally susceptible, or that these drugs were uniformly effective; Fig 9 is not supplied.",
+      "related_assertion_ids": ["A36"]
+    },
+    {
+      "id": "U11",
+      "kind": "uncertain_or_conflicting",
+      "topic": "What the 9% to 27% range measures",
+      "detail": "The abstract reports '(doripenem and imipenem; 9% to 27%)' without stating the denominator or n, whether the range refers to each drug separately or to both together, whether it is a proportion of all tested isolates or only a subset, or whether it includes intermediate results. It cannot be asserted that 9-27% of all isolates were resistant to both drugs or to either drug individually.",
+      "related_assertion_ids": ["A18", "A19"]
+    },
+    {
+      "id": "U12",
+      "kind": "uncertain_or_conflicting",
+      "topic": "Imipenem and carbapenems: resistant in the Abstract versus intermediate in the Results",
+      "detail": "The Abstract says several isolates were resistant to doripenem and imipenem (9% to 27%). In the Results, the classifications 'intermediate resistance' are reported for Ertapenem and imipenem, followed by the statement about emerging resistance to carbapenem antibiotics. The excerpt does not reconcile whether 'resistant' in the Abstract includes intermediate isolates, whether different isolates or subpopulations are involved, or how each drug maps to the range. A specific imipenem resistance rate or categorical 'confirmed resistant to imipenem' claim would therefore be too strong.",
+      "related_assertion_ids": ["A18", "A19", "A37", "A38"]
+    },
+    {
+      "id": "U13",
+      "kind": "too_strong_to_assert",
+      "topic": "'Emerging resistance' implies a temporal trend that is not shown",
+      "detail": "The excerpt reports susceptibility testing after a 30-day microcosm exposure and gives no baseline prevalence, earlier time point, historical comparison, or other temporal series. 'Emerging resistance' is the authors' interpretive statement, not an established temporal trend in the supplied text.",
+      "related_assertion_ids": ["A38"]
+    },
+    {
+      "id": "U14",
+      "kind": "unreported",
+      "topic": "Who was resistant to up to ten antibiotics, and to which ten",
+      "detail": "The statement that 'some of these isolates were resistant to up to ten of the antibiotics' gives no number or proportion of such isolates, no identities, and no list of the ten antibiotics involved. It does not mean all isolates, exactly ten isolates, or resistance to all 16 tested antibiotics; the upper-bound word 'up to' must be preserved.",
+      "related_assertion_ids": ["A20"]
+    },
+    {
+      "id": "U15",
+      "kind": "unreported",
+      "topic": "MDR status is not defined or counted per isolate in the excerpt",
+      "detail": "The Abstract frames the study as investigating reservoirs for 'multidrug-resistant (MDR) bacteria', but the excerpt does not define MDR for this study or report how many isolates met that definition. It is not warranted to label all isolates MDR, or to infer that every isolate resistant to up to ten antibiotics was formally classified as MDR.",
+      "related_assertion_ids": ["A05", "A20"]
+    },
+    {
+      "id": "U16",
+      "kind": "too_strong_to_assert",
+      "topic": "'Clinically relevant' is the authors' interpretation, without clinical outcome data",
+      "detail": "The Abstract says the findings highlight that 'clinically relevant' Enterobacteriaceae colonize and survive, but the excerpt reports no clinical isolates, infection or treatment outcomes, virulence or pathogenicity assays, or clinical-setting sampling. It cannot be asserted that these isolates cause human infection or are clinically significant.",
+      "related_assertion_ids": ["A21", "A22"]
+    },
+    {
+      "id": "U17",
+      "kind": "unreported",
+      "topic": "No quantitative colonization, biofilm, or survival results are shown in the excerpt",
+      "detail": "SEM is mentioned only as a method used to determine colonization; no micrographs, colonization rates, biofilm biomass, viable counts, or time-course measurements appear. 'Survive in biofilms' is the authors' interpretive summary. The excerpt supports reporting that isolation followed 30 days of exposure, but not quantifying colonization or survival throughout that period.",
+      "related_assertion_ids": ["A08", "A09", "A21", "A22"]
+    },
+    {
+      "id": "U18",
+      "kind": "unreported",
+      "topic": "RDA and correlation details are missing",
+      "detail": "The single significant positive correlation is reported only as '(i) Hem_α and PS (p = 0.042)'. The species is not named; the abbreviations Hem_α and PS are not expanded in the excerpt; the correlation coefficient, R squared, variance explained, effect size, sample size, and multiple-comparison control are not stated. 'Basic correlation matrices' and 'marked correlations' are undefined. The excerpt does not support statements about strength, causation, or generalization of this association.",
+      "related_assertion_ids": ["A39", "A40", "A41", "A42"]
+    },
+    {
+      "id": "U19",
+      "kind": "too_strong_to_assert",
+      "topic": "Non-significant positive correlations do not mean no association",
+      "detail": "The statement that 'There were no statistically significant positive correlations observed for Hem_β, Hem_γ, proteinase, PE, and PP' reports absence of statistical significance for positive correlations. It is not evidence of zero correlation or of no effect; coefficients, p-values, statistical power, and the exact tested pairings are not supplied. 'No correlation' or 'no association' would be too strong.",
+      "related_assertion_ids": ["A43"]
+    },
+    {
+      "id": "U20",
+      "kind": "scope_limit",
+      "topic": "Generalizability beyond the described laboratory system",
+      "detail": "The experiment used spiked seawater microcosms with collected plastic pieces and culture on selective media. The excerpt does not establish that the results extend to in situ coastal waters, all marine microplastics, all Enterobacteriaceae, other geographic regions, or human clinical treatment. The policy discussion concerns South African coastal cities, and the excerpt provides no evidence of effectiveness or failure of any real-world policy.",
+      "related_assertion_ids": ["A07", "A09", "A26", "A42"]
+    },
+    {
+      "id": "U21",
+      "kind": "unreported",
+      "topic": "Fig 9 and Fig 10 are referenced but not included",
+      "detail": "The heatmap (Fig 9) and RDA triplot (Fig 10) are cited in the text, but no images, captions, or numerical panels are included in the excerpt. Per-isolate resistance calls, exact percentages, RDA ordination structure, and which taxa or enzyme-plastic combinations were tested cannot be independently checked from the supplied material.",
+      "related_assertion_ids": ["A29", "A40", "A42", "A43"]
+    },
+    {
+      "id": "U22",
+      "kind": "scope_limit",
+      "topic": "Background and policy statements are not experimental evidence",
+      "detail": "Statements that microplastics are widespread, that land-based WWTPs make significant contributions, that carbapenem-resistant Enterobacteriaceae infections are a global concern, that the South African policy permits outfall disposal under conditions, and that dilution alone is an outdated solution are background/framing or normative statements. The excerpt cites no external literature, policy text, or data for them; they must not be presented as results of this study.",
+      "related_assertion_ids": ["A01", "A02", "A04", "A23", "A24", "A25"]
+    },
+    {
+      "id": "U23",
+      "kind": "too_strong_to_assert",
+      "topic": "Susceptibility categories do not establish clinical treatment failure",
+      "detail": "Testing against antibiotics described as normally used in human clinical settings, using disk diffusion, does not by itself establish clinical treatment failure, untreatability, or patient outcomes. The excerpt reports no clinical outcome data and no breakpoint details; extrapolation to clinical practice would be too strong.",
+      "related_assertion_ids": ["A10", "A21", "A22", "A28", "A30", "A31", "A32", "A33", "A34", "A35", "A36", "A37"]
+    },
+    {
+      "id": "U24",
+      "kind": "unreported",
+      "topic": "No resistance mechanisms or genetic data in the excerpt",
+      "detail": "The excerpt identifies no resistance genes, mutations, enzymes, plasmids, or mobile genetic elements and reports no genomic, gene-expression, or gene-transfer assays. Mechanistic claims about how resistance arises, is conferred, or spreads are unsupported by the supplied text.",
+      "related_assertion_ids": ["A05", "A20", "A38"]
+    },
+    {
+      "id": "U25",
+      "kind": "scope_limit",
+      "topic": "Culture-based and selective scope of the reported isolates",
+      "detail": "Isolates were obtained using selective media and incubation conditions and then tested as pure isolates. The excerpt does not report the total bacterial community, unculturable organisms, isolation efficiency, or how representative the recovered isolates are. Conclusions should be confined to the isolates actually recovered and tested, not to all microplastic-associated bacteria.",
+      "related_assertion_ids": ["A09", "A26", "A42", "A43"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article_metadata",
+      "from": "case.json",
+      "citation": "Bhikhoo R, Bezuidenhout K, Molale-Tom L, Mienie C, Bezuidenhout C. Marine outfall discharges contribute to coastal microplastic pollution and the spread of antimicrobial resistance. PLOS One, 2025.",
+      "journal": "PLOS One",
+      "year": 2025,
+      "doi": "10.1371/journal.pone.0329599",
+      "pmcid": "PMC12364349",
+      "pmid": "40828787",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "S2",
+      "type": "primary_excerpt_supplied_for_the_task",
+      "file": "paper_excerpt.md",
+      "title": "Marine outfall discharges contribute to coastal microplastic pollution and the spread of antimicrobial resistance",
+      "used_for": "All direct-answer content, assertion quotes, and assertion locators.",
+      "included_sections": [
+        "Title (line 1)",
+        "Abstract (line 5; one paragraph, 15 sentences)",
+        "Results > Antibiotic susceptibility tests (lines 9 and 11; one paragraph, 7 sentences)",
+        "Results > Distribution of different bacterial species on the different plastic types (lines 13 and 15; one paragraph, 6 sentences)"
+      ],
+      "absent_from_excerpt": ["Introduction", "Methods", "remaining Results", "Discussion", "tables", "figure images and captions", "supplementary material", "reference list"],
+      "sentence_index_locator_scheme": "Sentence indices are 1-based within the single paragraph of the named section or subsection. Abstract = paper_excerpt.md line 5. Results > Antibiotic susceptibility tests = line 11. Results > Distribution of different bacterial species on the different plastic types = line 15. 'excerpt_line' is the 1-based line number in paper_excerpt.md."
+    },
+    {
+      "id": "S3",
+      "type": "case_metadata_and_output_contract",
+      "file": "case.json",
+      "case_id": "pilot-v11-microplastics-2025",
+      "used_for": "Case ID, title, citation, DOI, PMCID, PMID, license, and the required output_contract field names (main_result, assertions, uncertainties, sources). It contains no scientific findings."
+    },
+    {
+      "id": "S4",
+      "type": "task_instructions",
+      "file": "task.md",
+      "used_for": "Task requirements only; no scientific facts were taken from it."
+    }
+  ],
+  "validation": {
+    "assertions_count": 43,
+    "quote_check": "Passed: each assertion's quote is an exact, case-sensitive, contiguous substring of paper_excerpt.md after JSON parsing, including punctuation and Greek letters.",
+    "locator_check": "Passed: every locator matches the 1-based sentence enumeration of the named excerpt paragraph, and excerpt_line matches the file's line number.",
+    "evidence_status_distribution": {
+      "direct_study_result": 22,
+      "method_or_study_design": 12,
+      "authors_interpretation": 5,
+      "background_context": 4
+    },
+    "notes": "The counts above are metadata about this result file. All quotes come from the single permitted excerpt; no external knowledge was used to fill gaps."
+  }
+}
