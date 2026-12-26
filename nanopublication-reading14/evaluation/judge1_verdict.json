@@ -1,0 +1,51 @@
+{
+  "case_id": "pilot-v11-microplastics-2025",
+  "rubric": "pilot_v11 pre-specified diagnostic rubric; local pilot only, not an official platform score",
+  "criterion_scores": {
+    "1_answer_directness_and_coverage": { "A": 9.0, "B": 8.5 },
+    "2_atomicity_and_usable_claim_units": { "A": 9.0, "B": 8.0 },
+    "3_scientific_faithfulness_and_scope": { "A": 9.0, "B": 9.5 },
+    "4_evidence_traceability": { "A": 9.5, "B": 9.5 },
+    "5_boundary_handling_and_structure": { "A": 9.5, "B": 9.0 }
+  },
+  "overall_A": 9.2,
+  "overall_B": 8.9,
+  "preferred": "A",
+  "preference_reason": "A is preferred because its claims are materially more atomic and separately checkable while remaining fully quote-traceable, and its boundary register is more exhaustive; B is slightly stronger at foregrounding the imipenem wording conflict, but that edge does not outweigh A's clearer satisfaction of the atomicity and completeness requirements.",
+  "confidence": "medium",
+  "major_strengths_A": [
+    "All 43 assertions are single, checkable propositions, each with a quote, attribution, evidence status, claim-specific confidence basis and limitations; I checked all 43 quotes and each occurs verbatim in the excerpt.",
+    "Per-claim evidence_status explicitly separates background_context, method_or_study_design, direct_study_result and authors_interpretation, so the authors' inference (e.g., colonization/survival, emerging carbapenem resistance) is not presented as independently established fact.",
+    "Precise locators throughout: section or subsection, paragraph, sentence_start/sentence_end and excerpt_line; multi-sentence quotes (A42) state the sentence range correctly, and sentence indexing matches the Abstract's 15 sentences and the two Results paragraphs.",
+    "Comprehensive 25-item uncertainty register with machine-readable kinds (unreported, too_strong_to_assert, uncertain_or_conflicting, scope_limit) covers the undefined MDR threshold and count, the 48 'species' vs isolates ambiguity, inclusion of Pseudomonas, the 'emerging' temporal inference, non-significance not meaning no association, absent figure data, and absent transfer, clinical or genetic evidence.",
+    "Hedges and quantities are preserved: 'several', 'some', 'up to ten', '50% and more', 'most susceptible', 'intermediate resistance', '9% to 27%'; the 9-27% range's undefined referent (U11) and the Abstract-vs-Results imipenem tension (U12) are explicitly flagged.",
+    "Correctly distinguishes the stated aim (investigated capacity to serve as reservoirs) from demonstrated reservoir capacity or AMR spread, and calls out that the article title's spread language exceeds what the excerpt reports (U02)."
+  ],
+  "major_strengths_B": [
+    "Surfaces the material Abstract-vs-Results discrepancy for imipenem in the main summary and a dedicated machine-readable conflicts entry (CF-001): Abstract 'resistant' versus Results 'intermediate resistance'; both wordings are kept separately scoped and left unresolved.",
+    "Dedicated not_supported_claims (causal induction/spread, all isolates MDR, transfer or gene data, causal reading of the correlation, stage mapping of the 48, confirmed full carbapenem resistance) and scope sections make over-strong candidates visible rather than only implied by hedges.",
+    "Faithful wording: conclusion claims are kept as the authors' 'findings highlight' statements; the dominant-species list is not attributed to the initial-biofilm stage where the excerpt does not explicitly say so; 'Trends showed' and '50% and more' are preserved.",
+    "All 15 assertions are quote-bound; I checked all 16 evidence quotes as verbatim substrings, and every quote_sha256, the source sha256, and every char_start/char_end range against the excerpt were accurate.",
+    "Confidence ratings are calibrated to evidential strength for several claims (moderate for the conclusion-level colonization/survival claims, the abstract-only range claim, the qualitative superlative and the intermediate-resistance/emerging-resistance claims), with claim-specific bases and limitations."
+  ],
+  "major_defects_A": [
+    "Over-splitting in places: the six-taxon dominance sentence is split into A12-A17 and the six-drug '50% and more' sentence into A30-A35, so no single assertion carries the full reported set/complete list; the cost is redundancy and loss of the joint-list proposition rather than loss of any per-item qualifier.",
+    "The main_result direct answer says 'Initial WWTP-microplastic biofilms yielded dominant species including ...', attributing the dominance list to that stage although the excerpt's link is only implicit; its own uncertainty register acknowledges elsewhere that the stage/population mapping is not explicit, and the per-taxon assertions (A12-A17) do not themselves make this attribution.",
+    "The Abstract-vs-Results imipenem categorical conflict is not flagged in main_result; it is confined to A37's limitations and U12. All 43 extraction_confidence ratings are 'high', so the confidence field itself does not discriminate interpretive or ambiguous extractions (the claim-specific bases and limitations do).",
+    "A21/A22 slightly intensify the authors' 'findings highlight' into 'interpret the findings as showing'; attribution is explicit and it is not an overclaim of independent proof, but B's wording is closer to the source.",
+    "Includes peripheral background/policy and method assertions (A01-A04, A23, A25) beyond the Enterobacteriaceae-AMR question; these are accurately labeled as background/interpretation, so this is minor padding rather than misinformation."
+  ],
+  "major_defects_B": [
+    "Atomicity is weaker: NP-009 bundles the 48-species count, Kirby-Bauer diffusion at 0.5 McFarland, and the 16-antibiotic/ten-class panel from two sentences into one claim; NP-013 fuses the intermediate-resistance result with the authors' 'emerging resistance' interpretation; NP-005 fuses the resistance statement with the 9-27% range; NP-004 and NP-010 are six-item conjunctions. These bundled claims are harder to verify or cite piecewise than A's units.",
+    "For three multi-sentence quotes the locator's 'sentence' field names only the final sentence (NP-009 sentence 2 for a quote spanning sentences 1-2; NP-013 sentence 7 spanning 6-7; NP-014 sentence 5 spanning 4-5); the rationale and char offsets make the span recoverable, so this is only a minor locator-field imprecision.",
+    "The boundary register is less exhaustive than A's: it does not make the undefined MDR threshold/count, the absence of resistance-gene or mechanism data beyond gene transfer, or the limit that susceptibility categories do not establish clinical treatment failure as explicit as A does.",
+    "Its main summary and assertions omit the authors' closing call for more data to challenge outfall policy and the dilution critique; peripheral to the core question, hence minor coverage loss.",
+    "Top-level 'status': 'success' and 'status_reason' are self-certification and 'requested_fields' is empty; these add no evidence and should not be rewarded. The asserted snapshot path cannot be checked against the allowed inputs, so I place no weight on it."
+  ],
+  "evidence_checks": [
+    "Allowed inputs only: task.md, case.json, paper_excerpt.md, RUBRIC.md, A.json, B.json; verdict written to the specified judge1/verdict.json.",
+    "Quote verification: A 43/43 assertion quotes are exact substrings of the excerpt; B 16/16 evidence quotes are exact substrings. B quote_sha256 values (16/16), char_start/char_end ranges (16/16) and the source sha256 all match the excerpt.",
+    "A's section/sentence/excerpt_line locators are consistent with the excerpt's Abstract (15 sentences), Results 'Antibiotic susceptibility tests' (7 sentences) and Results 'Distribution...' (6 sentences).",
+    "Neither output fabricates a finding: both correctly expose unreported denominators, absent Fig 9/Fig 10 images, undefined abbreviation expansions, the species/isolate '48' ambiguity, the Pseudomonas taxonomy issue and the imipenem wording conflict."
+  ]
+}

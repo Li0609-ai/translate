@@ -1,0 +1,58 @@
+{
+  "pilot_only": true,
+  "rubric_source": "pilot_v11/judge2/RUBRIC.md",
+  "criterion_scores": {
+    "answer_directness_coverage": {
+      "A": 9.5,
+      "B": 9.5
+    },
+    "atomicity_usable_claim_units": {
+      "A": 8.5,
+      "B": 9.5
+    },
+    "scientific_faithfulness_scope": {
+      "A": 9.0,
+      "B": 9.0
+    },
+    "evidence_traceability": {
+      "A": 9.5,
+      "B": 9.5
+    },
+    "boundary_handling_structure": {
+      "A": 9.5,
+      "B": 9.5
+    }
+  },
+  "overall_A": 9.2,
+  "overall_B": 9.4,
+  "preferred": "B",
+  "confidence": "medium",
+  "preferred_reason": "B has a small edge because its findings are decomposed more finely and consistently into separately checkable claims, each explicitly labelled as background, method, direct result or authors' interpretation; A is equally well grounded and carefully bounded but bundles several independent findings and slightly broadens the antecedent of 'these isolates'.",
+  "major_strengths_A": [
+    "Direct, comprehensive main answer covering the dominant taxa, the 30-day isolation, the 48-isolate / 16-antibiotic susceptibility testing, the 9%-27% last-resort resistance range, resistance to up to ten antibiotics, the six agents with at least 50% resistance, the most-susceptible agents, the intermediate-resistance/imipenem wording conflict, the authors' emerging-carbapenem-resistance interpretation, and both RDA results (Hem_alpha-PS p = 0.042; no significant positive correlations for Hem_beta, Hem_gamma, proteinase, PE, PP).",
+    "All 16 evidence records contain quotes that are exact substrings of the excerpt, and every declared char_start/char_end slice reproduces its quote; section, paragraph, sentence and line locators make the grounding independently returnable.",
+    "Excellent boundary handling: the Abstract-vs-Results imipenem discrepancy is explicitly recorded as unresolved (CF-001); six typed uncertainties, six concrete not_supported_claims with reasons and closest evidence, and per-assertion limitations expose causation, transfer, universal-MDR and stage/taxon overreach.",
+    "Most assertions are single, truth-apt propositions with preserved hedges ('several', 'some', 'up to', 'trends', 'most susceptible'), attribution to the authors, and claim-specific confidence bases."
+  ],
+  "major_defects_A": [
+    "NP-006 paraphrases 'some of these isolates' as 'some of the tested isolates' and its limitation says overlap with the last-resort-resistant isolates is not reported. The source's 'these isolates' most naturally refers to the 'Several isolates' just described as resistant to doripenem/imipenem, so this loses a population/linkage qualifier that B preserves.",
+    "Several independent findings remain bundled: NP-010 combines six drug-specific '50% and more' resistance findings in one assertion; NP-004 puts all six dominant taxa in one assertion; NP-009 combines the n=48 population, Kirby-Bauer/0.5 McFarland method and 16-antibiotic/10-class panel; NP-007 and NP-008 overlap because NP-008 repeats the colonization component alongside survival.",
+    "Minor locator imprecision: NP-009, NP-013 and NP-014 quote two sentences but name only one sentence in the 'sentence' field; the adjacent rationale and exact char offsets make the span recoverable, so this is not a traceability failure."
+  ],
+  "major_strengths_B": [
+    "Direct answer covers every important reported finding, and the assertion set additionally preserves background, aims, policy framing and method statements that A largely omits; each is explicitly tagged by evidence_status (background_context, method_or_study_design, direct_study_result, authors_interpretation).",
+    "High usable atomicity: each of the six dominant taxa is its own claim, each of the six antibiotics with a '50% and more' trend is its own claim, colonization and biofilm survival are separated, and the 48-species count, Kirby-Bauer method, McFarland dilution and antibiotic-panel facts are separately checkable. Qualifiers such as 'trend', 'up to ten', and 'most susceptible' are retained.",
+    "All 43 assertion quotes are exact substrings of the excerpt; locators consistently give section/subsection, paragraph, sentence_start/sentence_end and excerpt_line, including figure references where relevant.",
+    "Strong boundary section: 25 typed uncertainties cover the imipenem resistant-vs-intermediate conflict, the uncertain referent and denominator of 9%-27%, 'emerging' as an authors' interpretation without temporal data, undefined MDR status, 'clinically relevant' as the authors' label, absence of mechanism/genetic data, absent figure images, and the fact that nonsignificance is not no association. Per-assertion extraction confidence and limitations are claim-specific."
+  ],
+  "major_defects_B": [
+    "The direct_answer says 'Initial WWTP-microplastic biofilms yielded dominant species including ...'. The excerpt states the initial-biofilm isolation and then separately lists the dominant species without explicitly assigning that list to the initial-biofilm stage; the individual assertions A12-A17 correctly avoid that stage attribution, so this is a minor inference introduced only in the summary.",
+    "U02 describes the described work as a laboratory microcosm setup and desktop policy study and says the excerpt reports no field measurement; this understates that the RDA subsection explicitly refers to three plastics 'sampled from the environment' and identified Enterobacteriaceae species with enzyme activities. The narrower claim of no field evidence of coastal AMR spread is supportable, but the blanket wording is overbroad.",
+    "A20's claim 'Some of these isolates...' is anaphoric and not fully self-contained; its attribution field and the quoted sentence supply the referent, so this is a minor usability issue rather than a false claim."
+  ],
+  "verification_notes": [
+    "Only the six permitted files were read; no provenance was investigated and no external sources were used.",
+    "Programmatic checks against paper_excerpt.md found zero quote mismatches for A (16 evidence quotes) and B (43 assertion quotes). Every A char_start/char_end slice equaled its quoted text, and A's declared excerpt SHA-256 matched the supplied excerpt.",
+    "Scores are on the pre-specified 0-10 scale and are independent diagnostic judgments, not an official platform score."
+  ]
+}
