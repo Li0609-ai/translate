@@ -1,0 +1,27 @@
+{
+  "validator": "evidence-anchored-nanopublication/1.1.0",
+  "schema_version": "nanopub-evidence-ledger/1.0",
+  "result_path": "C:\\Users\\Li\\Documents\\deepseek-harness\\default-workspace\\outputs-09-v1.1\\examples\\minimal_worked_example\\result.json",
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "sources": 1,
+    "assertions": 20,
+    "uncertainties": 4,
+    "conflicts": 0,
+    "not_supported_claims": 4,
+    "quality_checks": 2,
+    "evidence": 21,
+    "support": {
+      "background": 1,
+      "direct": 20
+    },
+    "confidence": {
+      "high": 11,
+      "moderate": 9
+    },
+    "errors": 0,
+    "warnings": 0
+  }
+}
