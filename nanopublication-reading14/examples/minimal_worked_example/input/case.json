@@ -1,0 +1,16 @@
+{
+  "case_id": "example-mina2015-nanopub-ledger",
+  "example_only": true,
+  "title": "Illustrative worked example — NOT a platform case",
+  "task": "Read the supplied open-access excerpt and produce an evidence-anchored nanopublication ledger: decompose the main conclusions into atomic, independently checkable assertions; bind each to a minimal sufficient verbatim quote with exact locators; preserve attribution, hedges, scope and limitations; include machine-readable status and uncertainty. This is an interface illustration, not a formal evaluation case.",
+  "source_files": [
+    "paper_excerpt.md"
+  ],
+  "output_contract": {
+    "main_result": "direct answer and key assertion ids",
+    "assertions": "atomic evidence-bound claims",
+    "sources": "source metadata and snapshot/artifact hashes",
+    "uncertainties": "reported boundaries and gaps",
+    "quality_checks": "actually executed checks"
+  }
+}
