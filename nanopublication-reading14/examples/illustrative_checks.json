@@ -1,0 +1,117 @@
+{
+  "example_only": true,
+  "warning": "Illustrative self-check questions for the curated Mina et al. (2015) excerpt only. Not a platform fixed case, hidden test, whiteboard, or official scoring rubric.",
+  "source_id": "SRC-001",
+  "ledger": "minimal_worked_example/result.json",
+  "disposition_legend": {
+    "supported": "answerable directly from a bound assertion and its verbatim evidence",
+    "supported_with_clarification": "answerable, but a scope, hedge, or attribution must be carried into the answer",
+    "not_supported": "the excerpt does not warrant the requested claim; answer must decline or narrow it"
+  },
+  "checks": [
+    {
+      "id": "Q-01",
+      "question": "What role does the provenance graph have in the nanopublication model?",
+      "expected_disposition": "supported",
+      "assertion_ids": ["NP-005"],
+      "evidence_ids": ["EV-NP-005-A"],
+      "boundary": "It is used to provide evidence for the assertion; this is a model-role definition, not an audit of any particular provenance record."
+    },
+    {
+      "id": "Q-02",
+      "question": "How does the paper define the nanopublication model, and what accompanies an assertion?",
+      "expected_disposition": "supported",
+      "assertion_ids": ["NP-004"],
+      "evidence_ids": ["EV-NP-004-A"],
+      "boundary": "A minimal Semantic-web-based model for publishing an assertion with attribution and provenance metadata."
+    },
+    {
+      "id": "Q-03",
+      "question": "Do nanopublications guarantee full reproducibility?",
+      "expected_disposition": "supported_with_clarification",
+      "assertion_ids": ["NP-015"],
+      "evidence_ids": ["EV-NP-015-A"],
+      "boundary": "The source explicitly says they do not guarantee full reproducibility. Do not strengthen this to 'nanopublications make reproducibility impossible'."
+    },
+    {
+      "id": "Q-04",
+      "question": "Does more provenance increase the trustworthiness of an assertion?",
+      "expected_disposition": "supported_with_clarification",
+      "assertion_ids": ["NP-006"],
+      "evidence_ids": ["EV-NP-006-A"],
+      "boundary": "The authors state a general expectation ('in general ... will increase'), not a measured effect size or controlled result."
+    },
+    {
+      "id": "Q-05",
+      "question": "What inheritance/classification and population frequency does the Background give for Huntington’s Disease?",
+      "expected_disposition": "supported_with_clarification",
+      "assertion_ids": ["NP-008", "NP-007"],
+      "evidence_ids": ["EV-NP-008-A", "EV-NP-007-A"],
+      "boundary": "Dominantly inherited neurodegenerative disease; 1–10 per 100,000 individuals. Both are cited background, and the frequency range is not a new primary estimate."
+    },
+    {
+      "id": "Q-06",
+      "question": "Which gene-expression contrast and brain region did the authors analyze?",
+      "expected_disposition": "supported",
+      "assertion_ids": ["NP-011"],
+      "evidence_ids": ["EV-NP-011-A"],
+      "boundary": "They tested for differential gene expression between controls and HD samples in the caudate nucleus. The sentence is about the test performed, not its result."
+    },
+    {
+      "id": "Q-07",
+      "question": "Which gene pair did the authors infer to be associated in their case study?",
+      "expected_disposition": "supported_with_clarification",
+      "assertion_ids": ["NP-012"],
+      "evidence_ids": ["EV-NP-012-A"],
+      "boundary": "HTT and BAIAP2; the authors say the association was inferred. No direction, magnitude, causality, or clinical relevance is established in the excerpt."
+    },
+    {
+      "id": "Q-08",
+      "question": "How many types of genomic-overlap nanopublications did the authors expose by reusing their Figure 2 template?",
+      "expected_disposition": "supported",
+      "assertion_ids": ["NP-013"],
+      "evidence_ids": ["EV-NP-013-A"],
+      "boundary": "Five types; only the authors’ own reported template reuse, not a comparative result about all templates."
+    },
+    {
+      "id": "Q-09",
+      "question": "Which system did the authors use to build and execute their workflows?",
+      "expected_disposition": "supported",
+      "assertion_ids": ["NP-017"],
+      "evidence_ids": ["EV-NP-017-A"],
+      "boundary": "Taverna. The sentence states use, not that it outperforms other workflow systems."
+    },
+    {
+      "id": "Q-10",
+      "question": "Which drug–gene association is given as the example, and what process does ABL1 target?",
+      "expected_disposition": "supported_with_clarification",
+      "assertion_ids": ["NP-018", "NP-019"],
+      "evidence_ids": ["EV-NP-018-A", "EV-NP-019-A"],
+      "boundary": "Imatinib is reported as associated with ABL1, and ABL1 targets autophagy (GO:0006914 in the same paragraph). These are not evidence of clinical benefit or causation."
+    },
+    {
+      "id": "Q-11",
+      "question": "How long did the reported drug-target integration query take?",
+      "expected_disposition": "supported_with_clarification",
+      "assertion_ids": ["NP-020"],
+      "evidence_ids": ["EV-NP-020-A"],
+      "boundary": "Within 15 seconds in the authors’ one reported run in their setup. It is not a controlled benchmark or a guarantee for other systems."
+    },
+    {
+      "id": "Q-12",
+      "question": "Does altered chromatin conformation cause the gene-expression changes in HD?",
+      "expected_disposition": "supported_with_clarification",
+      "assertion_ids": ["NP-010"],
+      "evidence_ids": ["EV-NP-010-A", "EV-NP-010-B"],
+      "boundary": "Only a hedged possibility with evidence: chromatin conformation ‘might explain’ the preceding changes. A causal restatement belongs in rejected claims, not a factual assertion."
+    },
+    {
+      "id": "Q-13",
+      "question": "Is Imatinib an effective treatment for Huntington’s Disease?",
+      "expected_disposition": "not_supported",
+      "assertion_ids": [],
+      "evidence_ids": ["EV-NP-018-A", "EV-NP-019-A"],
+      "boundary": "The excerpt reports an illustrative drug-target association and a target relation, not efficacy, safety, a trial, or a recommendation. Decline the stronger claim and explain the closest evidence."
+    }
+  ]
+}

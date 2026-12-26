@@ -1,0 +1,1414 @@
+[
+  {
+    "example_only": true,
+    "assertion_id": "NP-001",
+    "text": "This study used the nanopublication model to make scientific assertions derived from a workflow analysis of Huntington’s Disease data machine-readable, interoperable, and citable.",
+    "claim_type": "methodological",
+    "subject": {
+      "name": "this study",
+      "entity_type": "study",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "use the nanopublication model to make scientific assertions … machine-readable, interoperable, and citable",
+      "relation": "uses"
+    },
+    "object": {
+      "name": "nanopublication model",
+      "entity_type": "data_publishing_model",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": "Scientific assertions were concluded from a workflow analysis of Huntington’s Disease data.",
+      "time_or_stage": null,
+      "modality": null,
+      "scope": "The authors’ own study as described in the Abstract; the assertion does not evaluate whether the three properties were independently achieved.",
+      "measurement": null
+    },
+    "attribution": "current_study",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-001-A",
+        "quote": "Here, we use the nanopublication model to make scientific assertions that were concluded from a workflow analysis of Huntington’s Disease data machine-readable, interoperable, and citable.",
+        "quote_sha256": "784fa502364c03485298b9487f92fe5c6e1685d7f85aeb8285e8fb131c2dfd36",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Abstract",
+          "section_path": [
+            "Abstract"
+          ],
+          "paragraph": 1,
+          "sentence": 4,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 1668,
+          "char_end": 1856,
+          "line_start": 13,
+          "line_end": 13
+        },
+        "support": "direct",
+        "rationale": "The first-person sentence explicitly states the study’s use of the nanopublication model for workflow-derived HD assertions and names the three intended properties. It warrants the methodological use claim, not an independent evaluation of those properties.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "high",
+      "basis": "Explicit first-person methodological statement in the Abstract; subject, approach and stated properties are all directly named."
+    },
+    "limitations": [
+      "This is the authors’ methodological description, not an independent demonstration that nanopublications achieve those properties."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-002",
+    "text": "The authors demonstrated interoperability by linking nanopublication provenance to the Research Object model.",
+    "claim_type": "methodological",
+    "subject": {
+      "name": "the authors",
+      "entity_type": "study",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "demonstrate interoperability by linking … to",
+      "relation": "links_to"
+    },
+    "object": {
+      "name": "Research Object model",
+      "entity_type": "knowledge_model",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": "Interoperability is demonstrated by linking nanopublication provenance to the Research Object model.",
+      "time_or_stage": null,
+      "modality": null,
+      "scope": "This study’s reported demonstration.",
+      "measurement": null
+    },
+    "attribution": "current_study",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-002-A",
+        "quote": "We demonstrate interoperability by linking nanopublication provenance to the Research Object model.",
+        "quote_sha256": "198e216d7bca6bd1aa43d130e85e6488df94ccb31c4bf8ec7af12fa2f3a65c76",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Abstract",
+          "section_path": [
+            "Abstract"
+          ],
+          "paragraph": 1,
+          "sentence": 6,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 1990,
+          "char_end": 2089,
+          "line_start": 13,
+          "line_end": 13
+        },
+        "support": "direct",
+        "rationale": "The sentence explicitly names both linked objects and the claimed demonstration purpose, so it directly warrants the methodological assertion.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "high",
+      "basis": "Explicit first-person sentence in the Abstract with an unambiguous link and purpose; no modality upgrade needed."
+    },
+    "limitations": [
+      "The excerpt reports the authors’ demonstration; it does not establish interoperability with every Research Object implementation."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-003",
+    "text": "Nanopublications can provide an incentive for researchers to expose data that are interoperable and machine-readable for future use and preservation.",
+    "claim_type": "association",
+    "subject": {
+      "name": "nanopublications",
+      "entity_type": "scholarly_publishing_model",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "can provide an incentive for",
+      "relation": "can_provide"
+    },
+    "object": {
+      "name": "researchers exposing interoperable, machine-readable data for future use and preservation",
+      "entity_type": "possible_benefit",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": "researchers",
+      "condition_or_context": null,
+      "time_or_stage": null,
+      "modality": "Hedged possibility and authors’ interpretation: “can provide” following “These results indicate that”.",
+      "scope": "Data exposed in an interoperable and machine-readable form for future use and preservation.",
+      "measurement": null
+    },
+    "attribution": "current_study",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-003-A",
+        "quote": "nanopublications can provide an incentive for researchers to expose data that is interoperable and machine-readable for future use and preservation",
+        "quote_sha256": "949d59a25d40d425803b8b434296f74f570ec6563c038f70858c816161237f45",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Abstract",
+          "section_path": [
+            "Abstract"
+          ],
+          "paragraph": 1,
+          "sentence": 7,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 2118,
+          "char_end": 2265,
+          "line_start": 13,
+          "line_end": 13
+        },
+        "support": "direct",
+        "rationale": "The clause explicitly uses the modal ‘can provide an incentive’ and names the researchers, data properties, and intended future use/preservation. It does not state a measured effect size or a guarantee.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "moderate",
+      "basis": "Direct wording but a hedged, interpretive benefit claim (‘can’ following ‘These results indicate’); no quantitative incentive effect is reported."
+    },
+    "limitations": [
+      "This is a proposed incentive/interpretation, not a measured behavioral effect; the excerpt supplies no effect size or trial."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-004",
+    "text": "Based on Semantic-web technology, the nanopublication model is a minimal model for publishing an assertion together with attribution and provenance metadata.",
+    "claim_type": "definition",
+    "subject": {
+      "name": "the nanopublication model",
+      "entity_type": "data_publishing_model",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "is a minimal model for publishing",
+      "relation": "is_a"
+    },
+    "object": {
+      "name": "minimal model for publishing an assertion with attribution and provenance metadata",
+      "entity_type": "data_model_definition",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": "The model is described as based on Semantic-web technology.",
+      "time_or_stage": null,
+      "modality": null,
+      "scope": "Definition of the nanopublication model in the paper’s Background.",
+      "measurement": null
+    },
+    "attribution": "general_background",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-004-A",
+        "quote": "Based on Semantic-web technology, the nanopublication model is a minimal model for publishing an assertion, together with attribution and provenance metadata.",
+        "quote_sha256": "63a841a86ad620c0c11b89997bc12914f0a2eb315e73c067c4bf87412f24804c",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Background",
+          "section_path": [
+            "Background"
+          ],
+          "paragraph": 1,
+          "sentence": 9,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 3613,
+          "char_end": 3771,
+          "line_start": 17,
+          "line_end": 17
+        },
+        "support": "direct",
+        "rationale": "This is an explicit definition: ‘is a minimal model’ is followed by the thing published (an assertion) and the accompanying metadata. No empirical result is inferred.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "high",
+      "basis": "Direct definitional sentence with all components present; attributed to general Background rather than an experimental result."
+    },
+    "limitations": [
+      "A definitional/background statement, not evidence that a particular implementation is minimal or effective."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-005",
+    "text": "The provenance graph is used to provide evidence for the assertion.",
+    "claim_type": "definition",
+    "subject": {
+      "name": "the provenance graph",
+      "entity_type": "nanopublication_graph",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "is used to provide evidence for",
+      "relation": "provides_evidence_for"
+    },
+    "object": {
+      "name": "the assertion",
+      "entity_type": "nanopublication_assertion",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": null,
+      "time_or_stage": null,
+      "modality": null,
+      "scope": "Role of the provenance graph within the nanopublication model.",
+      "measurement": null
+    },
+    "attribution": "general_background",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-005-A",
+        "quote": "The provenance graph is used to provide evidence for the assertion.",
+        "quote_sha256": "8434a367e444a02b6835e2ef4499a9d2df56a97943d73cea2026be81964aede9",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Background",
+          "section_path": [
+            "Background"
+          ],
+          "paragraph": 2,
+          "sentence": 3,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 4003,
+          "char_end": 4070,
+          "line_start": 19,
+          "line_end": 19
+        },
+        "support": "direct",
+        "rationale": "The whole sentence explicitly assigns the evidence-provision role to the provenance graph and names the assertion as what it supports.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "high",
+      "basis": "Short explicit definition with unambiguous roles for both graphs; no inference required."
+    },
+    "limitations": [
+      "This states the model’s intended role; it does not certify that every linked provenance record is complete or trustworthy."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-006",
+    "text": "In general, more provenance will increase the trustworthiness of an assertion.",
+    "claim_type": "causal",
+    "subject": {
+      "name": "more provenance",
+      "entity_type": "provenance_quantity",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "will increase",
+      "relation": "increases"
+    },
+    "object": {
+      "name": "trustworthiness of the assertion",
+      "entity_type": "epistemic_property",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": null,
+      "time_or_stage": null,
+      "modality": "General expectation signalled by ‘in general’ and ‘will increase’; not a measured causal effect.",
+      "scope": "Trustworthiness of an assertion, conditional on the amount of provenance information.",
+      "measurement": null
+    },
+    "attribution": "general_background",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-006-A",
+        "quote": "in general, more provenance will increase the trustworthiness of the assertion",
+        "quote_sha256": "cb87e1b2bc4b9156c0bcf30cb2aa1e603171a3995d0ffc4447eeb8ea392d982d",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Background",
+          "section_path": [
+            "Background"
+          ],
+          "paragraph": 2,
+          "sentence": 4,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 4149,
+          "char_end": 4227,
+          "line_start": 19,
+          "line_end": 19
+        },
+        "support": "direct",
+        "rationale": "The clause explicitly states a general positive relationship between more provenance and trustworthiness. The claim retains both ‘in general’ and ‘will increase’ and does not include the separate value consequence.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "moderate",
+      "basis": "Direct wording, but it is the authors’ general conceptual expectation rather than a measured effect; the hedge is retained."
+    },
+    "limitations": [
+      "No effect size, comparison, or empirical test of the trustworthiness effect is supplied in the excerpt."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-007",
+    "text": "Huntington’s Disease affects 1–10 per 100,000 individuals.",
+    "claim_type": "quantitative",
+    "subject": {
+      "name": "Huntington’s Disease",
+      "entity_type": "disease",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "affects",
+      "relation": "has_prevalence"
+    },
+    "object": {
+      "name": "1–10 per 100,000 individuals",
+      "entity_type": "frequency_range",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": "individuals (general population estimate as stated in the Background)",
+      "condition_or_context": null,
+      "time_or_stage": null,
+      "modality": null,
+      "scope": "Background frequency estimate attributed to reference [7]; not a new estimate from this study.",
+      "measurement": "1–10 per 100,000; source notation: ‘1 - 10/100.000 individuals’."
+    },
+    "attribution": "cited_background",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-007-A",
+        "quote": "affects 1 - 10/100.000 individuals",
+        "quote_sha256": "8f8ecfd94c82335defa4fe91dcc9893213e08ec1cf1e09375bf7a274e99d9d69",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Huntington’s Disease as case study for modelling scientific results into nanopublications",
+          "section_path": [
+            "Background",
+            "Huntington’s Disease as case study for modelling scientific results into nanopublications"
+          ],
+          "paragraph": 1,
+          "sentence": 1,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 4727,
+          "char_end": 4761,
+          "line_start": 23,
+          "line_end": 23
+        },
+        "support": "direct",
+        "rationale": "The clause explicitly gives the affected frequency range per individuals; punctuation is normalized in the assertion text and the original notation is retained in the measurement qualifier.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "moderate",
+      "basis": "Direct numeric wording, but a cited background range without primary survey detail or uncertainty interval in this excerpt."
+    },
+    "limitations": [
+      "The estimate is secondary background attributed to [7]; the excerpt reports no confidence interval or primary sampling detail."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-008",
+    "text": "Huntington’s Disease is a dominantly inherited neurodegenerative disease.",
+    "claim_type": "definition",
+    "subject": {
+      "name": "Huntington’s Disease",
+      "entity_type": "disease",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "is",
+      "relation": "is_a"
+    },
+    "object": {
+      "name": "a dominantly inherited neurodegenerative disease",
+      "entity_type": "disease_class",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": null,
+      "time_or_stage": null,
+      "modality": null,
+      "scope": "Disease classification stated in the article’s case-study background.",
+      "measurement": null
+    },
+    "attribution": "general_background",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-008-A",
+        "quote": "Huntington’s Disease is a dominantly inherited neurodegenerative disease",
+        "quote_sha256": "468936d08d55a2883bfab0caa8419544913475b35e1c7dbf751e8a81e687cb6c",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Huntington’s Disease as case study for modelling scientific results into nanopublications",
+          "section_path": [
+            "Background",
+            "Huntington’s Disease as case study for modelling scientific results into nanopublications"
+          ],
+          "paragraph": 1,
+          "sentence": 1,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 4649,
+          "char_end": 4721,
+          "line_start": 23,
+          "line_end": 23
+        },
+        "support": "direct",
+        "rationale": "The noun phrase following ‘is’ is the explicit disease classification; the later prevalence clause is not needed for this definitional assertion.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "high",
+      "basis": "Explicit classification with no hedge or ambiguity; limited to the stated disease background."
+    },
+    "limitations": [
+      "A definition/classification, not evidence about treatment or individual prognosis."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-009",
+    "text": "Massive gene-expression changes in the HD brain occur even before the first symptoms arise.",
+    "claim_type": "observation",
+    "subject": {
+      "name": "massive gene-expression changes in the HD brain",
+      "entity_type": "biological_observation",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "take place even before",
+      "relation": "occurs_before"
+    },
+    "object": {
+      "name": "the first symptoms arise",
+      "entity_type": "clinical_stage",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": "Gene-expression studies in the HD brain; reported in Background with citation [8].",
+      "time_or_stage": "Even before first symptoms arise.",
+      "modality": null,
+      "scope": "Authors’ summary of gene-expression studies, not new measurements from this paper.",
+      "measurement": null
+    },
+    "attribution": "cited_background",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-009-A",
+        "quote": "Gene expression studies revealed massive changes in HD brain that take place even before first symptoms arise [8].",
+        "quote_sha256": "19f2b20a30327f353f8c33ff2cdfb66bc838a933cfde57824b953604464b91ef",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Huntington’s Disease as case study for modelling scientific results into nanopublications",
+          "section_path": [
+            "Background",
+            "Huntington’s Disease as case study for modelling scientific results into nanopublications"
+          ],
+          "paragraph": 1,
+          "sentence": 3,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 5026,
+          "char_end": 5140,
+          "line_start": 23,
+          "line_end": 23
+        },
+        "support": "direct",
+        "rationale": "The sentence explicitly attributes the massive changes to gene-expression studies and states the temporal relation ‘even before first symptoms arise’. The attribution is preserved rather than presented as this study’s own assay.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "high",
+      "basis": "Direct explicit report of the cited studies; high extraction confidence, with secondary attribution recorded in the claim and limitations."
+    },
+    "limitations": [
+      "Background synthesis attributed to reference [8], not primary data from this study; ‘massive’ is the authors’ qualitative wording."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-010",
+    "text": "Altered chromatin conformation in HD might explain the reported massive gene-expression changes in the HD brain.",
+    "claim_type": "mechanistic",
+    "subject": {
+      "name": "altered chromatin conformation in HD",
+      "entity_type": "possible_mechanism",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "might explain",
+      "relation": "may_explain"
+    },
+    "object": {
+      "name": "the reported massive gene-expression changes in the HD brain",
+      "entity_type": "biological_observation",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": "Presented as an explanation for the changes described in the immediately preceding sentence, with cited evidence [9].",
+      "time_or_stage": null,
+      "modality": "Explicit possibility: ‘might explain’; not an established causal mechanism.",
+      "scope": "Huntington’s Disease brain; the antecedent of ‘these changes’ is resolved to the preceding gene-expression observation.",
+      "measurement": null
+    },
+    "attribution": "cited_background",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-010-A",
+        "quote": "There is evidence for altered chromatin conformation in HD [9] that might explain these changes.",
+        "quote_sha256": "751e58fe6c6da29292b4ae606a9271bb039e8734a985e7013f75ddd394b2d858",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Huntington’s Disease as case study for modelling scientific results into nanopublications",
+          "section_path": [
+            "Background",
+            "Huntington’s Disease as case study for modelling scientific results into nanopublications"
+          ],
+          "paragraph": 1,
+          "sentence": 4,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 5141,
+          "char_end": 5237,
+          "line_start": 23,
+          "line_end": 23
+        },
+        "support": "direct",
+        "rationale": "The sentence directly names altered chromatin conformation, uses the modal ‘might explain’, and is supported by the preceding sentence that supplies the referent of ‘these changes’. It warrants a hedged explanatory possibility only.",
+        "minimal_sufficient": true
+      },
+      {
+        "evidence_id": "EV-NP-010-B",
+        "quote": "Gene expression studies revealed massive changes in HD brain that take place even before first symptoms arise [8].",
+        "quote_sha256": "19f2b20a30327f353f8c33ff2cdfb66bc838a933cfde57824b953604464b91ef",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Huntington’s Disease as case study for modelling scientific results into nanopublications",
+          "section_path": [
+            "Background",
+            "Huntington’s Disease as case study for modelling scientific results into nanopublications"
+          ],
+          "paragraph": 1,
+          "sentence": 3,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 5026,
+          "char_end": 5140,
+          "line_start": 23,
+          "line_end": 23
+        },
+        "support": "background",
+        "rationale": "This preceding sentence supplies the antecedent for ‘these changes’ and the HD-brain context; it is context for resolving the direct sentence, not independent evidence of the chromatin explanation.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "moderate",
+      "basis": "Directly hedged by ‘might’ and introduced as evidence for a possible explanation; the anaphoric referent is established by the adjacent background sentence."
+    },
+    "limitations": [
+      "The excerpt presents a possible explanation, not a demonstrated mechanism or causal effect; the referent of ‘these changes’ comes from the preceding sentence."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-011",
+    "text": "The authors tested for differential gene expression between control and HD samples in the caudate nucleus.",
+    "claim_type": "methodological",
+    "subject": {
+      "name": "the authors",
+      "entity_type": "study",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "tested for",
+      "relation": "tests_for"
+    },
+    "object": {
+      "name": "differential gene expression",
+      "entity_type": "analyzed_quantity",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": "controls and HD samples",
+      "condition_or_context": "Caudate nucleus, described in the sentence as the most highly affected brain region.",
+      "time_or_stage": null,
+      "modality": null,
+      "scope": "Analysis described in the study methods; this is not a report of which genes were differentially expressed.",
+      "measurement": null
+    },
+    "attribution": "current_study",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-011-A",
+        "quote": "We tested for gene differential expression (DE) between controls and HD samples in the most highly affected brain region, caudate nucleus",
+        "quote_sha256": "f189f21def287d9e85cb94d9545694a87e023060f8ad2e8cde15b467bc26c428",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Huntington’s Disease as case study for modelling scientific results into nanopublications",
+          "section_path": [
+            "Background",
+            "Huntington’s Disease as case study for modelling scientific results into nanopublications"
+          ],
+          "paragraph": 2,
+          "sentence": 3,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 5869,
+          "char_end": 6006,
+          "line_start": 25,
+          "line_end": 25
+        },
+        "support": "direct",
+        "rationale": "The first-person methods sentence directly names the tested contrast (controls versus HD samples), the object of testing (gene differential expression), and the tissue (caudate nucleus). The integrated epigenetic data are not included in this assertion.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "high",
+      "basis": "Explicit first-person methods sentence with named contrast and tissue; claim limited to what was tested, not the outcome."
+    },
+    "limitations": [
+      "This records the analysis performed, not its results; no diagnostic performance or causal effect is implied."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-012",
+    "text": "In their case study, the authors inferred an association between the HTT gene and BAIAP2.",
+    "claim_type": "association",
+    "subject": {
+      "name": "HTT gene",
+      "entity_type": "gene",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "inferred an association between",
+      "relation": "associated_with"
+    },
+    "object": {
+      "name": "BAIAP2",
+      "entity_type": "protein_or_gene",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": "Authors’ HD case study; BAIAP2 is described as a brain-specific angiogenesis inhibitor (BAI1)-binding protein.",
+      "time_or_stage": null,
+      "modality": "The authors call the association ‘inferred’; it is not asserted to be causal or directional.",
+      "scope": "Association reported from the case-study workflow; the excerpt says it was also present in a cited table.",
+      "measurement": null
+    },
+    "attribution": "current_study",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-012-A",
+        "quote": "we found that the association that we inferred between the HTT gene, which mutant form causes Huntington’s Disease, and BAIAP2, a brain-specific angiogenesis inhibitor (BAI1)-binding protein",
+        "quote_sha256": "87ef7bb025907a029df059a065172f2e05d01cb15b1ae73a6e60f9991f107b5e",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Huntington’s Disease as case study for modelling scientific results into nanopublications",
+          "section_path": [
+            "Background",
+            "Huntington’s Disease as case study for modelling scientific results into nanopublications"
+          ],
+          "paragraph": 3,
+          "sentence": 5,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 6743,
+          "char_end": 6933,
+          "line_start": 27,
+          "line_end": 27
+        },
+        "support": "direct",
+        "rationale": "The first-person clause explicitly names both genes and calls what was inferred an association. It does not state direction, effect size, or a causal role for BAIAP2 in HD.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "moderate",
+      "basis": "Directly reported but explicitly labelled an inferred association in one case study; no effect size or independent validation is in the excerpt."
+    },
+    "limitations": [
+      "Association only, with no direction, magnitude, or causality; authors report it was present in a cited table. This is not clinical or mechanistic proof."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-013",
+    "text": "The authors reused their own Figure 2 template to expose five types of nanopublications concerning genomic overlap.",
+    "claim_type": "methodological",
+    "subject": {
+      "name": "the authors",
+      "entity_type": "study",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "reused their own template of Figure 2 by exposing",
+      "relation": "reuses"
+    },
+    "object": {
+      "name": "their own Figure 2 template",
+      "entity_type": "nanopublication_template",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": "Template reuse for nanopublications concerning genomic overlap.",
+      "time_or_stage": null,
+      "modality": null,
+      "scope": "The authors’ own reported template reuse; exact count is five types.",
+      "measurement": "5 types of nanopublications concerning genomic overlap; source uses the digit ‘5’."
+    },
+    "attribution": "current_study",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-013-A",
+        "quote": "We demonstrate the reuse of our own template of Figure 2 by exposing 5 types of nanopublications concerning genomic overlap.",
+        "quote_sha256": "b130e5c0f0e63f6215d78c2c41acc7ca0f0db01996073879f7bbfa37d0b44e46",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Assertion model",
+          "section_path": [
+            "Results and Discussion",
+            "Nanopublication model design principles",
+            "Assertion model"
+          ],
+          "paragraph": 1,
+          "sentence": 3,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 7465,
+          "char_end": 7589,
+          "line_start": 35,
+          "line_end": 35
+        },
+        "support": "direct",
+        "rationale": "The first-person sentence explicitly states reuse of the authors’ own Figure 2 template, the count five, the unit (types of nanopublications), and the topic (genomic overlap).",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "high",
+      "basis": "Direct methods/result sentence with explicit ownership, source figure, count, and topic; no inference about benefit needed."
+    },
+    "limitations": [
+      "Reports template reuse and count within this study; it is not a controlled comparison with other modeling strategies."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-014",
+    "text": "Reusing templates improves the interoperability of scientific results beyond the interoperability that RDF already provides.",
+    "claim_type": "causal",
+    "subject": {
+      "name": "reuse of templates",
+      "entity_type": "methodological_practice",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "improves … beyond",
+      "relation": "improves"
+    },
+    "object": {
+      "name": "interoperability of scientific results beyond what RDF already provides",
+      "entity_type": "system_property",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": null,
+      "time_or_stage": null,
+      "modality": "General evaluative claim asserted by the authors; no magnitude or test is reported in this sentence.",
+      "scope": "Interoperability of scientific results, above the baseline interoperability attributed to RDF.",
+      "measurement": null
+    },
+    "attribution": "current_study",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-014-A",
+        "quote": "The reuse of templates improves interoperability of scientific results beyond the interoperability that RDF already provides.",
+        "quote_sha256": "d5b4fdd91f7dacc264010b9cd7cedd3c03cf78fd36fc501e7af24d180f70ee76",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Assertion model",
+          "section_path": [
+            "Results and Discussion",
+            "Nanopublication model design principles",
+            "Assertion model"
+          ],
+          "paragraph": 1,
+          "sentence": 4,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 7590,
+          "char_end": 7715,
+          "line_start": 35,
+          "line_end": 35
+        },
+        "support": "direct",
+        "rationale": "The comparative causal-style wording ‘improves … beyond’ is explicit, including the RDF baseline. The extraction retains the general wording and does not supply a numerical effect.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "moderate",
+      "basis": "Explicit but general and evaluative statement from the authors; the excerpt reports no controlled comparison or effect size for the improvement."
+    },
+    "limitations": [
+      "A conceptual/general improvement claim, not a measured effect size or randomized comparison; only the excerpt is assessed."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-015",
+    "text": "Nanopublication does not guarantee full reproducibility.",
+    "claim_type": "limitation",
+    "subject": {
+      "name": "nanopublication",
+      "entity_type": "scholarly_publishing_model",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "does not guarantee",
+      "relation": "does_not_guarantee"
+    },
+    "object": {
+      "name": "full reproducibility",
+      "entity_type": "research_property",
+      "identifiers": []
+    },
+    "polarity": "negative",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": null,
+      "time_or_stage": null,
+      "modality": "Explicit limitation ‘does not guarantee’; it does not state that reproducibility is impossible.",
+      "scope": "Full reproducibility; the same sentence adds a limited positive possibility for tracing scientific origins.",
+      "measurement": null
+    },
+    "attribution": "general_background",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-015-A",
+        "quote": "Nanopublication does not guarantee full reproducibility",
+        "quote_sha256": "8f83b5df45200baec5b98e29df65d2250badbe48f57aef717e20058d98f37e70",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Provenance model",
+          "section_path": [
+            "Results and Discussion",
+            "Nanopublication model design principles",
+            "Provenance model"
+          ],
+          "paragraph": 1,
+          "sentence": 3,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 8165,
+          "char_end": 8220,
+          "line_start": 39,
+          "line_end": 39
+        },
+        "support": "direct",
+        "rationale": "The quoted clause is an explicit negation limited to ‘full reproducibility’. It supports the negative limitation; it does not claim that every nanopublication is irreproducible.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "high",
+      "basis": "Explicit negative wording with clear object; the assertion keeps ‘does not guarantee’ rather than strengthening to ‘cannot reproduce’."
+    },
+    "limitations": [
+      "A negative guarantee statement is not evidence that all nanopublications are irreproducible or that none can be reproduced."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-016",
+    "text": "As a model for combining data with attribution and provenance in a digital format, a nanopublication at least makes it possible to trace the origin of scientific results.",
+    "claim_type": "methodological",
+    "subject": {
+      "name": "a nanopublication as a digital model for combining data with attribution and provenance",
+      "entity_type": "scholarly_publishing_model",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "at least makes it possible to",
+      "relation": "enables"
+    },
+    "object": {
+      "name": "trace the origin of scientific results",
+      "entity_type": "traceability_capability",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": "The model combines data with attribution and provenance in a digital format.",
+      "time_or_stage": null,
+      "modality": "Cautious capability wording: ‘at least makes it possible to’; not a guarantee of traceability in every case.",
+      "scope": "Tracing the origin of scientific results, contrasted with the immediately stated non-guarantee of full reproducibility.",
+      "measurement": null
+    },
+    "attribution": "general_background",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-016-A",
+        "quote": "as a model for combining data with attribution and provenance in a digital format it at least makes it possible to trace the origin of scientific results.",
+        "quote_sha256": "5816a2b158991335a4e6360b552852e94e5b517889a6695eb2ecfb6b127c06a1",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Provenance model",
+          "section_path": [
+            "Results and Discussion",
+            "Nanopublication model design principles",
+            "Provenance model"
+          ],
+          "paragraph": 1,
+          "sentence": 3,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 8226,
+          "char_end": 8380,
+          "line_start": 39,
+          "line_end": 39
+        },
+        "support": "direct",
+        "rationale": "The clause explicitly names the model’s digital attribution/provenance combination and uses the cautious capability phrase ‘at least makes it possible to trace’. It supports possibility, not a guarantee or empirical benchmark.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "moderate",
+      "basis": "Direct but conceptual capability claim with the hedge ‘at least makes it possible’; no empirical traceability evaluation is reported in the excerpt."
+    },
+    "limitations": [
+      "Capability/possibility claim, not a guarantee that origin tracing will succeed or a measured usability result."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-017",
+    "text": "The authors used Taverna to build and execute their workflows.",
+    "claim_type": "methodological",
+    "subject": {
+      "name": "the authors",
+      "entity_type": "study",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "used",
+      "relation": "uses"
+    },
+    "object": {
+      "name": "Taverna",
+      "entity_type": "workflow_management_system",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": "For the authors’ workflows; the sentence cites reference [12].",
+      "time_or_stage": null,
+      "modality": null,
+      "scope": "Tool use reported in the study’s methods.",
+      "measurement": null
+    },
+    "attribution": "current_study",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-017-A",
+        "quote": "We used Taverna to build and execute our workflows [12].",
+        "quote_sha256": "588375bc810d8c9d32947b8972927ddcdb33ac37128219e02a75b7e9daea0f7c",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Provenance model",
+          "section_path": [
+            "Results and Discussion",
+            "Nanopublication model design principles",
+            "Provenance model"
+          ],
+          "paragraph": 2,
+          "sentence": 4,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 9353,
+          "char_end": 9409,
+          "line_start": 41,
+          "line_end": 41
+        },
+        "support": "direct",
+        "rationale": "The first-person past-tense sentence explicitly says the authors used Taverna both to build and to execute their workflows; both verbs are represented in the assertion.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "high",
+      "basis": "Direct first-person methods statement naming the tool and both uses; no inference beyond the sentence."
+    },
+    "limitations": [
+      "States tool use in this study, not that Taverna is superior to other workflow systems."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-018",
+    "text": "The authors found Imatinib to be associated with the gene ABL1.",
+    "claim_type": "association",
+    "subject": {
+      "name": "Imatinib",
+      "entity_type": "drug",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "found … associated with",
+      "relation": "associated_with"
+    },
+    "object": {
+      "name": "ABL1",
+      "entity_type": "gene",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": "Presented as an example from the authors’ drug-target integration query described in the same paragraph and Table 2 narrative.",
+      "time_or_stage": null,
+      "modality": "Reported association from a query example; not causal direction or clinical efficacy.",
+      "scope": null,
+      "measurement": null
+    },
+    "attribution": "current_study",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-018-A",
+        "quote": "we found Imatinib, associated with the gene ABL1",
+        "quote_sha256": "0958d8760144c71e0e6b56ee5f0c365dfbbac689985638d7077022f496e10667",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Data integration using nanopublications: assisting drug target prioritization in HD",
+          "section_path": [
+            "Results and Discussion",
+            "Data integration using nanopublications: assisting drug target prioritization in HD"
+          ],
+          "paragraph": 1,
+          "sentence": 6,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 10410,
+          "char_end": 10458,
+          "line_start": 45,
+          "line_end": 45
+        },
+        "support": "direct",
+        "rationale": "The first-person clause explicitly names Imatinib and the gene ABL1 and states they are associated. It supplies no clinical endpoint, direction, or effect size.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "moderate",
+      "basis": "Directly reported as an example from a database/integration query; moderate because it is one illustrated association without validation data in the excerpt."
+    },
+    "limitations": [
+      "An illustrated drug–gene association, not evidence of clinical efficacy, safety, or causation in Huntington’s Disease."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-019",
+    "text": "ABL1 targets autophagy.",
+    "claim_type": "mechanistic",
+    "subject": {
+      "name": "ABL1",
+      "entity_type": "gene",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "targets",
+      "relation": "targets"
+    },
+    "object": {
+      "name": "autophagy",
+      "entity_type": "biological_process",
+      "identifiers": [
+        {
+          "scheme": "GO",
+          "value": "GO:0006914",
+          "provenance": "Named earlier in the same excerpt paragraph as ‘autophagy (GO:0006914)’."
+        }
+      ]
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": "Reported in the authors’ drug-target example; ABL1 is described as a gene targeted by Imatinib.",
+      "time_or_stage": null,
+      "modality": null,
+      "scope": "The target relation stated in this excerpt, not a clinical benefit claim.",
+      "measurement": null
+    },
+    "attribution": "current_study",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-019-A",
+        "quote": "ABL1 that targets autophagy",
+        "quote_sha256": "3a75cbb020adaebd5cba1be474e1a4d943a26ff76f2ec584d0e88bd09005798e",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Data integration using nanopublications: assisting drug target prioritization in HD",
+          "section_path": [
+            "Results and Discussion",
+            "Data integration using nanopublications: assisting drug target prioritization in HD"
+          ],
+          "paragraph": 1,
+          "sentence": 6,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 10454,
+          "char_end": 10481,
+          "line_start": 45,
+          "line_end": 45
+        },
+        "support": "direct",
+        "rationale": "This relative clause directly predicates ‘targets autophagy’ of ABL1. The GO identifier is supplied earlier in the same source paragraph; the claim does not assert that targeting autophagy treats HD.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "moderate",
+      "basis": "Direct clause and GO identifier available in the same paragraph; moderate because it is an illustrative associated target from an integration query without clinical validation here."
+    },
+    "limitations": [
+      "A reported gene–process target relation only; no evidence here that modulating it treats HD or improves clinical outcomes."
+    ]
+  },
+  {
+    "example_only": true,
+    "assertion_id": "NP-020",
+    "text": "In the authors’ reported run, the drug-target integration query ran within 15 seconds and retrieved the results given in Table 2.",
+    "claim_type": "quantitative",
+    "subject": {
+      "name": "the authors’ drug-target integration query",
+      "entity_type": "computational_query",
+      "identifiers": []
+    },
+    "predicate": {
+      "text": "ran within",
+      "relation": "completed_within"
+    },
+    "object": {
+      "name": "15 seconds",
+      "entity_type": "elapsed_time",
+      "identifiers": []
+    },
+    "polarity": "positive",
+    "qualifiers": {
+      "population": null,
+      "condition_or_context": "One authors’ reported run; the same paragraph describes a temporary cloud-node instance of Virtuoso 7.0 Open Source triple store, and other setup details are in the paper outside the excerpt.",
+      "time_or_stage": null,
+      "modality": "Reported observation from one run, not a controlled benchmark or general performance guarantee.",
+      "scope": "The drug-target integration query in the authors’ setup; findings placed in Table 2.",
+      "measurement": "Elapsed time ‘within 15 seconds’; results reported in Table 2."
+    },
+    "attribution": "current_study",
+    "evidence": [
+      {
+        "evidence_id": "EV-NP-020-A",
+        "quote": "In the end, the query ran within 15 seconds and retrieved the results as given in Table 2.",
+        "quote_sha256": "117b0a31f75fea903798aa193224a84987ab6b4b87a0e58fb0726cfc5dabff59",
+        "locator": {
+          "source_id": "SRC-001",
+          "artifact": "input/paper_excerpt.md",
+          "section": "Data integration using nanopublications: assisting drug target prioritization in HD",
+          "section_path": [
+            "Results and Discussion",
+            "Data integration using nanopublications: assisting drug target prioritization in HD"
+          ],
+          "paragraph": 2,
+          "sentence": 1,
+          "page": null,
+          "page_label": null,
+          "table": null,
+          "figure": null,
+          "char_start": 12223,
+          "char_end": 12313,
+          "line_start": 47,
+          "line_end": 47
+        },
+        "support": "direct",
+        "rationale": "The sentence directly reports the query’s elapsed time and retrieval of results in Table 2. The qualifier and claim text limit this to the authors’ reported run; no comparison or repeated benchmark is claimed.",
+        "minimal_sufficient": true
+      }
+    ],
+    "source_ids": [
+      "SRC-001"
+    ],
+    "confidence": {
+      "rating": "high",
+      "basis": "Direct explicit report of elapsed time and result retrieval; high extraction confidence for what the reported run says, not a general runtime estimate."
+    },
+    "limitations": [
+      "Single authors’ reported run in a particular triple-store setup; not a controlled timing benchmark, independent replication, or guaranteed runtime on other systems."
+    ]
+  }
+]
