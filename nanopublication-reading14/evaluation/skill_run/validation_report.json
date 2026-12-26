@@ -1,0 +1,32 @@
+{
+  "validator": "evidence-anchored-nanopublication/1.1.0",
+  "schema_version": "nanopub-evidence-ledger/1.0",
+  "result_path": "C:\\Users\\Li\\Documents\\deepseek-harness\\default-workspace\\outputs-09-v1.1\\evaluation\\skill_run\\result.json",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    {
+      "path": "$.sources[0].artifact.path",
+      "message": "artifact not available at validation time; snapshot remains checkable"
+    }
+  ],
+  "stats": {
+    "sources": 1,
+    "assertions": 15,
+    "uncertainties": 6,
+    "conflicts": 1,
+    "not_supported_claims": 6,
+    "quality_checks": 3,
+    "evidence": 16,
+    "support": {
+      "background": 1,
+      "direct": 15
+    },
+    "confidence": {
+      "high": 9,
+      "moderate": 6
+    },
+    "errors": 0,
+    "warnings": 1
+  }
+}

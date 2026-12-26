@@ -1,0 +1,1271 @@
+{
+  "schema_version": "nanopub-evidence-ledger/1.0",
+  "example_only": false,
+  "pilot_only": true,
+  "pilot_notice": "Local diagnostic pilot artifact only; not an official platform answer.",
+  "case_id": "pilot-v11-microplastics-2025",
+  "status": "success",
+  "status_reason": "The full supplied excerpt was read and the question is answered with 15 evidence-bound assertions. An internal discrepancy between Abstract and Results wording for imipenem is explicitly reported as unresolved (CF-001), and every relevant detail missing from the excerpt is marked as a limitation or uncertainty rather than filled from outside knowledge.",
+  "main_result": {
+    "summary": "This excerpt reports that initial biofilms directly from WWTP-derived microplastics yielded several genera generally associated with wastewater treatment, and that the dominant isolated and identified species were Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp. After 30 days of microcosm exposure, Enterobacteriaceae were isolated using selective media and incubation conditions; the authors state that their findings highlight that clinically relevant Enterobacteriaceae colonize microplastics and survive in biofilms on these surfaces. Susceptibility testing covered 48 identified potential pathogenic species using Kirby-Bauer disk diffusion at 0.5 McFarland against 16 antibiotics from ten classes. The Abstract reports that several isolates were resistant to doripenem and imipenem with a 9% to 27% range, and that some isolates were resistant to up to ten antibiotics. The Results report a trend of 50% and more isolates resistant to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid, and Fosfomycin; they report isolates as most susceptible to gentamycin and ciprofloxacin and as having intermediate resistance to Ertapenem and imipenem. The authors interpret the latter as demonstrating emerging resistance to carbapenem antibiotics, although the Abstract's 'resistant' wording for imipenem conflicts with the Results' 'intermediate resistance' wording. An RDA reports a significant positive correlation for Hem_α and PS (p = 0.042), with no statistically significant positive correlations for Hem_β, Hem_γ, proteinase, PE, or PP. The excerpt does not establish that microplastics caused or spread antimicrobial resistance.",
+    "key_assertions": [
+      "NP-001",
+      "NP-002",
+      "NP-003",
+      "NP-004",
+      "NP-005",
+      "NP-006",
+      "NP-007",
+      "NP-008",
+      "NP-009",
+      "NP-010",
+      "NP-011",
+      "NP-012",
+      "NP-013",
+      "NP-014",
+      "NP-015"
+    ],
+    "requested_fields": {}
+  },
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "title": "Marine outfall discharges contribute to coastal microplastic pollution and the spread of antimicrobial resistance",
+      "authors": [
+        "Bhikhoo R",
+        "Bezuidenhout K",
+        "Molale-Tom L",
+        "Mienie C",
+        "Bezuidenhout C"
+      ],
+      "year": 2025,
+      "venue": "PLOS One",
+      "version": null,
+      "license": "CC BY 4.0",
+      "identifiers": {
+        "doi": "10.1371/journal.pone.0329599",
+        "pmid": "40828787",
+        "pmcid": "PMC12364349",
+        "url": null
+      },
+      "artifact": {
+        "path": "/input/paper_excerpt.md",
+        "sha256": "c7b859af5e16faa7d0dad07da9c58398b0b06e971f5f5a5e06a13ca4ff942a53"
+      },
+      "snapshot": {
+        "path": "evidence_snapshots/SRC-001.txt",
+        "sha256": "c7b859af5e16faa7d0dad07da9c58398b0b06e971f5f5a5e06a13ca4ff942a53",
+        "normalization": "BOM stripped; CRLF/CR to LF; all other characters unchanged",
+        "extraction_method": "nanopub.py snapshot: UTF-8 text read; line endings canonicalized only"
+      },
+      "retrieved_at": "2026-12-26",
+      "metadata_source": "Title appears in the excerpt; authors, year, venue, license, DOI, PMID, and PMCID were supplied in case.json metadata.",
+      "locators": [
+        {
+          "section": "Abstract",
+          "paragraph": 1,
+          "line_start": 5,
+          "line_end": 5,
+          "page": null
+        },
+        {
+          "section": "Results — Antibiotic susceptibility tests",
+          "paragraph": 1,
+          "line_start": 11,
+          "line_end": 11,
+          "page": null
+        },
+        {
+          "section": "Results — Distribution of different bacterial species on the different plastic types",
+          "paragraph": 1,
+          "line_start": 15,
+          "line_end": 15,
+          "page": null
+        }
+      ]
+    }
+  ],
+  "assertions": [
+    {
+      "assertion_id": "NP-001",
+      "text": "Microcosms were set up by spiking seawater with WWTP effluent and adding the collected plastic pieces.",
+      "claim_type": "methodological",
+      "subject": {
+        "name": "Experimental microcosms",
+        "entity_type": "experimental_setup",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "were set up by spiking seawater with WWTP effluent and adding the collected plastic pieces",
+        "relation": "other"
+      },
+      "object": {
+        "name": "seawater spiked with WWTP effluent plus the collected plastic pieces",
+        "entity_type": "experimental_material",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "Experimental microcosms",
+        "condition_or_context": "Abstract description of the experimental study",
+        "time_or_stage": "Microcosm setup stage",
+        "modality": "Reported method",
+        "scope": "Setup procedure only; not a colonization or resistance result",
+        "measurement": null
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP001-A",
+          "quote": "Microcosms were set up by spiking seawater with WWTP effluent and adding the collected plastic pieces.",
+          "quote_sha256": "eb9a67da01a1122bb9b8a65fcb85e96fce1c39fa631205afc6494c5a0a0d0147",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Abstract",
+            "paragraph": 1,
+            "sentence": 6,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 842,
+            "char_end": 944,
+            "line_start": 5,
+            "line_end": 5
+          },
+          "support": "direct",
+          "rationale": "The full sentence directly states how microcosms were set up: seawater was spiked with WWTP effluent and collected plastic pieces were added. The controlled vocabulary has no composition/setup relation, so relation='other' is used rather than forcing a causal label.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "high",
+        "basis": "Direct, unambiguous methodological sentence in the Abstract with a unique verbatim match and verified locator."
+      },
+      "limitations": [
+        "The excerpt does not state the seawater source, effluent concentration, plastic quantities, replicates, or control conditions for this setup.",
+        "This setup description alone does not establish colonization or antimicrobial resistance."
+      ]
+    },
+    {
+      "assertion_id": "NP-002",
+      "text": "After 30 days of microcosm exposure, selective media and incubation conditions were used to isolate Enterobacteriaceae.",
+      "claim_type": "methodological",
+      "subject": {
+        "name": "Selective media and incubation conditions after 30 days of microcosm exposure",
+        "entity_type": "culture_method",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "selective media and incubation conditions were used to isolate",
+        "relation": "other"
+      },
+      "object": {
+        "name": "Enterobacteriaceae",
+        "entity_type": "bacterial_taxon",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "Enterobacteriaceae isolated after microcosm exposure",
+        "condition_or_context": "Selective media and incubation conditions",
+        "time_or_stage": "After 30 days of microcosm exposure",
+        "modality": "Reported method",
+        "scope": "Isolation procedure; not identification of every recovered isolate",
+        "measurement": "30 days of microcosm exposure"
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP002-A",
+          "quote": "After 30 days of microcosm exposure, selective media and incubation conditions were used to isolate Enterobacteriaceae.",
+          "quote_sha256": "007cfadfbb803662d00c416faa9468529c80e3b0305184479140ea260aff3e12",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Abstract",
+            "paragraph": 1,
+            "sentence": 8,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 1037,
+            "char_end": 1156,
+            "line_start": 5,
+            "line_end": 5
+          },
+          "support": "direct",
+          "rationale": "'After 30 days of microcosm exposure' supplies the duration, 'selective media and incubation conditions were used to isolate' supplies the procedure, and 'Enterobacteriaceae' supplies the target taxon. The vocabulary has no exact isolate-by-culture relation, so relation='other' is retained.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "high",
+        "basis": "Direct, explicit Abstract sentence naming the 30-day time point, culture approach, and target taxon; verbatim quote and locator verified."
+      },
+      "limitations": [
+        "The excerpt does not identify the selective media or incubation conditions, report recovered colony counts, or say whether all susceptibility-tested isolates came from this 30-day step."
+      ]
+    },
+    {
+      "assertion_id": "NP-003",
+      "text": "In the initial biofilms directly from microplastics from the WWTPs, several genera generally associated with wastewater treatment were isolated.",
+      "claim_type": "observation",
+      "subject": {
+        "name": "Isolation from initial biofilms directly from microplastics from the WWTPs",
+        "entity_type": "sampling_result",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "several genera generally associated with wastewater treatment were isolated",
+        "relation": "detects"
+      },
+      "object": {
+        "name": "several genera generally associated with wastewater treatment",
+        "entity_type": "bacterial_genera",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "Several unnamed genera generally associated with wastewater treatment",
+        "condition_or_context": "Initial biofilms directly from microplastics from the WWTPs",
+        "time_or_stage": "Initial biofilms; no additional timing is specified for this sentence",
+        "modality": "Reported observation",
+        "scope": "The named taxa and their taxonomy are not specified in this sentence",
+        "measurement": null
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP003-A",
+          "quote": "In the initial biofilms directly from microplastics from the WWTPs, several genera generally associated with wastewater treatment were isolated.",
+          "quote_sha256": "19588e11b7996741d0eeb6bd6c80ad20875d5e2f49decaf167bb30c392e8b656",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Abstract",
+            "paragraph": 1,
+            "sentence": 10,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 1248,
+            "char_end": 1392,
+            "line_start": 5,
+            "line_end": 5
+          },
+          "support": "direct",
+          "rationale": "The sentence directly reports isolating several genera from initial biofilms directly on WWTP microplastics and qualifies the genera as generally associated with wastewater treatment.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "high",
+        "basis": "Direct Abstract observation with explicit sample matrix and qualifier; quote and locator verified. The genera themselves are not named in this sentence."
+      },
+      "limitations": [
+        "The excerpt does not name these genera, give counts, or say that all recovered genera were Enterobacteriaceae.",
+        "This sentence alone does not state whether these isolates overlap with the 48 isolates used in susceptibility testing."
+      ]
+    },
+    {
+      "assertion_id": "NP-004",
+      "text": "The dominant species isolated and identified were Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp.",
+      "claim_type": "observation",
+      "subject": {
+        "name": "The study's isolation and identification results",
+        "entity_type": "study_result",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "Dominant species isolated and identified were",
+        "relation": "identifies"
+      },
+      "object": {
+        "name": "Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp.",
+        "entity_type": "bacterial_taxa",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "Isolated and identified species reported as dominant",
+        "condition_or_context": "Study isolation and identification results",
+        "time_or_stage": null,
+        "modality": "Reported observation",
+        "scope": "The listed taxa are the reported dominant group; dominance is not quantified here",
+        "measurement": null
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP004-A",
+          "quote": "Dominant species isolated and identified were Citrobacter sp., Escherichia sp., Enterobacter sp., Serratia sp., Klebsiella sp. and Pseudomonas sp..",
+          "quote_sha256": "6ae1b9894d0e556415aeda710e063ce141271961c90d58f4106572285c216599",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Abstract",
+            "paragraph": 1,
+            "sentence": 11,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 1393,
+            "char_end": 1540,
+            "line_start": 5,
+            "line_end": 5
+          },
+          "support": "direct",
+          "rationale": "The full sentence directly lists the dominant isolated and identified taxa; the assertion preserves all six names, the 'sp.' designation, and the source's final double period is retained in the quote.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "high",
+        "basis": "Direct, explicit taxonomic list in the Abstract; each listed name matches the uniquely located verbatim sentence."
+      },
+      "limitations": [
+        "No dominance metric, frequency, or isolate count is reported in the excerpt.",
+        "The list includes Pseudomonas sp. and is not presented in the excerpt as an exclusively Enterobacteriaceae list; the excerpt does not assign each listed taxon to the initial-biofilm versus 30-day stage."
+      ]
+    },
+    {
+      "assertion_id": "NP-005",
+      "text": "The abstract reports that several isolates were resistant to the last-resort antibiotics doripenem and imipenem, with a reported range of 9% to 27%.",
+      "claim_type": "quantitative",
+      "subject": {
+        "name": "Resistance to doripenem and imipenem among isolates",
+        "entity_type": "antimicrobial_resistance_outcome",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "were resistant to the last resort of antibiotics, (doripenem and imipenem; 9% to 27%)",
+        "relation": "has_prevalence"
+      },
+      "object": {
+        "name": "9% to 27% (reported range)",
+        "entity_type": "reported_prevalence_range",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "Isolates; the excerpt does not state the denominator or n behind the 9% to 27% range",
+        "condition_or_context": "Abstract summary; calls doripenem and imipenem the 'last resort of antibiotics'",
+        "time_or_stage": null,
+        "modality": "Reported abstract summary",
+        "scope": "Doripenem and imipenem only; the excerpt does not map each bound to a particular drug",
+        "measurement": "9% to 27% as reported; denominator, per-drug percentages, and breakpoints are not stated"
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP005-A",
+          "quote": "Several isolates were resistant to the last resort of antibiotics, (doripenem and imipenem; 9% to 27%)",
+          "quote_sha256": "2aaec9a96fb4fe8eca88ededae1fa5e9b6944ea3ed5f1b19d02560e46d062074",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Abstract",
+            "paragraph": 1,
+            "sentence": 12,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 1541,
+            "char_end": 1643,
+            "line_start": 5,
+            "line_end": 5
+          },
+          "support": "direct",
+          "rationale": "The contiguous clause directly states that several isolates were resistant to the two named antibiotics and attaches the range '9% to 27%'. The trailing clause about up to ten antibiotics is not needed for this assertion and is not included.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "moderate",
+        "basis": "Direct Abstract wording supplies both drugs and the range, but the range is not mapped to each drug and the Abstract's 'resistant' wording conflicts with the Results' 'intermediate resistance' wording for imipenem."
+      },
+      "limitations": [
+        "Abstract-level summary only; the excerpt gives no denominator, isolate count, per-drug percentages, or susceptibility breakpoints for the range.",
+        "The excerpt does not resolve the categorical discrepancy with Results for imipenem (see CF-001)."
+      ]
+    },
+    {
+      "assertion_id": "NP-006",
+      "text": "Some of the tested isolates were resistant to up to ten of the antibiotics.",
+      "claim_type": "quantitative",
+      "subject": {
+        "name": "Some of the pure isolates tested against antibiotics",
+        "entity_type": "bacterial_isolate_subgroup",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "were resistant to up to ten of the antibiotics",
+        "relation": "has_value"
+      },
+      "object": {
+        "name": "up to ten antibiotics",
+        "entity_type": "reported_maximum_resistance_count",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "Some of the pure isolates tested against 16 antibiotics; subgroup size not reported",
+        "condition_or_context": "Abstract summary; preceding sentence says pure isolates were tested against 16 antibiotics",
+        "time_or_stage": null,
+        "modality": "Reported observation with the hedge 'some' and upper bound 'up to'",
+        "scope": "Not a claim that all isolates were resistant to ten antibiotics",
+        "measurement": "Up to ten of the antibiotics; the specific drugs and subgroup count are not stated"
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP006-A",
+          "quote": "some of these isolates were resistant to up to ten of the antibiotics.",
+          "quote_sha256": "e7d04e90d8b2fcfd7c9823d2e43d43e71565e55b69138ea101c1f70eaa301805",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Abstract",
+            "paragraph": 1,
+            "sentence": 12,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 1648,
+            "char_end": 1718,
+            "line_start": 5,
+            "line_end": 5
+          },
+          "support": "direct",
+          "rationale": "The clause directly states that some of the referred isolates were resistant to up to ten antibiotics; 'some' and 'up to' are retained in the assertion.",
+          "minimal_sufficient": true
+        },
+        {
+          "evidence_id": "EV-NP006-B",
+          "quote": "Pure isolates were tested against 16 antibiotics normally used in human clinical settings.",
+          "quote_sha256": "e0aea9ef06fa606d2964d75433472150bcc33753cca4e1ff150b4e14ced39833",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Abstract",
+            "paragraph": 1,
+            "sentence": 9,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 1157,
+            "char_end": 1247,
+            "line_start": 5,
+            "line_end": 5
+          },
+          "support": "background",
+          "rationale": "This earlier Abstract sentence establishes the antecedent for 'these isolates' in the direct clause: pure isolates that were tested against 16 antibiotics. It is separated from the direct clause by descriptions of the initial biofilms and dominant species, so it is included as explicit context rather than treated as immediately adjacent.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "high",
+        "basis": "Direct Abstract clause for the 'some/up to ten' finding, supported by the earlier Abstract sentence that establishes pure isolates were tested against 16 antibiotics; the intervening sentences do not change the pronoun's referent, and 'some'/'up to' are preserved."
+      },
+      "limitations": [
+        "The subgroup size, which ten antibiotics, and whether these overlap with the isolates showing last-resort resistance are not reported in the excerpt."
+      ]
+    },
+    {
+      "assertion_id": "NP-007",
+      "text": "The authors state that their findings highlight that clinically relevant Enterobacteriaceae colonize microplastics.",
+      "claim_type": "observation",
+      "subject": {
+        "name": "The study's findings",
+        "entity_type": "reported_conclusion",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "highlight that clinically relevant Enterobacteriaceae colonize",
+        "relation": "reports"
+      },
+      "object": {
+        "name": "clinically relevant Enterobacteriaceae colonize microplastics",
+        "entity_type": "reported_colonization_claim",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "Clinically relevant Enterobacteriaceae",
+        "condition_or_context": "Biofilms on microplastics, as stated in the Abstract conclusion",
+        "time_or_stage": null,
+        "modality": "Authors' conclusion-level wording: findings 'highlight'",
+        "scope": "Reported conclusion only; no SEM image or quantitative colonization result is provided in the excerpt",
+        "measurement": null
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP007-A",
+          "quote": "These findings highlight that clinically relevant Enterobacteriaceae colonize microplastics",
+          "quote_sha256": "f7a1e847529d4c936e14f98e0fe6f6447f607d336ac442b405791cf65654bb0e",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Abstract",
+            "paragraph": 1,
+            "sentence": 13,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 1719,
+            "char_end": 1810,
+            "line_start": 5,
+            "line_end": 5
+          },
+          "support": "direct",
+          "rationale": "The quoted clause is the authors' explicit highlight that clinically relevant Enterobacteriaceae colonize microplastics. 'These findings' refers to the immediately preceding Abstract results; attribution is kept as the study's reported conclusion, not independent proof.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "moderate",
+        "basis": "Direct Abstract conclusion with unambiguous wording and verified locator, but it is a summary-level 'findings highlight' statement without the underlying SEM results or quantitative colonization data in the excerpt."
+      },
+      "limitations": [
+        "Does not establish the mechanism, extent, or persistence of colonization; no SEM micrographs, cell counts, or comparator data are included in the excerpt.",
+        "Not a causal claim that microplastics induce or spread antimicrobial resistance."
+      ]
+    },
+    {
+      "assertion_id": "NP-008",
+      "text": "The authors state that their findings highlight that clinically relevant Enterobacteriaceae survive in biofilms on these microplastic surfaces.",
+      "claim_type": "observation",
+      "subject": {
+        "name": "The study's findings",
+        "entity_type": "reported_conclusion",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "highlight that clinically relevant Enterobacteriaceae colonize microplastics and survive in biofilms",
+        "relation": "reports"
+      },
+      "object": {
+        "name": "clinically relevant Enterobacteriaceae survive in biofilms on these microplastics surfaces",
+        "entity_type": "reported_biofilm_survival_claim",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "Clinically relevant Enterobacteriaceae",
+        "condition_or_context": "Biofilms on these microplastics surfaces, as stated in the Abstract conclusion",
+        "time_or_stage": null,
+        "modality": "Authors' conclusion-level wording: findings 'highlight'",
+        "scope": "Reported conclusion only; no quantitative survival, viability, or duration result is provided in the excerpt",
+        "measurement": null
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP008-A",
+          "quote": "These findings highlight that clinically relevant Enterobacteriaceae colonize microplastics and survive in biofilms on these microplastics surfaces.",
+          "quote_sha256": "caaa64a7af889810e2be79b963fcee54c61b13ecef12382d443ab015912fe71e",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Abstract",
+            "paragraph": 1,
+            "sentence": 13,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 1719,
+            "char_end": 1867,
+            "line_start": 5,
+            "line_end": 5
+          },
+          "support": "direct",
+          "rationale": "The full sentence expresses the authors' highlight that clinically relevant Enterobacteriaceae colonize microplastics and survive in biofilms on their surfaces. Attribution remains to the study's Abstract conclusion.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "moderate",
+        "basis": "Direct Abstract conclusion with explicit 'survive in biofilms on these microplastics surfaces', but it is an interpretive summary without the underlying survival/viability data in the excerpt."
+      },
+      "limitations": [
+        "No quantitative survival measurement, biofilm comparison, duration-specific viability result, or SEM image is reported in the excerpt beyond the 30-day isolation statement.",
+        "Does not establish microplastic causation of resistance or transfer of bacteria/resistance to other hosts."
+      ]
+    },
+    {
+      "assertion_id": "NP-009",
+      "text": "The antibiotic susceptibility analysis subjected 48 identified potential pathogenic species to Kirby-Bauer disk diffusion at 0.5 McFarland and tested them against 16 antibiotics from ten classes normally tested against Enterobacteriaceae.",
+      "claim_type": "methodological",
+      "subject": {
+        "name": "The study's antibiotic susceptibility analysis",
+        "entity_type": "study_method",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "subjected 48 identified potential pathogenic species to Kirby-Bauer disk diffusion at 0.5 McFarland and tested them against 16 antibiotics from ten classes",
+        "relation": "uses"
+      },
+      "object": {
+        "name": "Kirby-Bauer disk diffusion at 0.5 McFarland and a 16-antibiotic panel from ten classes normally tested against Enterobacteriaceae",
+        "entity_type": "assay_method_and_panel",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "48 identified potential pathogenic species; the excerpt does not state how many were Enterobacteriaceae or met an MDR definition",
+        "condition_or_context": "Antibiotic susceptibility tests; Kirby-Bauer disk diffusion diluted to the 0.5 McFarland standard; ten antibiotic classes normally tested against Enterobacteriaceae",
+        "time_or_stage": null,
+        "modality": "Reported method",
+        "scope": "Assay design and panel only, not per-isolate results",
+        "measurement": "n = 48 identified potential pathogenic species; 0.5 McFarland standard; 16 antibiotics; ten classes"
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP009-A",
+          "quote": "The forty-eight (48) identified potential pathogenic species were subjected to antibiotic susceptibility tests by using the Kirby-Bauer disk diffusion method diluted to the 0.5 McFarland standard. The isolates were tested against 16 different antibiotics belonging to the ten different classes of antibiotics normally tested against Enterobacteriaceae.",
+          "quote_sha256": "e588872a05be84fd5fe3f0197cc77e620b39b2751c0bc7dbd5c61696b950cb02",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Results — Antibiotic susceptibility tests",
+            "paragraph": 1,
+            "sentence": 2,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 2235,
+            "char_end": 2587,
+            "line_start": 11,
+            "line_end": 11
+          },
+          "support": "direct",
+          "rationale": "The two consecutive sentences jointly state the sample count (48 identified potential pathogenic species), the Kirby-Bauer disk diffusion method diluted to 0.5 McFarland, and the 16-antibiotic panel spanning ten classes normally tested against Enterobacteriaceae. Locator sentence is the second sentence of this two-sentence span (sentences 1–2).",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "high",
+        "basis": "Direct, explicit methodological sentences jointly giving the sample count, method, dilution, antibiotic count, and class count; both are covered by one contiguous verbatim quote and verified locator."
+      },
+      "limitations": [
+        "The excerpt does not report how the 48 species were selected, how many were Enterobacteriaceae or MDR, or per-species assay results.",
+        "The assay design statement is not synonymous with the tested 'isolates' being a pure collection of Enterobacteriaceae, because the preceding Abstract list includes Pseudomonas sp. and the excerpt does not map all taxa to the test set."
+      ]
+    },
+    {
+      "assertion_id": "NP-010",
+      "text": "Reported trends showed that 50% and more isolates were resistant to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid, and Fosfomycin.",
+      "claim_type": "quantitative",
+      "subject": {
+        "name": "Resistance to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid, and Fosfomycin among isolates",
+        "entity_type": "antimicrobial_resistance_outcome",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "Trends showed a 50% and more isolates were resistant to",
+        "relation": "has_prevalence"
+      },
+      "object": {
+        "name": "50% and more of isolates (reported trend for the listed antibiotics)",
+        "entity_type": "reported_prevalence_trend",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "Isolates in the susceptibility analysis; denominator not given in the excerpt",
+        "condition_or_context": "Antibiotic susceptibility tests reported in Results",
+        "time_or_stage": null,
+        "modality": "Reported as 'Trends showed' rather than exact per-drug estimates",
+        "scope": "The six named antibiotics only",
+        "measurement": "'50% and more' isolates for the listed drugs as a reported trend; exact per-drug percentages, n, confidence intervals, and breakpoints are absent"
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP010-A",
+          "quote": "Trends showed a 50% and more isolates were resistant to ampicillin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole, oxytetracycline, nalidixic acid, and Fosfomycin.",
+          "quote_sha256": "723d66a16c05600ab65695694f50e20e095364fce53036581bd099b5f42e5df6",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Results — Antibiotic susceptibility tests",
+            "paragraph": 1,
+            "sentence": 4,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 2773,
+            "char_end": 2945,
+            "line_start": 11,
+            "line_end": 11
+          },
+          "support": "direct",
+          "rationale": "The sentence directly reports the '50% and more' resistance trend and names all six antibiotics; the assertion retains the trend wording, threshold, spelling 'Fosfomycin', and full list without converting the trend to exact estimates.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "high",
+        "basis": "Direct Results sentence states the threshold and all six named antibiotics; the verbatim quote, hash, offsets, and line are machine-verified, and the trend qualifier is preserved."
+      },
+      "limitations": [
+        "No exact per-drug percentages, isolate counts/denominators, confidence intervals, or breakpoints are provided in the excerpt; '50% and more' is a threshold/trend.",
+        "The excerpt refers to Fig 9 but does not include the heatmap image or its cell values, so the assertion does not claim values read from the figure."
+      ]
+    },
+    {
+      "assertion_id": "NP-011",
+      "text": "Among the tested antibiotics, isolates were found to be most susceptible to gentamycin and ciprofloxacin.",
+      "claim_type": "comparative",
+      "subject": {
+        "name": "Isolates' susceptibility to gentamycin and ciprofloxacin",
+        "entity_type": "antimicrobial_susceptibility_comparison",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "were found to be most susceptible to",
+        "relation": "higher_than"
+      },
+      "object": {
+        "name": "their susceptibility to the other tested antibiotics",
+        "entity_type": "comparator_susceptibility",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "Isolates in the antibiotic susceptibility tests",
+        "condition_or_context": "Antibiotic susceptibility testing reported in Results",
+        "time_or_stage": null,
+        "modality": "Reported comparative observation",
+        "scope": "Two named antibiotics had the highest reported susceptibility among the tested antibiotics",
+        "measurement": "Qualitative superlative 'most susceptible'; no zone diameters, percentages, or uncertainty values are given in the excerpt"
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP011-A",
+          "quote": "Isolates were found to be most susceptible to gentamycin and ciprofloxacin.",
+          "quote_sha256": "ae3034d635db8f67a710871de2bcd927b28598fac903e67090d4f52b0389457e",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Results — Antibiotic susceptibility tests",
+            "paragraph": 1,
+            "sentence": 5,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 2946,
+            "char_end": 3021,
+            "line_start": 11,
+            "line_end": 11
+          },
+          "support": "direct",
+          "rationale": "The sentence directly names gentamycin and ciprofloxacin as the agents to which isolates were 'most susceptible', a comparative statement across the tested antibiotics. It supplies no numerical susceptibility values.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "moderate",
+        "basis": "Direct comparative sentence names both antibiotics, but 'most susceptible' is a qualitative summary without quantitative susceptibility values or variability in the excerpt."
+      },
+      "limitations": [
+        "Does not quantify susceptibility, provide zone diameters or percentages, or establish clinical efficacy; the individual values for comparator antibiotics are not given."
+      ]
+    },
+    {
+      "assertion_id": "NP-012",
+      "text": "The Results reported that isolates were intermediate resistance to Ertapenem and imipenem.",
+      "claim_type": "observation",
+      "subject": {
+        "name": "Isolates in the Results' antibiotic susceptibility tests",
+        "entity_type": "bacterial_isolate_group",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "were intermediate resistance to",
+        "relation": "has_value"
+      },
+      "object": {
+        "name": "intermediate resistance to Ertapenem and imipenem",
+        "entity_type": "antimicrobial_susceptibility_category",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "Isolates in the antibiotic susceptibility tests",
+        "condition_or_context": "Results — Antibiotic susceptibility tests; Kirby-Bauer disk diffusion reported earlier in the paragraph",
+        "time_or_stage": null,
+        "modality": "Reported categorical result",
+        "scope": "Worded 'intermediate resistance'; this is not the same categorical wording as the Abstract's 'resistant' for imipenem",
+        "measurement": "Categorical classification only; no zone diameters, breakpoints, or per-drug counts are supplied in the excerpt"
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP012-A",
+          "quote": "Isolates were intermediate resistance to Ertapenem and imipenem.",
+          "quote_sha256": "19e56b4d5ba0ba73e8a0abf4900ba55fa4b1aa828332e99f6f4e82bfe97aeea3",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Results — Antibiotic susceptibility tests",
+            "paragraph": 1,
+            "sentence": 6,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 3022,
+            "char_end": 3086,
+            "line_start": 11,
+            "line_end": 11
+          },
+          "support": "direct",
+          "rationale": "The full sentence directly reports the categorical result 'intermediate resistance' for Ertapenem and imipenem; both drug names and the intermediate qualifier are preserved.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "moderate",
+        "basis": "The Results sentence is explicit and verbatim-located, but its 'intermediate resistance' wording conflicts with the Abstract's 'resistant' wording for imipenem, which remains unresolved; confidence is scoped to faithfully extracting what Results says."
+      },
+      "limitations": [
+        "Intermediate resistance is not full resistance, and the excerpt does not reconcile this with the Abstract's 'resistant' wording for imipenem (CF-001).",
+        "The excerpt does not report the proportion of isolates in this category, zone diameters, or breakpoints."
+      ]
+    },
+    {
+      "assertion_id": "NP-013",
+      "text": "The authors interpret the reported intermediate resistance to Ertapenem and imipenem as demonstrating emerging resistance to carbapenem antibiotics.",
+      "claim_type": "other",
+      "subject": {
+        "name": "The reported intermediate resistance to Ertapenem and imipenem",
+        "entity_type": "reported_observation",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "This is demonstrating",
+        "relation": "provides_evidence_for"
+      },
+      "object": {
+        "name": "emerging resistance to the carbapenem antibiotics",
+        "entity_type": "antimicrobial_resistance_interpretation",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "Isolates in the Results' antibiotic susceptibility tests",
+        "condition_or_context": "Authors' interpretation immediately following the intermediate-resistance result",
+        "time_or_stage": "Term 'emerging' is interpretive; no longitudinal series is reported in the excerpt",
+        "modality": "Authors' interpretive wording 'is demonstrating'; attributed claim, not an independent mechanism result",
+        "scope": "Authors' interpretation, not proof of carbapenemase production, clinical treatment failure, or temporal emergence",
+        "measurement": null
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP013-A",
+          "quote": "Isolates were intermediate resistance to Ertapenem and imipenem. This is demonstrating emerging resistance to the carbapenem antibiotics.",
+          "quote_sha256": "80120459ca7498578980e2294b2af093af44308491c3097574f18d14cc442b6c",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Results — Antibiotic susceptibility tests",
+            "paragraph": 1,
+            "sentence": 7,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 3022,
+            "char_end": 3159,
+            "line_start": 11,
+            "line_end": 11
+          },
+          "support": "direct",
+          "rationale": "The two consecutive sentences make the referent of 'This' explicit: isolates were intermediate resistance to Ertapenem and imipenem, and the authors add 'This is demonstrating emerging resistance to the carbapenem antibiotics.' The assertion attributes the inference to the authors. Locator sentence is the second sentence of the two-sentence span (sentences 6–7).",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "moderate",
+        "basis": "The two Results sentences directly express the authors' inference from 'intermediate resistance' to 'emerging resistance', but this is an interpretation from a categorical result without MIC/mechanism or longitudinal data in the excerpt."
+      },
+      "limitations": [
+        "Does not establish carbapenemase production, a genetic mechanism, clinical resistance, treatment failure, or resistance emergence over time.",
+        "The interpretation is in tension with the Abstract's separate 'resistant' wording for imipenem (CF-001); both are reported without reconciliation."
+      ]
+    },
+    {
+      "assertion_id": "NP-014",
+      "text": "In the RDA, Hem_α and PS showed a significant positive correlation (p = 0.042).",
+      "claim_type": "association",
+      "subject": {
+        "name": "Hem_α",
+        "entity_type": "reported_enzyme_or_activity_label",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "showed a significant positive correlation to one of the three plastics sampled from the environment",
+        "relation": "positively_associated_with"
+      },
+      "object": {
+        "name": "PS",
+        "entity_type": "reported_plastic_type_label",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "RDA of identified Enterobacteriaceae species and their enzyme activities",
+        "condition_or_context": "RDA triplot of plastic types sampled in the environment, Enterobacteriaceae species, and enzyme activities; Fig 10",
+        "time_or_stage": "Environmentally sampled plastic types, as reported",
+        "modality": "Statistical correlation only; no causal direction is asserted",
+        "scope": "Only named significant positive correlation in this Results subsection; species name and abbreviation expansions are not supplied",
+        "measurement": "p = 0.042; preceding sentence states marked correlations were significant at P < 0.05"
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP014-A",
+          "quote": "One species with specific extracellular enzymes showed a significant positive correlation to one of the three plastics sampled from the environment, as depicted in Fig 10. The correlation and p-value were as follows: (i) Hem_α and PS (p = 0.042).",
+          "quote_sha256": "cd3b267234af9861fc8a9a702d13263fd52ee3131ec0dea29b67e0fa9675071d",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Results — Distribution of different bacterial species on the different plastic types",
+            "paragraph": 1,
+            "sentence": 5,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": "Fig 10",
+            "char_start": 3683,
+            "char_end": 3929,
+            "line_start": 15,
+            "line_end": 15
+          },
+          "support": "direct",
+          "rationale": "The two consecutive sentences state that one species/enzyme pattern had a significant positive correlation with one of the three sampled plastics and then give the correlation and p-value as Hem_α and PS, p = 0.042. The span covers sentences 4–5; locator sentence is the statistic sentence (5). No values are read from figure pixels.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "high",
+        "basis": "Direct Results sentences report the significant positive correlation, exact pair Hem_α–PS, and p = 0.042; the two-sentence span is uniquely located and hashed."
+      },
+      "limitations": [
+        "The species name and expansions for Hem_α and PS are not provided in this excerpt, and the Fig 10 image is not included.",
+        "The p-value is a statistical association and does not establish causation, effect size, or a link to antimicrobial resistance."
+      ]
+    },
+    {
+      "assertion_id": "NP-015",
+      "text": "No statistically significant positive correlations were observed for Hem_β, Hem_γ, proteinase, PE, or PP.",
+      "claim_type": "negative_result",
+      "subject": {
+        "name": "Hem_β, Hem_γ, proteinase, PE, and PP",
+        "entity_type": "reported_enzyme_or_activity_and_plastic_labels",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "There were no statistically significant positive correlations observed for",
+        "relation": "no_association"
+      },
+      "object": {
+        "name": "a statistically significant positive correlation in the RDA",
+        "entity_type": "statistical_association_outcome",
+        "identifiers": []
+      },
+      "polarity": "negative",
+      "qualifiers": {
+        "population": "RDA of identified Enterobacteriaceae species and enzyme activities",
+        "condition_or_context": "RDA triplot of plastic types sampled in the environment; Results subsection",
+        "time_or_stage": null,
+        "modality": "Reported negative statistical finding",
+        "scope": "Absence of statistically significant positive correlations only; does not establish no association or exclude negative/nonsignificant correlations",
+        "measurement": "Significance criterion reported in the preceding text: marked correlations significant at P < 0.05; coefficients and p-values for these labels are not given"
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP015-A",
+          "quote": "There were no statistically significant positive correlations observed for Hem_β, Hem_γ, proteinase, PE, and PP.",
+          "quote_sha256": "2e752502884e0b1405dad1708af477f22536ef7a1294f36e94bbcd2cd589f6d6",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/paper_excerpt.md",
+            "section": "Results — Distribution of different bacterial species on the different plastic types",
+            "paragraph": 1,
+            "sentence": 6,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 3930,
+            "char_end": 4042,
+            "line_start": 15,
+            "line_end": 15
+          },
+          "support": "direct",
+          "rationale": "The full sentence directly states the absence of statistically significant positive correlations for all five listed labels. The negation and the qualifier 'positive' are retained; this is not converted to evidence of no relationship.",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "confidence": {
+        "rating": "high",
+        "basis": "Direct, explicit Results sentence stating the absence of statistically significant positive correlations for all five named labels; exact negation, list, and scope are preserved and the quote is uniquely located."
+      },
+      "limitations": [
+        "The absent significant positive correlations do not establish no association; negative or nonsignificant correlations may exist but their statistics are not given in the excerpt."
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "id": "U-001",
+      "type": "conflicting",
+      "description": "The Abstract says several isolates were 'resistant' to doripenem and imipenem and attaches a 9% to 27% range, whereas the Results say isolates were 'intermediate resistance' to Ertapenem and imipenem. The excerpt does not reconcile the categorical wording for imipenem or explain the different drug lists.",
+      "affected_ids": [
+        "NP-005",
+        "NP-012",
+        "NP-013"
+      ],
+      "handling": "Kept the Abstract and Results statements as separately scoped assertions and recorded CF-001 as unresolved; did not relabel intermediate resistance as full resistance, pick a winner, or average the statements. Primary MIC/breakpoint data or author clarification would be needed to resolve it."
+    },
+    {
+      "id": "U-002",
+      "type": "not_reported",
+      "description": "The excerpt does not provide exact per-antibiotic resistance percentages, denominators, zone diameters, breakpoints, or confidence intervals; it provides only thresholds/summaries ('9% to 27%', '50% and more', 'intermediate resistance', 'most susceptible') and refers to Fig 9 and Fig 10, whose images/data are not included.",
+      "affected_ids": [
+        "NP-005",
+        "NP-006",
+        "NP-010",
+        "NP-011",
+        "NP-012",
+        "NP-014",
+        "NP-015"
+      ],
+      "handling": "Preserved the source thresholds and qualitative labels, recorded them in qualifiers and limitations, and did not invent precision or read values from absent figures."
+    },
+    {
+      "id": "U-003",
+      "type": "ambiguous",
+      "description": "The excerpt does not explicitly map the 48 tested 'identified potential pathogenic species' to the initial WWTP-microplastic biofilms versus the 30-day microcosm isolation step. It also does not clarify whether the unnamed 'several genera' or the dominant-species list is restricted to Enterobacteriaceae; the dominant list includes Pseudomonas sp.",
+      "affected_ids": [
+        "NP-002",
+        "NP-003",
+        "NP-004",
+        "NP-009"
+      ],
+      "handling": "Kept stage and taxon wording as reported; did not assert that all 48 were Enterobacteriaceae, that all were recovered from one stage, or that every listed dominant taxon belongs to Enterobacteriaceae. Full Methods/Results would be needed to resolve the sampling frame."
+    },
+    {
+      "id": "U-004",
+      "type": "not_reported",
+      "description": "The excerpt provides no direct quantitative colonization, biofilm-survival, viability, or SEM measurement; it only states that SEM was used to determine colonization and gives the authors' conclusion-level 'findings highlight' statement.",
+      "affected_ids": [
+        "NP-007",
+        "NP-008"
+      ],
+      "handling": "Attributed these assertions to the authors' Abstract conclusion, used moderate extraction confidence, and did not present them as independently quantified results or mechanisms."
+    },
+    {
+      "id": "U-005",
+      "type": "scope_limit",
+      "description": "Only the supplied excerpt was read: title, Abstract, Results — Antibiotic susceptibility tests, and Results — Distribution of different bacterial species on the different plastic types. No full Methods, Discussion, supplementary data, references, or figure images (Fig 9/Fig 10) were supplied. Causal claims that microplastics cause or spread AMR, clinical outcomes, and generalizability cannot be evaluated from it.",
+      "affected_ids": [],
+      "handling": "Scoped the answer to what the excerpt reports; placed over-strong causal/transfer candidates in not_supported_claims; used no external sources or outside knowledge to fill gaps."
+    },
+    {
+      "id": "U-006",
+      "type": "metadata_missing",
+      "description": "case.json supplies authors, citation year, venue, license, DOI, PMID, and PMCID, but no URL, article version/volume/issue, or full publication date; the excerpt itself carries only the title and has no page numbers.",
+      "affected_ids": [
+        "SRC-001"
+      ],
+      "handling": "Recorded the supplied metadata, left unsupported URL/version fields null, set page/page_label to null, and documented the text-snapshot extraction method without guessing missing values."
+    }
+  ],
+  "not_supported_claims": [
+    {
+      "text": "Microplastic exposure caused, increased, or spread antimicrobial resistance.",
+      "reason": "The excerpt reports isolate resistance phenotypes, colonization/survival conclusions, and a plastic–enzyme correlation, but no comparison showing that microplastics induced resistance, enhanced resistance transfer, or spread resistance; the title phrasing alone is not a result.",
+      "closest_evidence_ids": [
+        "EV-NP005-A",
+        "EV-NP008-A",
+        "EV-NP013-A",
+        "EV-NP014-A"
+      ]
+    },
+    {
+      "text": "All tested isolates were resistant to last-resort carbapenems or were multidrug-resistant.",
+      "reason": "The extract uses 'several' and 'some', gives a 9% to 27% range, and mentions resistance to up to ten antibiotics; it does not report all isolates as resistant or classify all isolates as MDR.",
+      "closest_evidence_ids": [
+        "EV-NP005-A",
+        "EV-NP006-A",
+        "EV-NP012-A"
+      ]
+    },
+    {
+      "text": "The study demonstrated transfer of MDR bacteria or resistance genes from WWTP effluent to microplastics, or from microplastics to another host.",
+      "reason": "No gene-transfer, mobilization, recipient-infection, or transfer-experiment result appears in the excerpt; the available findings are isolate recovery, reported colonization/survival, susceptibility categories, and correlations.",
+      "closest_evidence_ids": [
+        "EV-NP001-A",
+        "EV-NP007-A",
+        "EV-NP008-A"
+      ]
+    },
+    {
+      "text": "Microplastic exposure or the Hem_α–PS correlation caused the observed antimicrobial resistance.",
+      "reason": "The RDA finding is reported as a statistical correlation, and no causal pathway or resistance-outcome link is reported in the excerpt.",
+      "closest_evidence_ids": [
+        "EV-NP014-A"
+      ]
+    },
+    {
+      "text": "The 48 susceptibility-tested isolates were all isolated after 30 days of microcosm exposure and were all Enterobacteriaceae.",
+      "reason": "The excerpt states 48 identified potential pathogenic species and separate descriptions of initial WWTP-microplastic biofilms and 30-day isolation, but does not map every tested isolate to one stage or report that all 48 were Enterobacteriaceae.",
+      "closest_evidence_ids": [
+        "EV-NP002-A",
+        "EV-NP003-A",
+        "EV-NP004-A",
+        "EV-NP009-A"
+      ]
+    },
+    {
+      "text": "The Results confirmed that the isolates were fully resistant to carbapenems.",
+      "reason": "The Results wording is 'intermediate resistance' to Ertapenem and imipenem; only the Abstract uses 'resistant' for imipenem, and no MIC/breakpoint confirmation is supplied in the excerpt.",
+      "closest_evidence_ids": [
+        "EV-NP005-A",
+        "EV-NP012-A",
+        "EV-NP013-A"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "CF-001",
+      "assertion_ids": [
+        "NP-005",
+        "NP-012"
+      ],
+      "description": "Abstract reports that several isolates were resistant to imipenem (alongside doripenem; 9% to 27%), while the Results report isolates as having 'intermediate resistance' to imipenem (alongside Ertapenem). The excerpt provides no reconciliation or primary susceptibility values; the categorical wording differs for imipenem, and the Abstract's doripenem is not discussed in this Results paragraph.",
+      "status": "unresolved"
+    }
+  ],
+  "scope": {
+    "requested_task": "Answer, using only the supplied excerpt: What does this excerpt report about microplastic-associated Enterobacteriaceae and antimicrobial resistance?",
+    "included_sources": [
+      "SRC-001"
+    ],
+    "included_sections": [
+      "Title",
+      "Abstract",
+      "Results — Antibiotic susceptibility tests",
+      "Results — Distribution of different bacterial species on the different plastic types",
+      "case.json metadata only"
+    ],
+    "excluded": [
+      "Full article outside the supplied excerpt (Methods, Discussion, Conclusions, references, supplementary material, and figure images not supplied or read)",
+      "External sources and internet knowledge",
+      "All baseline outputs and earlier evaluations/pilot reports (not read)"
+    ],
+    "selection_rationale": "The supplied excerpt is short and was read in full. Its Abstract supplies framing and conclusions, the Antibiotic susceptibility tests subsection supplies the assay design and resistance/susceptibility findings, and the Distribution subsection supplies the RDA plastic-association findings. No material outside the excerpt was used to fill gaps."
+  },
+  "quality_checks": [
+    {
+      "check": "quote_location_and_hash",
+      "method": "nanopub.py locate --snapshot /app/output/evidence_snapshots/SRC-001.txt --quote-file <quote> for every evidence quote; accepted only found=true and count=1.",
+      "result": "pass",
+      "notes": "All 16 distinct evidence quotes (15 direct, 1 background across 15 assertions) were found exactly once by the helper during assembly; its character offsets, line numbers, and SHA-256 values were copied into the assertions. The validator replayed every recorded snapshot span and hash."
+    },
+    {
+      "check": "schema_and_evidence_verification",
+      "method": "nanopub.py validate --result /app/output/result.json --input-dir /input --json-out /app/work/validation_report.json (local path mapping; final run saved in skill_work/validation_report.json).",
+      "result": "pass",
+      "notes": "Validator completed with exit code 0: ok=true, errors=0, warnings=1. The sole warning is that the logical artifact path '/input/paper_excerpt.md' was not available to the validator on Windows; the artifact SHA-256 was independently computed from the mapped local input, and every snapshot binding, quote, hash, offset, and line passed. Reported stats: 15 assertions, 16 evidence units (15 direct, 1 background), 6 uncertainties, 1 conflict, 6 unsupported candidates."
+    },
+    {
+      "check": "semantic_audit",
+      "method": "Manual claim-by-claim review against the canonical snapshot for atomicity, subject/direction/comparator, attribution, hedge and negation, minimal sufficient quotes, and boundary placement.",
+      "result": "pass",
+      "notes": "Manual claim-by-claim review against the snapshot and surrounding sentences completed for all 15 assertions. Each result claim was kept atomic (colonization and biofilm survival separated); time points, qualifiers, 'some/up to/trends', the negative positive-correlation wording, and authors' conclusion/interpretation status were retained. The Abstract-versus-Results discrepancy for imipenem is left unresolved as CF-001; causal, transfer, all-isolates, and stage-mapping overclaims were kept out of assertions. The NP-006 context sentence was described as an earlier (not immediately preceding) Abstract sentence after review."
+    }
+  ],
+  "change_log": [
+    {
+      "revision": 1,
+      "change": "Initial assembly: inventoried the supplied inputs, created and hashed the canonical snapshot, located every verbatim quote, and wrote the direct answer plus 15 atomic assertions, source metadata, uncertainties, unsupported candidates, conflict, scope, and pending checks."
+    },
+    {
+      "revision": 2,
+      "change": "Post-validation semantic audit and finalization: replayed all quotes with the helper, ran the validator, recorded its pass with one logical-path-only warning, completed the claim-by-claim faithfulness/atomicity/boundary review, and refined NP-006's antecedent wording to identify an earlier Abstract sentence rather than an immediately preceding one."
+    }
+  ],
+  "run": {
+    "skill_name": "evidence-anchored-nanopublication",
+    "skill_version": "1.1.0",
+    "runner": "DeepSeek Harness subagent (local diagnostic pilot)"
+  }
+}
