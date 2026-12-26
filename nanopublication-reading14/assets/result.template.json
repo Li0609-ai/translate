@@ -1,0 +1,144 @@
+{
+  "_template_note": "Copy this shape and replace every placeholder. This file is not a completed result. Fields required by the case's original output_contract must also appear at the root; do not rename them.",
+  "schema_version": "nanopub-evidence-ledger/1.0",
+  "example_only": false,
+  "case_id": "__COPY_CASE_ID_FROM_ACTUAL_INPUT__",
+  "status": "partial",
+  "status_reason": "__WHY_THIS_STATUS_IS_HONEST__",
+  "main_result": {
+    "summary": "__DIRECT_ANSWER_TO_THE_TASK_USING_ONLY_SUPPORTED_FINDINGS__",
+    "key_assertions": ["NP-001"],
+    "requested_fields": {}
+  },
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "title": null,
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "version": null,
+      "license": null,
+      "identifiers": {
+        "doi": null,
+        "pmid": null,
+        "pmcid": null,
+        "url": null
+      },
+      "artifact": {
+        "path": "/input/ACTUAL_FILE",
+        "sha256": "__ACTUAL_64_HEX_SHA256__"
+      },
+      "snapshot": {
+        "path": "evidence_snapshots/SRC-001.txt",
+        "sha256": "__ACTUAL_64_HEX_SHA256__",
+        "normalization": "BOM stripped; CRLF/CR to LF; all other characters unchanged",
+        "extraction_method": "__ACTUAL_TOOL_AND_SETTINGS__"
+      },
+      "retrieved_at": null
+    }
+  ],
+  "assertions": [
+    {
+      "assertion_id": "NP-001",
+      "text": "__ONE_INDEPENDENTLY_TRUTH_APT_ASSERTION_IN_SOURCE_LANGUAGE__",
+      "claim_type": "association",
+      "subject": {
+        "name": "__ENTITY_OR_GROUP__",
+        "entity_type": "__TYPE__",
+        "identifiers": []
+      },
+      "predicate": {
+        "text": "__FAITHFUL_RELATION_WORDING__",
+        "relation": "associated_with"
+      },
+      "object": {
+        "name": "__ENTITY_OR_OUTCOME__",
+        "entity_type": "__TYPE__",
+        "identifiers": []
+      },
+      "polarity": "positive",
+      "qualifiers": {
+        "population": null,
+        "condition_or_context": null,
+        "time_or_stage": null,
+        "modality": null,
+        "scope": null,
+        "measurement": null
+      },
+      "attribution": "current_study",
+      "evidence": [
+        {
+          "evidence_id": "EV-NP001-A",
+          "quote": "__EXACT_CONTIGUOUS_VERBATIM_SPAN__",
+          "quote_sha256": "__SHA256_OF_UTF8_QUOTE__",
+          "locator": {
+            "source_id": "SRC-001",
+            "artifact": "/input/ACTUAL_FILE",
+            "section": "__ACTUAL_SECTION_HEADING__",
+            "paragraph": 1,
+            "sentence": 1,
+            "page": null,
+            "page_label": null,
+            "table": null,
+            "figure": null,
+            "char_start": 0,
+            "char_end": 1,
+            "line_start": 1,
+            "line_end": 1
+          },
+          "support": "direct",
+          "rationale": "__HOW_THE_QUOTE_ENTAILS_THE_ASSERTION__",
+          "minimal_sufficient": true
+        }
+      ],
+      "source_ids": ["SRC-001"],
+      "confidence": {
+        "rating": "moderate",
+        "basis": "__DIRECTNESS_HEDGING_CONSISTENCY_AND_SCOPE__"
+      },
+      "limitations": []
+    }
+  ],
+  "uncertainties": [
+    {
+      "id": "U-001",
+      "type": "metadata_missing",
+      "description": "__WHAT_IS_NOT_REPORTED_OR_CANNOT_BE_DECIDED__",
+      "affected_ids": ["SRC-001"],
+      "handling": "__HOW_IT_WAS_MARKED_OR_WHAT_IS_NEEDED_TO_RESOLVE_IT__"
+    }
+  ],
+  "not_supported_claims": [
+    {
+      "text": "__CANDIDATE_CLAIM_NOT_KEPT_AS_ASSERTION__",
+      "reason": "__NO_DIRECT_SPAN_OR_TOO_STRONG_ETC__",
+      "closest_evidence_ids": []
+    }
+  ],
+  "conflicts": [],
+  "scope": {
+    "requested_task": "__WHAT_THE_ACTUAL_CASE_ASKED__",
+    "included_sources": ["SRC-001"],
+    "included_sections": ["__SECTIONS_ACTUALLY_READ__"],
+    "excluded": ["__SECTIONS_OR_MATERIALS_NOT_COVERED__"],
+    "selection_rationale": "__WHY_THIS_COVERAGE_ANSWERS_THE_TASK__"
+  },
+  "quality_checks": [
+    {
+      "check": "schema_and_evidence_verification",
+      "method": "python3 scripts/nanopub.py validate --result /app/output/result.json --json-out /app/work/validation_report.json",
+      "result": "pending"
+    }
+  ],
+  "change_log": [
+    {
+      "revision": 1,
+      "change": "__INITIAL_ASSEMBLY_OR_REVISION_ACTUALLY_PERFORMED__"
+    }
+  ],
+  "run": {
+    "skill_name": "evidence-anchored-nanopublication",
+    "skill_version": "1.0.0"
+  }
+}
