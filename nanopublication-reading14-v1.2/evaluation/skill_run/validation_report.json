@@ -1,0 +1,20 @@
+{
+  "validator": "nanopub_lite/1.2.0",
+  "schema_version": "nanopub-reading-lean/1.2",
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "assertions": 48,
+    "sources": 1,
+    "uncertainties": 11,
+    "confidence": {
+      "high": 44,
+      "moderate": 4
+    },
+    "support": {
+      "direct": 47,
+      "background": 1
+    }
+  }
+}
