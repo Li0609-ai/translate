@@ -1,0 +1,56 @@
+{
+  "schema_version": "nanopub-reading-lean/1.2",
+  "case_id": "<copy actual case_id>",
+  "status": "partial",
+  "status_reason": "<honest concrete reason>",
+  "main_result": {
+    "summary": "<direct answer; put original requested fields here or at root>"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "<actual title or null>",
+      "authors": ["<actual author names; [] if unreported>"],
+      "year": 2025,
+      "venue": "<actual venue or null>",
+      "identifiers": {"doi": null, "pmid": null, "pmcid": null, "url": null},
+      "version": null,
+      "license": null,
+      "artifact": "/input/<actual file>",
+      "snapshot": null
+    }
+  ],
+  "assertions": [
+    {
+      "id": "A01",
+      "text": "<one independently truth-apt sentence>",
+      "subject": "<subject/group>",
+      "relation": "<relation label>",
+      "relation_text": "<source wording>",
+      "object": "<object/outcome/comparator>",
+      "qualifiers": {"population": null, "condition": null, "time_or_stage": null, "modality": null, "scope": null, "measurement": null},
+      "attribution": "current_study",
+      "evidence": "<exact contiguous quote from actual supplied text>",
+      "evidence_note": "<how this exact quote warrants the whole claim>",
+      "locator": {"section": "<actual section>", "subsection": null, "paragraph": 1, "sentence": "1", "page": null, "table": null, "figure": null},
+      "support": "direct",
+      "confidence": "high",
+      "confidence_basis": "<claim-specific extraction-warrant reason>",
+      "limitations": []
+    }
+  ],
+  "uncertainties": [
+    {"type": "not_reported", "description": "<material gap>", "affected_ids": ["A01"], "handling": "<how handled>"}
+  ],
+  "not_supported_claims": [
+    {"text": "<over-strong or unsupported candidate>", "reason": "<why not promoted>"}
+  ],
+  "conflicts": [],
+  "scope": {"included": ["<actual scope read>"], "excluded": ["<not supplied/covered>"], "rationale": "<why scope answers>"},
+  "quality_checks": [
+    {"check": "semantic_audit", "method": "<what you actually did>", "result": "pass"}
+  ],
+  "change_log": [
+    {"revision": 1, "change": "<actual initial assembly/revision>"}
+  ]
+}
