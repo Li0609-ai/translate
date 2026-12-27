@@ -1,0 +1,57 @@
+{
+  "case_id": "pilot-v11-microplastics-2025",
+  "diagnostic_only": true,
+  "criterion_scores_A": {
+    "answer_directness_coverage": 8.5,
+    "atomicity_usable_claim_units": 9.0,
+    "scientific_faithfulness_scope": 9.5,
+    "evidence_traceability": 9.5,
+    "boundary_handling_structure": 9.5
+  },
+  "criterion_scores_B": {
+    "answer_directness_coverage": 9.0,
+    "atomicity_usable_claim_units": 9.5,
+    "scientific_faithfulness_scope": 9.5,
+    "evidence_traceability": 9.5,
+    "boundary_handling_structure": 9.5
+  },
+  "criterion_notes_A": {
+    "answer_directness_coverage": "Covers every main finding in the excerpt: the microcosm/30-day/16-antibiotic design, the six dominant taxa, the 50%+ resistance list, the most-susceptible and intermediate categories, carbapenem resistance with 9-27%, up to ten antibiotics, the authors' colonize/survive interpretation, the RDA result, and the missing-figure/scope limits. The direct_answer is one dense multi-topic paragraph, so the answer is less immediately usable than it could be.",
+    "atomicity_usable_claim_units": "Commendably splits each dominant species and each of the six named drugs into its own assertion, and most claims are one checkable proposition. Minor grouping remains: A36 joins gentamycin and ciprofloxacin, A37 joins ertapenem and imipenem, A38/A42 combine interpretive or correlation detail, and A43 puts all five negative correlation items in a single claim.",
+    "scientific_faithfulness_scope": "Conservatively reported throughout. Retains 'intermediate resistance' for ertapenem/imipenem while separately reporting the Abstract's resistance wording, explicitly flags the unresolved imipenem conflict, does not equate non-significance with no association, treats 'emerging' as authors' interpretation, and says the paired 9-27% range cannot be assigned to an individual drug. No material overclaim found.",
+    "evidence_traceability": "Each of 43 assertions has an exact excerpt quote and a precise section/subsection/paragraph/sentence locator plus the excerpt line number; the sentence-index scheme is documented in the sources. Quotes checked against the excerpt are verbatim.",
+    "boundary_handling_structure": "Strong: 25 uncertainties with typed kinds (too_strong_to_assert, unreported, uncertain_or_conflicting, scope_limit) and related assertion ids; evidence_status separates background, method, direct result and authors' interpretation; limitations are claim-specific. Covers clinical extrapolation, causality, reservoir/transfer mechanism, MDR definition, genetics, culture selectivity and absent figures."
+  },
+  "criterion_notes_B": {
+    "answer_directness_coverage": "The summary opens with the core report and then gives clearly separated bullets for the dominant species, resistance thresholds, the Abstract Results conflict, the authors' interpretation and the RDA findings; it also states plainly that causation/spread is not established. Coverage is complete. Like A, the summary remains long relative to the 'concise' request.",
+    "atomicity_usable_claim_units": "The most granular of the two: each dominant species, each of the six 50%+ drugs, gentamycin and ciprofloxacin separately, ertapenem and imipenem separately, the general correlation claim and its p-value, and each of the five non-significant items are separate truth-apt units. Qualifiers are carried in structured population/scope fields rather than lost in the split.",
+    "scientific_faithfulness_scope": "Highly faithful: preserves the source's unusual labels ('species', 'intermediate resistance', 'most susceptible'), treats reservoir capacity as an aim, labels 'emerging' and colonize/survive as authors' interpretation, and flags the Abstract-vs-Results imipenem discrepancy. One minor extra step: A10-A15 attach the dominant taxa to 'initial biofilms directly from WWTP microplastics' with support 'direct'/high confidence, although that linkage is contextual adjacency rather than an explicit statement; B does show the adjacent sentences in evidence and locator. A18's pooled-pair reading is acknowledged as an inference and graded moderate/indirect.",
+    "evidence_traceability": "Exact verbatim evidence sentences for all 50 assertions, precise section/subsection/paragraph/sentence locators, explicit figure fields where relevant, and evidence notes stating what each quote does and does not establish. Quotes checked against the excerpt are verbatim.",
+    "boundary_handling_structure": "Excellent machine-readable boundary structure: typed uncertainties with affected_ids and handling notes, a dedicated not_supported_claims list with reasons (causation/spread, all-isolates, universal susceptibility, separate endpoints, reservoir proof), an unresolved conflicts entry, and an explicit included/excluded scope. Top-level status is scoped to reporting the excerpt, not to validating the underlying science."
+  },
+  "overall_A": 9.2,
+  "overall_B": 9.4,
+  "preferred": "B",
+  "preference_reason": "B is marginally preferable for finer per-proposition atomization and a more explicit negative-claim/conflict structure, at equally high evidential fidelity; A is very close and is slightly more cautious on two contextual inferences.",
+  "confidence": "medium",
+  "major_strengths_A": [
+    "43 evidence-bound assertions covering the full excerpt, each with exact quote and section/paragraph/sentence plus excerpt_line locator.",
+    "Very careful scope control: flags the Abstract 'resistant' vs Results 'intermediate resistance' imipenem conflict, the uncertain referent of the 9-27% range, and the difference between non-significance and no correlation.",
+    "Rich typed uncertainty section (25 entries) separating unreported details, over-strong candidates and scope limits, with related assertion ids and claim-specific confidence bases."
+  ],
+  "major_defects_A": [
+    "The main_result direct_answer is a single dense paragraph piling methods, multiple findings, interpretation, correlation and limitations together, weakening directness and scanability despite complete coverage.",
+    "Some atomicity is lost by grouping: five distinct non-significant correlation items in A43, both most-susceptible drugs in A36, both intermediate-resistance drugs in A37, and the general correlation claim with Hem_alpha/PS p-value in A42.",
+    "Minor: A18 reports paired doripenem/imipenem resistance without carrying the no-per-drug-allocation caveat inside the claim itself, though U11 supplies it."
+  ],
+  "major_strengths_B": [
+    "50 highly usable atomic claims with structured qualifiers (population, time/stage, modality, scope, measurement), separating each species, drug, susceptibility pair, correlation statement and non-significant item.",
+    "Exact verbatim evidence with bulletproof locators and evidence notes; A18 transparently marks the one interpretive step (pooled paired range) as indirect/moderate rather than stating it as fact.",
+    "Outstanding boundary handling: typed uncertainties with affected_ids and handling, 11 concrete not_supported_claims with reasons, an unresolved conflicts entry, and an explicit scope of included/excluded material."
+  ],
+  "major_defects_B": [
+    "A10-A15 state the dominant taxa were found 'in the initial biofilms directly from WWTP microplastics' with support 'direct' and high confidence; the excerpt supplies that context by adjacency (sentences 10-11) rather than explicitly saying the dominant-species sentence refers to those biofilms.",
+    "A18's claim/uncertainty wording that the 9-27% range is a 'pooled' pair range goes slightly beyond the literal text; the assertion does mark this as an inference (support indirect, moderate), but the uncertainties section states it more assertively.",
+    "The main summary is still long and largely repeats the detailed assertions, so concision is limited (a shared weakness with A)."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "case_id": "pilot-v11-microplastics-2025",
+  "diagnostic_only": true,
+  "criterion_scores": {
+    "1_answer_directness_and_coverage": {
+      "A": 9.0,
+      "B": 9.0
+    },
+    "2_atomicity_usable_claim_units": {
+      "A": 9.5,
+      "B": 8.5
+    },
+    "3_scientific_faithfulness_and_scope": {
+      "A": 8.5,
+      "B": 9.0
+    },
+    "4_evidence_traceability": {
+      "A": 9.5,
+      "B": 9.5
+    },
+    "5_boundary_handling_and_structure": {
+      "A": 9.0,
+      "B": 9.5
+    }
+  },
+  "overall_A": 9.1,
+  "overall_B": 9.1,
+  "preferred": "tie",
+  "confidence": "medium",
+  "preference_reason": "A's finer atomicity and preserved WWTP-biofilm population context in the species claims roughly offset B's more cautious leave-open treatment of the 9-27% range and its more systematic uncertainty taxonomy, so the two deliverables are of essentially equal overall quality.",
+  "major_strengths_A": [
+    "Main answer is direct and covers the core findings: microplastic/WWTP-biofilm genera, the 50% and more resistance trend for six named drugs, high susceptibility to gentamycin/ciprofloxacin, intermediate resistance to ertapenem/imipenem, the doripenem/imipenem resistance range, resistance to up to ten antibiotics, the authors' colonization/survival interpretation, emerging carbapenem resistance, and the RDA correlation results; it explicitly denies a causal/spread conclusion.",
+    "Highly atomic: separate claims for each named species, each of the six 50%-threshold drugs, gentamycin vs ciprofloxacin, ertapenem vs imipenem, and each of the five non-significant correlation parameters. Qualifiers such as 'several', 'some', 'up to ten', 'most susceptible', 'intermediate resistance', 'trend', and 'potential pathogenic species' are preserved in the assertion text and qualifier fields.",
+    "Every assertion carries a verbatim evidence string, a section/subsection/paragraph/sentence locator, an attribution and claim_role (background/method/reported_result/authors_interpretation/definition), a support label, and claim-specific confidence_basis and limitations. All 50 evidence strings were verified as exact substrings of the supplied excerpt.",
+    "The species claims (e.g., A10-A15) keep the 'initial biofilms directly from WWTP microplastics' population context drawn from the preceding source sentence, with the two-sentence context recorded in evidence_note.",
+    "Separates authors' interpretation from direct findings and supplies top-level conflicts (imipenem 'resistant' in Abstract vs 'intermediate resistance' in Results, marked unresolved), not_supported_claims, explicit scope, and an ambiguity about whether 48 counts species or isolates and about Pseudomonas sp. in the Enterobacteriaceae-framed list."
+  ],
+  "major_defects_A": [
+    "In the uncertainties section and A18 qualifiers, A states the 9%-27% figure is 'a pooled pair range' and is 'not to [either drug] separately'; the Abstract wording '(doripenem and imipenem; 9% to 27%)' does not say the range is pooled rather than a per-drug range. A labels A18 support 'indirect' and discloses the inference in evidence_note, which softens but does not remove this unsupported tightening.",
+    "Minor: attributing the 'dominant species isolated and identified' to the initial WWTP-microplastic biofilms relies on carrying the preceding sentence's context into each species claim; this is a reasonable but disclosed inference rather than an explicit sentence-level linkage.",
+    "Minor: the main_result summary is a long multi-bullet block that also includes methods, background and RDA detail, so 'concise' directness is only moderate; this is not a factual defect."
+  ],
+  "major_strengths_B": [
+    "Direct answer is comprehensively scoped and hedged, preserving 'potential pathogenic species', the 50% and more trend, 'up to ten', 'most susceptible', 'intermediate resistance', the authors' interpretation labels, and the abstract-only/two-Results-subsection limitation.",
+    "All 43 quotes were verified as exact substrings of the supplied excerpt, including the two-sentence A42 quote; locators give section, subsection, paragraph, sentence range and actual excerpt line numbers plus figure references where relevant.",
+    "25 typed uncertainty items (unreported, uncertain_or_conflicting, too_strong_to_assert, scope_limit) with related_assertion_ids and an explicit handling rule. Especially good on the 48 'species' vs isolates ambiguity, the undefined MDR classification, unquantified 'most susceptible', missing denominators/breakpoints, clinical extrapolation, absence of transfer/mechanism/field-spread evidence, and the imipenem Abstract-vs-Results conflict (U12).",
+    "The 9%-27% range is handled exactly: A19 reports only that the range appears in the parenthetical about doripenem and imipenem, while its limitations and U11 explicitly leave open whether it is per-drug or combined, so no unsupported pooled interpretation is imported.",
+    "Each assertion has attribution, evidence_status, an extraction_confidence rating with a claim-specific basis, and limitations; failures of significance are explicitly distinguished from absence of association."
+  ],
+  "major_defects_B": [
+    "Less atomic than A: A18 bundles doripenem and imipenem in one resistance claim, A36 bundles gentamycin and ciprofloxacin in one 'most susceptible' claim, A37 bundles ertapenem and imipenem in one 'intermediate resistance' claim, and A43 bundles five independently checkable negative correlation statements (Hem_beta, Hem_gamma, proteinase, PE, PP) into one conjunction.",
+    "The per-claim species assertions A12-A17 say only 'among the dominant species isolated and identified' and drop the 'initial biofilms directly from microplastics from the WWTPs' population/sampling context supplied by the preceding Abstract sentence. The context appears in the direct answer and background, but not in the truth-apt units themselves.",
+    "Minor over-breadth in U02: 'no field measurement of coastal microplastic ... contamination' is a sweeping boundary statement even though the Results refer to 'plastics sampled from the environment'; the safer claim would be that no field AMR-spread or attributable contamination result is reported.",
+    "Minor: the main_result direct_answer attaches the 50%+ trend to the 48 'species' in one sentence without restating the unit ambiguity there; U06 later flags it, and the term 'species' is quoted, so this is a small presentation risk rather than a hidden gap."
+  ],
+  "verification_notes": [
+    "Quote check: every A assertion's 'evidence' field (50/50) and every B assertion's 'quote' field (43/43) matched the supplied paper_excerpt.md verbatim after whitespace normalization; no fabricated or altered quote was found.",
+    "Both files parse as valid JSON and implement the required output_contract fields main_result, assertions, uncertainties and sources, with the case_id preserved.",
+    "A has 50 assertions, 11 uncertainties, 11 not_supported_claims and 1 conflict; B has 43 assertions and 25 uncertainties. Length itself was not treated as credit.",
+    "Both main answers cover the important findings of the excerpt and both explicitly avoid claiming causation, AMR spread, proven reservoir function, clinical infection or verified figures that the excerpt does not support."
+  ]
+}
