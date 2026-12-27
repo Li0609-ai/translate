@@ -1,0 +1,12 @@
+{
+  "judge1": {
+    "A": "baseline",
+    "B": "skill_v1.2_lean"
+  },
+  "judge2": {
+    "A": "skill_v1.2_lean",
+    "B": "baseline"
+  },
+  "baseline_sha256": "0f172e01144f2b7318a4bd8d62ef192e30fefaa3b353bf2b7582efa20013f2de",
+  "skill_v12_sha256": "f2d40dc166332240f1bc1a4911595b14219389891d653d71849741fb084070cc"
+}
